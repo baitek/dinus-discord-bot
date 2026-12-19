@@ -6,6 +6,7 @@ import sys
 from dinus_bot.bot import DinusBot
 from dinus_bot.config import ConfigError, load_settings, resolve_content_root
 from dinus_bot.content import CatalogError, check_content
+from dinus_bot.daily import DailyClaimError, DailyClaims
 from dinus_bot.deck import DeckError, FactDeck
 
 
@@ -26,7 +27,8 @@ def main() -> int:
     try:
         catalog = check_content(content_root)
         deck = FactDeck.load(settings.state_dir)
-    except (CatalogError, DeckError, OSError) as exc:
+        daily_claims = DailyClaims.load(settings.state_dir)
+    except (CatalogError, DailyClaimError, DeckError, OSError) as exc:
         logger.error("Startup failed: %s", exc)
         return 1
 
@@ -46,6 +48,7 @@ def main() -> int:
         catalog=catalog,
         content_root=content_root,
         deck=deck,
+        daily_claims=daily_claims,
     )
     try:
         bot.run(settings.token, log_handler=None)

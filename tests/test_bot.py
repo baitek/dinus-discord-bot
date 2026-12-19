@@ -1,19 +1,25 @@
 from __future__ import annotations
 
 import asyncio
+import json
+from datetime import datetime
 from pathlib import Path
 from types import SimpleNamespace
 from typing import Any
+from zoneinfo import ZoneInfo
 
 import discord
 
 from dinus_bot.bot import COMMAND_NAME, DinusBot
 from dinus_bot.config import Settings
 from dinus_bot.content import BasicData, Catalog, CatalogEntry, ImageCredit
+from dinus_bot.daily import DAILY_FILENAME, DailyClaims
 from dinus_bot.deck import DECK_FILENAME, FactDeck
 
 GUILD_ID = 111111111111111111
 CHANNEL_ID = 222222222222222222
+USER_ID = 333333333333333333
+WARSAW = ZoneInfo("Europe/Warsaw")
 
 
 class FakeResponse:
@@ -36,18 +42,23 @@ class FakeResponse:
         return self._done
 
 
-def make_interaction(guild_id: int = GUILD_ID, channel_id: int = CHANNEL_ID) -> Any:
+def make_interaction(
+    guild_id: int = GUILD_ID,
+    channel_id: int = CHANNEL_ID,
+    user_id: int = USER_ID,
+) -> Any:
     response = FakeResponse()
     interaction = SimpleNamespace(
         id=123,
         guild_id=guild_id,
         channel_id=channel_id,
+        user=SimpleNamespace(id=user_id),
         response=response,
     )
     return interaction
 
 
-def make_bot(tmp_path: Path) -> DinusBot:
+def make_bot(tmp_path: Path, *, now: Any = None) -> DinusBot:
     image_path = tmp_path / "assets/dinosaurs/testosaurus.jpg"
     image_path.parent.mkdir(parents=True, exist_ok=True)
     image_path.write_bytes(b"fake image")
@@ -59,7 +70,7 @@ def make_bot(tmp_path: Path) -> DinusBot:
                 source_name="Testosaurus",
                 status="ready",
                 display_name="Testozaur",
-                fact_pl="Testowy fakt o testozaurze.",
+                fact_pl="Testozaur był testowym dinozaurem.",
                 basic_data=BasicData(
                     time="150-145 mln lat temu",
                     length="9 m",
@@ -85,11 +96,14 @@ def make_bot(tmp_path: Path) -> DinusBot:
         log_level="INFO",
     )
     deck = FactDeck.load(settings.state_dir)
+    daily_claims = DailyClaims.load(settings.state_dir)
     return DinusBot(
         settings=settings,
         catalog=catalog,
         content_root=tmp_path,
         deck=deck,
+        daily_claims=daily_claims,
+        now=now,
     )
 
 
@@ -100,10 +114,14 @@ def test_command_is_registered_as_guild_command(tmp_path: Path) -> None:
     assert command is not None
     assert command.name == "dinuś"
     assert bot.tree.get_command(COMMAND_NAME) is None
+    assert bot.tree.get_command("dzisiaj", guild=guild) is None
 
 
 def test_command_posts_public_embed_and_attachment(tmp_path: Path) -> None:
-    bot = make_bot(tmp_path)
+    bot = make_bot(
+        tmp_path,
+        now=lambda: datetime(2026, 12, 19, 12, 0, tzinfo=WARSAW),
+    )
     interaction = make_interaction()
 
     asyncio.run(bot.handle_command(interaction))
@@ -112,13 +130,19 @@ def test_command_posts_public_embed_and_attachment(tmp_path: Path) -> None:
     message = interaction.response.sent[0]
     assert message["ephemeral"] is False
     assert message["content"] is None
-    assert message["embed"].title == "Testozaur"
-    assert message["embed"].description == "Testowy fakt o testozaurze."
+    assert message["embed"].title == "**Testozaur** to Twój dinozaur na dziś!!"
+    assert message["embed"].description == "**Testozaur** był testowym dinozaurem."
     assert message["embed"].fields[0].name == "Podstawowe dane"
     assert "Czas: 150-145 mln lat temu" in message["embed"].fields[0].value
     assert message["file"].filename == "testosaurus.jpg"
-    state = (tmp_path / "state" / DECK_FILENAME).read_text(encoding="utf-8")
-    assert '"remaining": []' in state
+    deck_state = (tmp_path / "state" / DECK_FILENAME).read_text(encoding="utf-8")
+    assert '"remaining": []' in deck_state
+    daily_state = json.loads((tmp_path / "state" / DAILY_FILENAME).read_text(encoding="utf-8"))
+    assert daily_state == {
+        "schema_version": 1,
+        "date": "2026-12-19",
+        "claims": {str(USER_ID): "testosaurus"},
+    }
 
 
 def test_command_rejects_other_channel_without_drawing(tmp_path: Path) -> None:
@@ -133,6 +157,7 @@ def test_command_rejects_other_channel_without_drawing(tmp_path: Path) -> None:
     assert message["embed"] is None
     assert str(CHANNEL_ID) in message["content"]
     assert not (tmp_path / "state" / DECK_FILENAME).exists()
+    assert not (tmp_path / "state" / DAILY_FILENAME).exists()
 
 
 def test_command_rejects_other_guild_without_drawing(tmp_path: Path) -> None:
@@ -143,6 +168,61 @@ def test_command_rejects_other_guild_without_drawing(tmp_path: Path) -> None:
 
     assert interaction.response.sent[0]["ephemeral"] is True
     assert not (tmp_path / "state" / DECK_FILENAME).exists()
+    assert not (tmp_path / "state" / DAILY_FILENAME).exists()
+
+
+def test_command_allows_each_user_once_per_date(tmp_path: Path) -> None:
+    bot = make_bot(
+        tmp_path,
+        now=lambda: datetime(2026, 12, 19, 23, 59, tzinfo=WARSAW),
+    )
+    first = make_interaction()
+    repeat = make_interaction()
+    other_user = make_interaction(user_id=USER_ID + 1)
+
+    asyncio.run(bot.handle_command(first))
+    asyncio.run(bot.handle_command(repeat))
+    asyncio.run(bot.handle_command(other_user))
+
+    assert first.response.sent[0]["ephemeral"] is False
+    assert repeat.response.sent[0]["ephemeral"] is True
+    assert other_user.response.sent[0]["ephemeral"] is False
+    daily_state = json.loads((tmp_path / "state" / DAILY_FILENAME).read_text(encoding="utf-8"))
+    assert set(daily_state["claims"]) == {str(USER_ID), str(USER_ID + 1)}
+
+
+def test_command_resets_at_local_midnight_not_after_24_hours(tmp_path: Path) -> None:
+    current = [datetime(2026, 12, 19, 23, 59, tzinfo=WARSAW)]
+    bot = make_bot(tmp_path, now=lambda: current[0])
+
+    first = make_interaction()
+    asyncio.run(bot.handle_command(first))
+
+    current[0] = datetime(2026, 12, 20, 0, 1, tzinfo=WARSAW)
+    next_day = make_interaction()
+    asyncio.run(bot.handle_command(next_day))
+
+    assert first.response.sent[0]["ephemeral"] is False
+    assert next_day.response.sent[0]["ephemeral"] is False
+    daily_state = json.loads((tmp_path / "state" / DAILY_FILENAME).read_text(encoding="utf-8"))
+    assert daily_state["date"] == "2026-12-20"
+    assert daily_state["claims"] == {str(USER_ID): "testosaurus"}
+
+
+def test_command_claim_persists_across_restart(tmp_path: Path) -> None:
+    def fixed_now() -> datetime:
+        return datetime(2026, 12, 19, 12, 0, tzinfo=WARSAW)
+
+    first_bot = make_bot(tmp_path, now=fixed_now)
+    first = make_interaction()
+    asyncio.run(first_bot.handle_command(first))
+
+    second_bot = make_bot(tmp_path, now=fixed_now)
+    repeat = make_interaction()
+    asyncio.run(second_bot.handle_command(repeat))
+
+    assert first.response.sent[0]["ephemeral"] is False
+    assert repeat.response.sent[0]["ephemeral"] is True
 
 
 def test_draw_error_reports_ephemeral_failure(tmp_path: Path, monkeypatch: Any) -> None:
@@ -158,6 +238,7 @@ def test_draw_error_reports_ephemeral_failure(tmp_path: Path, monkeypatch: Any) 
     assert len(interaction.response.sent) == 1
     assert interaction.response.sent[0]["ephemeral"] is True
     assert "Nie udało się" in interaction.response.sent[0]["content"]
+    assert not (tmp_path / "state" / DAILY_FILENAME).exists()
 
 
 def test_missing_image_reports_ephemeral_failure(tmp_path: Path) -> None:
@@ -172,3 +253,4 @@ def test_missing_image_reports_ephemeral_failure(tmp_path: Path) -> None:
     assert message["ephemeral"] is True
     assert message["embed"] is None
     assert "Nie udało się" in message["content"]
+    assert not (tmp_path / "state" / DAILY_FILENAME).exists()

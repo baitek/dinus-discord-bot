@@ -5,18 +5,19 @@ from pathlib import Path
 import pytest
 
 from dinus_bot.content import BasicData, Fact, ImageCredit
-from dinus_bot.embeds import BASIC_DATA_FIELD_NAME, EMBED_COLOR, FOOTER_TEXT, build_fact_embed
+from dinus_bot.embeds import BASIC_DATA_FIELD_NAME, EMBED_COLOR, build_fact_embed
 
 
 def make_fact(
     image_file: str = "assets/dinosaurs/test.jpg",
     basic_data: BasicData | None = None,
+    fact_pl: str = "Testozaur jest polskim dinozaurem.",
 ) -> Fact:
     return Fact(
         id="testosaurus",
         source_name="Testosaurus",
         display_name="Testozaur",
-        fact_pl="To jest polski fakt o testozaurze.",
+        fact_pl=fact_pl,
         basic_data=basic_data
         or BasicData(
             time="150-145 mln lat temu",
@@ -42,9 +43,9 @@ def test_build_fact_embed_matches_content_and_credit(tmp_path: Path) -> None:
 
     embed, file = build_fact_embed(make_fact(), tmp_path)
 
-    assert embed.title == "Testozaur"
+    assert embed.title == "**Testozaur** to Twój dinozaur na dziś!!"
     assert embed.url == "https://commons.wikimedia.org/wiki/File:Testosaurus.jpg"
-    assert embed.description == "To jest polski fakt o testozaurze."
+    assert embed.description == "**Testozaur** jest polskim dinozaurem."
     assert embed.color.value == EMBED_COLOR
     field = embed.fields[0]
     assert field.name == BASIC_DATA_FIELD_NAME
@@ -52,10 +53,9 @@ def test_build_fact_embed_matches_content_and_credit(tmp_path: Path) -> None:
         "Czas: 150-145 mln lat temu\nDługość: 9 m\nWysokość: 4 m\nWaga: 2 t\nPokarm: rośliny"
     )
     assert field.inline is False
-    assert embed.author.name == "Ilustracja: Jan Artysta · CC BY-SA 4.0"
-    assert embed.author.url == "https://creativecommons.org/licenses/by-sa/4.0"
+    assert embed.author.name is None
     assert embed.image.url == "attachment://testosaurus.jpg"
-    assert embed.footer.text == FOOTER_TEXT
+    assert embed.footer.text is None
     assert file.filename == "testosaurus.jpg"
 
 

@@ -95,11 +95,23 @@
     {
       "id": "acrocanthosaurus",
       "source_name": "Acrocanthosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Akrokantozaur",
+      "fact_pl": "Akrokantozaur był jednym z największych drapieżników wczesnej kredy w Ameryce Północnej i osiągał ponad 11 metrów długości. Miał bardzo wysokie wyrostki kolczyste kręgów, które prawdopodobnie tworzyły grzebień mięśniowy biegnący od szyi przez grzbiet i biodra aż po górną część ogona.",
+      "basic_data": {
+        "time": "125-100 mln lat temu",
+        "length": "11-11,5 m",
+        "height": null,
+        "weight": "4,4-8,4 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/acrocanthosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -235,11 +247,23 @@
     {
       "id": "alamosaurus",
       "source_name": "Alamosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Alamozaur",
+      "fact_pl": "Alamozaur był jednym z nielicznych zauropodów żyjących w Ameryce Północnej po blisko 30-milionowej przerwie w zapisie kopalnym. Dorosłe osobniki mogły osiągać około 26 metrów długości i ważyć 30-35 ton.",
+      "basic_data": {
+        "time": "68-66 mln lat temu",
+        "length": "ok. 26 m",
+        "height": "5 m (w kłębie)",
+        "weight": "30-35 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/alamosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alamosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -675,11 +699,23 @@
     {
       "id": "anzu",
       "source_name": "Anzu",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Anzu",
+      "fact_pl": "Anzu był dużym owiraptorozaurem żyjącym pod koniec kredy w Ameryce Północnej i osiągał 3,5-3,75 metra długości. Miał wysoki grzebień na czaszce, bezzębny dziób i długie przednie łapy z zakrzywionymi pazurami, a dziennikarze nazwali go „kurą z piekła”.",
+      "basic_data": {
+        "time": "67,2-66 mln lat temu",
+        "length": "3,5-3,75 m",
+        "height": "1,5 m (w biodrach)",
+        "weight": "200-300 kg",
+        "diet": "prawdopodobnie rośliny i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/anzu.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anzu_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1101,11 +1137,23 @@
     {
       "id": "barosaurus",
       "source_name": "Barosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Barozaur",
+      "fact_pl": "Barozaur był ogromnym zauropodem z grupy diplodoków, żyjącym w późnej jurze i osiągającym 25-27 metrów długości. Miał dłuższą szyję i krótszy ogon od diplodoka, a jego zmontowany szkielet w Royal Ontario Museum ma około 27,5 metra długości.",
+      "basic_data": {
+        "time": "152-150 mln lat temu",
+        "length": "25-27 m",
+        "height": null,
+        "weight": "12-20 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/barosaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Barosaurus_lentus1.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -1461,21 +1509,45 @@
     {
       "id": "caudipteryx",
       "source_name": "Caudipteryx",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Kaudipteryks",
+      "fact_pl": "Kaudipteryks był niewielkim, upierzonym owiraptorozaurem żyjącym we wczesnej kredzie na terenie dzisiejszych Chin. Na dłoniach i ogonie miał długie, symetryczne pióra, a w jamie brzusznej zachowały się gastrolity; prawdopodobnie był wszystkożerny.",
+      "basic_data": {
+        "time": "ok. 124,6 mln lat temu",
+        "length": "72,5-89 cm",
+        "height": null,
+        "weight": "ok. 5 kg",
+        "diet": "prawdopodobnie rośliny i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/caudipteryx.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Caudipteryx_TD.png"
+      },
       "excluded_reason": null
     },
     {
       "id": "centrosaurus",
       "source_name": "Centrosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Centrozaur",
+      "fact_pl": "Centrozaur był rogatym ceratopsem z późnej kredy Alberty. Na nosie miał pojedynczy duży róg, a brzegi jego kryzy zdobiły małe rożki; w Kanadzie znaleziono wielkie cmentarzysko z tysiącami osobników tego gatunku.",
+      "basic_data": {
+        "time": "76,5-75,5 mln lat temu",
+        "length": "5-5,5 m",
+        "height": null,
+        "weight": "2-2,5 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/centrosaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Centrosaurus.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1573,11 +1645,23 @@
     {
       "id": "chasmosaurus",
       "source_name": "Chasmosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Chasmozaur",
+      "fact_pl": "Chasmozaur był ceratopsem żyjącym w późnej kredzie na terenie dzisiejszej Alberty. Jego nazwa, „jaszczur z otworami”, nawiązuje do bardzo dużych okien w kryzie, a dorosłe osobniki mogły mieć około 4,8 metra długości.",
+      "basic_data": {
+        "time": "77-74 mln lat temu",
+        "length": "ok. 4,8 m",
+        "height": null,
+        "weight": "ok. 2 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/chasmosaurus.jpg",
+        "author": "Nobu Tamura",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chasmosaurus_BW.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -1653,11 +1737,23 @@
     {
       "id": "citipati",
       "source_name": "Citipati",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Citipati",
+      "fact_pl": "Citipati był dużym owiraptorem z późnej kredy Mongolii, osiągającym 2,5-2,9 metra długości i mającym wysoki grzebień na głowie. Skamieniałości dorosłych osobników znaleziono w pozycji wysiadywania gniazd, co sugeruje troskę o potomstwo podobną do ptaków.",
+      "basic_data": {
+        "time": "75-71 mln lat temu",
+        "length": "2,5-2,9 m",
+        "height": null,
+        "weight": "75-110 kg",
+        "diet": "prawdopodobnie rośliny i drobne zwierzęta"
+      },
+      "image": {
+        "file": "assets/dinosaurs/citipati.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Citipati_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1911,11 +2007,23 @@
     {
       "id": "daspletosaurus",
       "source_name": "Daspletosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Daspletozaur",
+      "fact_pl": "Daspletozaur był dużym tyranozaurem z późnej kredy, osiągającym 8,5-9 metrów długości i ważącym 2-3 tony. Miał masywną czaszkę o długości ponad metra, a odciski skóry wskazują, że pokrywały go małe, wielokątne łuski.",
+      "basic_data": {
+        "time": "79-74,4 mln lat temu",
+        "length": "8,5-9 m",
+        "height": "2,2 m (w biodrach)",
+        "weight": "2-3 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/daspletosaurus.jpg",
+        "author": "Bohdan 993",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Daspletosaurus_reconstruction.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -2523,11 +2631,23 @@
     {
       "id": "eoraptor",
       "source_name": "Eoraptor",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Eoraptor",
+      "fact_pl": "Eoraptor był jednym z najwcześniejszych znanych dinozaurów i żył w późnym triasie na terenie dzisiejszej Argentyny. Miał zróżnicowane zęby, od zakrzywionych i piłkowanych po liściowate, co sugeruje, że był wszystkożerny.",
+      "basic_data": {
+        "time": "231,4-228,9 mln lat temu",
+        "length": "1,2-1,3 m",
+        "height": null,
+        "weight": "do 10 kg",
+        "diet": "prawdopodobnie rośliny i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/eoraptor.jpg",
+        "author": "Nobu Tamura",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eoraptor_NT_small.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -3021,11 +3141,23 @@
     {
       "id": "gorgosaurus",
       "source_name": "Gorgosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Gorgozaur",
+      "fact_pl": "Gorgozaur był dużym tyranozaurem żyjącym w późnej kredzie na terenie dzisiejszej Alberty. Dorosłe osobniki osiągały 8-9 metrów długości i ważyły 2-3 tony, a znaleziony młody osobnik miał około 4 metrów długości.",
+      "basic_data": {
+        "time": "76,5-73 mln lat temu",
+        "length": "8-9 m",
+        "height": null,
+        "weight": "2-3 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/gorgosaurus.jpg",
+        "author": "Nobu Tamura",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gorgosaurus_BW.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -3213,11 +3345,23 @@
     {
       "id": "heterodontosaurus",
       "source_name": "Heterodontosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Heterodontozaur",
+      "fact_pl": "Heterodontozaur był niewielkim dinozaurem z wczesnej jury żyjącym na terenie dzisiejszej południowej Afryki, osiągającym 1,18-1,75 metra długości. Miał trzy rodzaje zębów: siekaczopodobne, długie kły i dłutowate zęby policzkowe, a jego nazwa znaczy „jaszczur o różnych zębach”.",
+      "basic_data": {
+        "time": "200-190 mln lat temu",
+        "length": "1,18-1,75 m",
+        "height": null,
+        "weight": "2-10 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/heterodontosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -3807,11 +3951,23 @@
     {
       "id": "kosmoceratops",
       "source_name": "Kosmoceratops",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Kosmoceratops",
+      "fact_pl": "Kosmoceratops żył w późnej kredzie na terenie dzisiejszego Utah i osiągał około 4,5 metra długości. Miał piętnaście rogów i rożkowatych struktur, w tym dziesięć haczykowatych wyrostków na kryzie, co czyniło jego czaszkę najbardziej ozdobną wśród znanych dinozaurów.",
+      "basic_data": {
+        "time": "76-75,9 mln lat temu",
+        "length": "ok. 4,5 m",
+        "height": null,
+        "weight": "1,2 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/kosmoceratops.jpg",
+        "author": "Nobu Tamura",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kosmoceratops_NT.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -4249,11 +4405,23 @@
     {
       "id": "lythronax",
       "source_name": "Lythronax",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Lythronax",
+      "fact_pl": "Lythronax był jednym z najstarszych znanych tyranozaurów i żył pod koniec kredy na terenie dzisiejszego Utah. Jego nazwa znaczy „król krwi”, a dorosłe osobniki osiągały od 5 do 8 metrów długości.",
+      "basic_data": {
+        "time": "81,9-81,5 mln lat temu",
+        "length": "5-8 m",
+        "height": null,
+        "weight": "0,5-2,5 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/lythronax.jpg",
+        "author": "Danny Cicchetti",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lythronax_restoration.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -4383,11 +4551,23 @@
     {
       "id": "mamenchisaurus",
       "source_name": "Mamenchisaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Mamenchizaur",
+      "fact_pl": "Mamenchizaur był chińskim zauropodem znanym z niezwykle długiej szyi, która mogła stanowić prawie połowę długości ciała. U jednego z gatunków szyję oszacowano na około 12 metrów, a całe zwierzę mogło mieć od 15 do 26 metrów długości.",
+      "basic_data": {
+        "time": "161-114,4 mln lat temu",
+        "length": "15-26 m",
+        "height": null,
+        "weight": "5-25 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/mamenchisaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -4423,11 +4603,23 @@
     {
       "id": "mapusaurus",
       "source_name": "Mapusaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Mapuzaur",
+      "fact_pl": "Mapuzaur był ogromnym karcharodontozaurem żyjącym we wczesnej kredzie na terenie dzisiejszej Argentyny. Szczątki od siedmiu do dziewięciu osobników znaleziono w jednym miejscu, co może wskazywać, że polowały w grupach.",
+      "basic_data": {
+        "time": "ok. 106 mln lat temu",
+        "length": "10,2-12,6 m",
+        "height": null,
+        "weight": "6-8 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/mapusaurus.jpg",
+        "author": "Mario Lanzas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mapusaurus_reconstruction.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -4463,11 +4655,23 @@
     {
       "id": "massospondylus",
       "source_name": "Massospondylus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Masospondyl",
+      "fact_pl": "Masospondyl był wczesnojurajskim zauropodomorfem żyjącym na terenie dzisiejszej południowej Afryki. Znaleziono gniazda z jajami i zarodkami, które należą do najstarszych znanych szczątków zarodków owodniowców, a młode prawdopodobnie wykluwały się jako czworonogi.",
+      "basic_data": {
+        "time": "201-184 mln lat temu",
+        "length": "4,3-5 m",
+        "height": null,
+        "weight": "137-195 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/massospondylus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Massospondylus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -4747,11 +4951,23 @@
     {
       "id": "mussaurus",
       "source_name": "Mussaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Muszaur",
+      "fact_pl": "Muszaur zawdzięcza nazwę maleńkim szkieletom piskląt, które miały tylko około 20 centymetrów długości. Dorosłe osobniki osiągały jednak do 8 metrów długości i ważyły 1,2-1,6 tony, a znaleziska ponad 100 jaj i szczątków 80 osobników sugerują złożone zachowania społeczne.",
+      "basic_data": {
+        "time": "ok. 193 mln lat temu",
+        "length": "do 8 m",
+        "height": null,
+        "weight": "1,2-1,6 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/mussaurus.jpg",
+        "author": "Sauropodomorph",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mussaurus_patagonicus_life_restoration.png"
+      },
       "excluded_reason": null
     },
     {
@@ -4837,11 +5053,23 @@
     {
       "id": "nasutoceratops",
       "source_name": "Nasutoceratops",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Nasutoceratops",
+      "fact_pl": "Nasutoceratops żył w późnej kredzie na terenie dzisiejszego Utah i osiągał około 4,5 metra długości. Miał duży, wysoki nos oraz skierowane do przodu rogi nad oczami, które były najdłuższymi znanymi rogami wśród centrozaurynów i przypominały rogi bydła z Teksasu.",
+      "basic_data": {
+        "time": "75,9-75,5 mln lat temu",
+        "length": "ok. 4,5 m",
+        "height": null,
+        "weight": "ok. 1,5 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/nasutoceratops.jpg",
+        "author": "TotalDino",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nasutoceratops_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -4927,11 +5155,23 @@
     {
       "id": "nigersaurus",
       "source_name": "Nigersaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Nigerzaur",
+      "fact_pl": "Nigerzaur był zauropodem żyjącym we wczesnej kredzie na terenie dzisiejszego Nigru. Miał szeroki pysk z ponad 500 zębami, które wymieniał średnio co 14 dni, a jego głowa prawdopodobnie była stale opuszczona nisko, gdy zjadał miękkie rośliny.",
+      "basic_data": {
+        "time": "115-105 mln lat temu",
+        "length": "9-14,1 m",
+        "height": null,
+        "weight": "1,9-4 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/nigersaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nigersaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -5217,11 +5457,23 @@
     {
       "id": "oviraptor",
       "source_name": "Oviraptor",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Owiraptor",
+      "fact_pl": "Owiraptor żył w późnej kredzie na terenie dzisiejszej Mongolii i osiągał 1,6-2 metra długości. Jego nazwa znaczy „złodziej jaj”, ale okazy znalezione w pozycji wysiadywania gniazd pokazują, że prawdopodobnie opiekował się jajami, a nie je kradł.",
+      "basic_data": {
+        "time": "75-71 mln lat temu",
+        "length": "1,6-2 m",
+        "height": null,
+        "weight": "33-40 kg",
+        "diet": "prawdopodobnie rośliny i drobne zwierzęta"
+      },
+      "image": {
+        "file": "assets/dinosaurs/oviraptor.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oviraptor_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -5269,11 +5521,23 @@
     {
       "id": "pachyrhinosaurus",
       "source_name": "Pachyrhinosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Pachyrinozaur",
+      "fact_pl": "Pachyrinozaur był ceratopsem z późnej kredy Ameryki Północnej, a największe gatunki osiągały 6-8 metrów długości i ważyły 3-4 tony. Zamiast rogów na nosie i nad oczami miał masywne, płaskie guzy kostne, a na nosie jeden z nich mógł mieć nawet 43 centymetry średnicy.",
+      "basic_data": {
+        "time": "73,5-71 mln lat temu",
+        "length": "5-8 m",
+        "height": null,
+        "weight": "2-4 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/pachyrhinosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -5785,11 +6049,23 @@
     {
       "id": "psittacosaurus",
       "source_name": "Psittacosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Psitakozaur",
+      "fact_pl": "Psitakozaur był niewielkim ceratopsem z wczesnej kredy Azji, nazwanym „papuzim jaszczurem” z powodu mocnego, zakrzywionego dzioba. Był jednym z najbardziej zróżnicowanych rodzajów dinozaurów, a na ogonie niektórych okazów zachowały się długie, szczeciniaste struktury.",
+      "basic_data": {
+        "time": "125-105 mln lat temu",
+        "length": "do 2,5 m",
+        "height": null,
+        "weight": "do 20 kg",
+        "diet": "rośliny i nasiona"
+      },
+      "image": {
+        "file": "assets/dinosaurs/psittacosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -6577,11 +6853,23 @@
     {
       "id": "sinosauropteryx",
       "source_name": "Sinosauropteryx",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Sinozauropteryks",
+      "fact_pl": "Sinozauropteryks był niewielkim, upierzonym teropodem z wczesnej kredy Chin. Jako pierwszy nieptasi dinozaur doczekał się opisu barw życia na podstawie skamieniałości: miał dwubarwne ciało i pręgowany ogon, a w jego żołądku znaleziono szczątki jaszczurki.",
+      "basic_data": {
+        "time": "125,46-124,12 mln lat temu",
+        "length": "68 cm-1,07 m",
+        "height": null,
+        "weight": "0,55-0,99 kg",
+        "diet": "jaszczurki i drobne ssaki"
+      },
+      "image": {
+        "file": "assets/dinosaurs/sinosauropteryx.jpg",
+        "author": "Conty",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_color_pattern_(feathers).JPG"
+      },
       "excluded_reason": null
     },
     {
@@ -8005,11 +8293,23 @@
     {
       "id": "yutyrannus",
       "source_name": "Yutyrannus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Yutyrannus",
+      "fact_pl": "Yutyrannus był wczesnym tyranozauroidem żyjącym około 125 milionów lat temu na terenie dzisiejszych Chin. Jego nazwa znaczy „upierzony tyran”, a trzy znalezione osobniki są największymi znanymi dinozaurami, u których zachowały się bezpośrednie dowody na obecność piór.",
+      "basic_data": {
+        "time": "ok. 125 mln lat temu",
+        "length": "7,5-10 m",
+        "height": null,
+        "weight": "1,1-1,4 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/yutyrannus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yutyrannus_TD.png"
+      },
       "excluded_reason": null
     },
     {

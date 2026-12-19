@@ -7,7 +7,8 @@ ENV_FILE ?= deploy/docker.env
 STATE_VOLUME ?= dinus-state
 
 .PHONY: help install run test lint format format-check content import-source missing-report check \
-	docker-env docker-build docker-deploy docker-down docker-logs docker-ps
+	reset-state docker-env docker-build docker-deploy docker-down docker-reset-state docker-logs \
+	docker-ps
 
 help:
 	@echo "Local development:"
@@ -21,12 +22,14 @@ help:
 	@echo "  make import-source   Import the upstream list into the catalog"
 	@echo "  make missing-report  Regenerate the missing-image report"
 	@echo "  make check           Run tests, lint, format check, and content check"
+	@echo "  make reset-state     Delete local deck and daily claim state"
 	@echo ""
 	@echo "Raspberry Pi deployment:"
 	@echo "  make docker-env      Create $(ENV_FILE) from the example"
 	@echo "  make docker-build    Build the $(IMAGE) image"
 	@echo "  make docker-deploy   Build the image and replace $(CONTAINER)"
 	@echo "  make docker-down     Stop and remove $(CONTAINER)"
+	@echo "  make docker-reset-state  Clear Docker state and redeploy $(CONTAINER)"
 	@echo "  make docker-logs     Follow $(CONTAINER) logs"
 	@echo "  make docker-ps       Show $(CONTAINER) status"
 
@@ -67,7 +70,25 @@ missing-report: .venv/.installed
 	$(PYTHON) scripts/update_missing_report.py
 
 check: test lint format-check content
-	git diff --check
+	git --no-pager diff --check
+
+reset-state:
+	@state_dir="$$( \
+		if [ -f .env ]; then \
+			set -a; . ./.env >/dev/null 2>&1; set +a; \
+		fi; \
+		if [ -n "$${DINUS_STATE_DIR:-}" ]; then \
+			printf '%s' "$${DINUS_STATE_DIR}"; \
+		else \
+			printf '%s' "$${XDG_STATE_HOME:-$$HOME/.local/state}/dinus-bot"; \
+		fi \
+	)"; \
+	if [ -e "$$state_dir/deck.json" ] || [ -e "$$state_dir/daily.json" ]; then \
+		rm -f "$$state_dir/deck.json" "$$state_dir/daily.json"; \
+		echo "Cleared local state in $$state_dir."; \
+	else \
+		echo "No local state found in $$state_dir."; \
+	fi
 
 docker-env:
 	@if [ ! -f "$(ENV_FILE)" ]; then cp deploy/docker.env.example "$(ENV_FILE)"; chmod 600 "$(ENV_FILE)"; echo "Created $(ENV_FILE). Edit it before deploying."; else chmod 600 "$(ENV_FILE)"; echo "$(ENV_FILE) already exists."; fi
@@ -82,6 +103,15 @@ docker-deploy: docker-build
 
 docker-down:
 	-$(DOCKER) rm -f "$(CONTAINER)"
+
+docker-reset-state: docker-build
+	@test -f "$(ENV_FILE)" || { echo "Missing $(ENV_FILE). Run: make docker-env"; exit 1; }
+	-$(DOCKER) rm -f "$(CONTAINER)" >/dev/null 2>&1
+	@if $(DOCKER) volume inspect "$(STATE_VOLUME)" >/dev/null 2>&1; then \
+		$(DOCKER) volume rm "$(STATE_VOLUME)" >/dev/null; \
+	fi
+	$(DOCKER) run -d --name "$(CONTAINER)" --restart unless-stopped --env-file "$(ENV_FILE)" --mount type=volume,source="$(STATE_VOLUME)",destination=/state "$(IMAGE)"
+	@echo "Cleared Docker state in volume $(STATE_VOLUME) and redeployed $(CONTAINER)."
 
 docker-logs:
 	$(DOCKER) logs -f "$(CONTAINER)"

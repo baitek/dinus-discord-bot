@@ -12,11 +12,11 @@ def test_repository_content_is_valid_and_complete() -> None:
     counts = catalog.counts()
 
     assert len(catalog.entries) == 756
-    assert counts == {"draft": 706, "needs_image": 0, "excluded": 0, "ready": 50}
-    assert len(catalog.ready_facts) == 50
+    assert counts == {"draft": 681, "needs_image": 0, "excluded": 0, "ready": 75}
+    assert len(catalog.ready_facts) == 75
 
     image_files = {fact.image.file for fact in catalog.ready_facts}
-    assert len(image_files) == 50
+    assert len(image_files) == 75
     for fact in catalog.ready_facts:
         assert fact.display_name
         assert fact.fact_pl

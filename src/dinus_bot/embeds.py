@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import discord
@@ -7,7 +8,6 @@ import discord
 from dinus_bot.content import BasicData, Fact
 
 EMBED_COLOR = 0x8A9A5B  # Moss green.
-FOOTER_TEXT = "Dinuś · Wikimedia Commons"
 BASIC_DATA_FIELD_NAME = "Podstawowe dane"
 
 
@@ -27,6 +27,15 @@ def _basic_data_lines(basic_data: BasicData) -> list[str]:
     return lines
 
 
+def _bold_dinosaur_name(display_name: str, fact_pl: str) -> str:
+    pattern = rf"(?<!\w){re.escape(display_name)}\w*"
+    match = re.search(pattern, fact_pl, flags=re.IGNORECASE)
+    if match is None:
+        return fact_pl
+    start, end = match.span()
+    return f"{fact_pl[:start]}**{fact_pl[start:end]}**{fact_pl[end:]}"
+
+
 def build_fact_embed(fact: Fact, content_root: Path) -> tuple[discord.Embed, discord.File]:
     image_path = Path(content_root) / fact.image.file
     if not image_path.is_file():
@@ -34,9 +43,9 @@ def build_fact_embed(fact: Fact, content_root: Path) -> tuple[discord.Embed, dis
 
     attachment_name = f"{fact.id}{image_path.suffix.lower()}"
     embed = discord.Embed(
-        title=fact.display_name,
+        title=f"**{fact.display_name}** to Twój dinozaur na dziś!!",
         url=fact.image.source_url,
-        description=fact.fact_pl,
+        description=_bold_dinosaur_name(fact.display_name, fact.fact_pl),
         color=EMBED_COLOR,
     )
     embed.add_field(
@@ -44,12 +53,7 @@ def build_fact_embed(fact: Fact, content_root: Path) -> tuple[discord.Embed, dis
         value="\n".join(_basic_data_lines(fact.basic_data)),
         inline=False,
     )
-    embed.set_author(
-        name=f"Ilustracja: {fact.image.author} · {fact.image.license}",
-        url=fact.image.license_url,
-    )
     embed.set_image(url=f"attachment://{attachment_name}")
-    embed.set_footer(text=FOOTER_TEXT)
 
     file = discord.File(str(image_path), filename=attachment_name)
     return embed, file

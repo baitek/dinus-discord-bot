@@ -1,19 +1,19 @@
 # Dinuś
 
-Dinuś is a small Discord bot that posts random facts about dinosaurs in Polish with an image from Wikimedia Commons. It runs on a Raspberry Pi in a Docker container. At runtime it uses only bundled content.
+Dinuś is a small Discord bot that tells each user which dinosaur they are today and posts a matching Polish fact with an image from Wikimedia Commons. It runs on a Raspberry Pi in a Docker container. At runtime it uses only bundled content.
 
 ## What it does
 
 - Adds one server slash command, `/dinuś`.
-- The command works only in the configured server and dedicated channel. The bot posts the embed publicly in that channel. In any other channel the bot sends an ephemeral message with the ID of the configured channel.
+- `/dinuś` works only in the configured server and dedicated channel, suggested name `#jakim-dinozaurem-jestem` (or the playful `#jakim-dinusiem-jestem`). The bot posts the embed publicly in that channel. In any other channel the bot sends an ephemeral message with the ID of the configured channel.
+- Each user can draw once per calendar date, not once per 24 hours. A repeat command that day gets an ephemeral reply with the assigned dinosaur. The date uses `DINUS_TIMEZONE`, which defaults to `Europe/Warsaw`.
+- The bot draws facts from a persistent no-repeat deck, so published facts do not repeat until every ready fact is used.
 - Each post is one embed with these parts:
-  - a moss-green accent and the dinosaur's Polish name linked to its Wikimedia Commons file page,
-  - a Polish fact,
+  - a moss-green accent and the title `**<dinozaur>** to Twój dinozaur na dziś!!` linked to its Wikimedia Commons file page,
+  - a Polish fact with the dinosaur name in bold,
   - a `Podstawowe dane` field with time period, length, optional height, weight, and diet in Polish,
-  - the author and license line `Ilustracja: {author} · {license}` with a link to the license,
-  - a bundled image attachment,
-  - the footer `Dinuś · Wikimedia Commons`.
-- The bot draws facts without repeats until it uses every ready fact. After all ready facts are used, the bot shuffles the deck again. It saves the remaining deck after every draw, so the order continues after a restart.
+  - a bundled image attachment.
+- The bot draws facts without repeats until it uses every ready fact. After all ready facts are used, the bot shuffles the deck again. It saves the remaining deck after every draw, so the order continues after a restart. Daily claims are also saved, so a restart does not allow another daily draw.
 - The bot uses no privileged Discord intents. It needs only View Channels, Send Messages, Embed Links, and Attach Files.
 - At runtime the bot does not download images or call external APIs. It connects only to Discord. A separate manual script imports content.
 
@@ -87,7 +87,7 @@ It also enforces these rules for basic data.
 - Each basic-data value is at most 120 characters.
 - Other statuses must have `basic_data` set to `null`.
 
-The catalog contains all 756 entries from the upstream list. 50 entries are `ready`; the other 706 are `draft`.
+The catalog contains all 756 entries from the upstream list. 75 entries are `ready`; the other 681 are `draft`.
 
 ### Content workflow
 
@@ -141,7 +141,7 @@ Run all checks.
 make check
 ```
 
-Run individual checks with `make test`, `make lint`, `make format-check`, and `make content`. Run `make format` to format code. Run `make import-source` or `make missing-report` for content updates. Run `make help` to list all targets.
+Run individual checks with `make test`, `make lint`, `make format-check`, and `make content`. Run `make format` to format code. Run `make import-source` or `make missing-report` for content updates. Run `make reset-state` to delete the local `deck.json` and `daily.json` while the local bot is stopped. Run `make help` to list all targets.
 
 At startup the bot validates `data/catalog.json`, its image files, and the missing-image report. It also syncs the `/dinuś` command to the server in `DISCORD_GUILD_ID`.
 
@@ -151,26 +151,27 @@ At startup the bot validates `data/catalog.json`, its image files, and the missi
 | --- | --- | --- |
 | `DISCORD_BOT_TOKEN` | Yes | Discord bot token from the Bot tab. Do not commit the real token. |
 | `DISCORD_GUILD_ID` | Yes | Discord server ID where the bot registers and accepts `/dinuś`. |
-| `DISCORD_CHANNEL_ID` | Yes | Dedicated channel ID where `/dinuś` posts. |
-| `DINUS_STATE_DIR` | No | Directory for deck state. Defaults to `$XDG_STATE_HOME/dinus-bot` or `~/.local/state/dinus-bot`. |
+| `DISCORD_CHANNEL_ID` | Yes | Dedicated channel ID where `/dinuś` posts, suggested name `#jakim-dinozaurem-jestem`. |
+| `DINUS_STATE_DIR` | No | Directory for deck and daily claim state. Defaults to `$XDG_STATE_HOME/dinus-bot` or `~/.local/state/dinus-bot`. |
 | `DINUS_LOG_LEVEL` | No | `DEBUG`, `INFO`, `WARNING`, `ERROR`, or `CRITICAL`. Defaults to `INFO`. |
+| `DINUS_TIMEZONE` | No | IANA timezone that defines the calendar date for `/dinuś`. Defaults to `Europe/Warsaw`. |
 | `DINUS_CONTENT_ROOT` | No | Repository or content directory when the bot starts outside it. Defaults to the current working directory. |
 
-The bot stores deck state in one `deck.json` file in the state directory. It writes the file atomically with mode `0600` after every draw. It does not use a database.
+The bot stores deck state in `deck.json` and daily claims in `daily.json` in the state directory. It writes each file atomically with mode `0600` after every draw or claim, and keeps only the active date in `daily.json`. It does not use a database.
 
 ## Discord setup
 
 1. Create an application in the Discord Developer Portal and add a bot user.
 2. Copy the bot token from the Bot tab into `DISCORD_BOT_TOKEN`. Click Reset Token if you need a new copy. The OAuth2 client secret is a different value.
 3. Invite the bot to your server with the `bot` and `applications.commands` scopes and the permissions View Channels, Send Messages, Embed Links, and Attach Files.
-4. Enable Developer Mode in Discord, copy the server ID and the channel ID, and set `DISCORD_GUILD_ID` and `DISCORD_CHANNEL_ID`.
+4. Enable Developer Mode in Discord, copy the server ID and the channel ID, and set `DISCORD_GUILD_ID` and `DISCORD_CHANNEL_ID`. Use a channel named `#jakim-dinozaurem-jestem` or `#jakim-dinusiem-jestem`. Leave `DINUS_TIMEZONE` unset for `Europe/Warsaw` or set another IANA timezone.
 5. Do not enable privileged intents. The bot needs none.
 
 The bot registers `/dinuś` for one server and syncs it at startup.
 
 ## Raspberry Pi deployment
 
-The `Dockerfile` builds a container image with the bot, `data/catalog.json`, and `assets/dinosaurs`. The container runs as the unprivileged `dinus` user and keeps deck state in `/state`.
+The `Dockerfile` builds a container image with the bot, `data/catalog.json`, and `assets/dinosaurs`. The container runs as the unprivileged `dinus` user and keeps deck and daily claim state in `/state`.
 
 On the Pi, install Docker and GNU Make, then run these commands from a repository checkout.
 
@@ -182,6 +183,6 @@ make docker-deploy
 
 `make docker-deploy` builds the image and replaces the `dinus-bot` container with the new one. Check the container status and logs with `make docker-ps` and `make docker-logs`.
 
-To deploy new code or content, run `make docker-deploy` again. The `dinus-state` volume keeps the deck state across replacements. Run `make docker-down` to stop and remove the container.
+To deploy new code or content, run `make docker-deploy` again. The `dinus-state` volume keeps the deck and daily claim state across replacements. To clear that state and redeploy a fresh container, run `make docker-reset-state`. Run `make docker-down` to stop and remove the container.
 
 To change the image name, container name, environment file, state volume, or Docker command, pass Make variables such as `make docker-deploy IMAGE=my-dinus-bot`.

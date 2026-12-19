@@ -4,8 +4,10 @@ import os
 from collections.abc import Mapping
 from dataclasses import dataclass
 from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 VALID_LOG_LEVELS = {"DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"}
+DEFAULT_TIMEZONE = "Europe/Warsaw"
 
 
 class ConfigError(ValueError):
@@ -19,6 +21,7 @@ class Settings:
     channel_id: int
     state_dir: Path
     log_level: str = "INFO"
+    timezone: str = DEFAULT_TIMEZONE
 
 
 def _parse_snowflake(value: str, name: str) -> int:
@@ -54,9 +57,14 @@ def load_settings(env: Mapping[str, str] | None = None) -> Settings:
 
     guild_id = _parse_snowflake(values.get("DISCORD_GUILD_ID", ""), "DISCORD_GUILD_ID")
     channel_id = _parse_snowflake(values.get("DISCORD_CHANNEL_ID", ""), "DISCORD_CHANNEL_ID")
-
     state_dir_value = (values.get("DINUS_STATE_DIR") or "").strip()
     state_dir = Path(state_dir_value).expanduser() if state_dir_value else default_state_dir(values)
+
+    timezone_name = (values.get("DINUS_TIMEZONE") or "").strip() or DEFAULT_TIMEZONE
+    try:
+        ZoneInfo(timezone_name)
+    except (ZoneInfoNotFoundError, ValueError) as exc:
+        raise ConfigError("DINUS_TIMEZONE must be a valid IANA timezone name") from exc
 
     log_level = (values.get("DINUS_LOG_LEVEL") or "INFO").strip().upper()
     if log_level not in VALID_LOG_LEVELS:
@@ -69,4 +77,5 @@ def load_settings(env: Mapping[str, str] | None = None) -> Settings:
         channel_id=channel_id,
         state_dir=state_dir,
         log_level=log_level,
+        timezone=timezone_name,
     )

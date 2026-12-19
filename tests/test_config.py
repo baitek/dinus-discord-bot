@@ -22,6 +22,7 @@ def test_load_settings_valid() -> None:
     assert settings.channel_id == 987654321098765432
     assert settings.state_dir == Path("/tmp/dinus-state")
     assert settings.log_level == "DEBUG"
+    assert settings.timezone == "Europe/Warsaw"
 
 
 @pytest.mark.parametrize(
@@ -32,6 +33,7 @@ def test_load_settings_valid() -> None:
         ("DISCORD_GUILD_ID", "abc", "DISCORD_GUILD_ID must be a positive numeric"),
         ("DISCORD_CHANNEL_ID", "0", "DISCORD_CHANNEL_ID must be a positive numeric"),
         ("DISCORD_CHANNEL_ID", "-5", "DISCORD_CHANNEL_ID must be a positive numeric"),
+        ("DINUS_TIMEZONE", "Mars/Olympus", "DINUS_TIMEZONE must be a valid IANA timezone name"),
         ("DINUS_LOG_LEVEL", "LOUD", "DINUS_LOG_LEVEL must be one of"),
     ],
 )
@@ -40,6 +42,12 @@ def test_load_settings_rejects_invalid_values(key: str, value: str, match: str) 
     env[key] = value
     with pytest.raises(ConfigError, match=match):
         load_settings(env)
+
+
+def test_load_settings_uses_custom_timezone() -> None:
+    env = dict(VALID_ENV)
+    env["DINUS_TIMEZONE"] = "Europe/Paris"
+    assert load_settings(env).timezone == "Europe/Paris"
 
 
 def test_default_state_dir_uses_xdg_state_home() -> None:
