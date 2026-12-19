@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 
 import discord
 
-from dinus_bot.bot import COMMAND_NAME, DinusBot
+from dinus_bot.bot import COMMAND_NAME, REJECTION_DELETE_AFTER, DinusBot
 from dinus_bot.config import Settings
 from dinus_bot.content import BasicData, Catalog, CatalogEntry, ImageCredit
 from dinus_bot.daily import DAILY_FILENAME, DailyClaims
@@ -34,9 +34,18 @@ class FakeResponse:
         embed: discord.Embed | None = None,
         file: discord.File | None = None,
         ephemeral: bool = False,
+        delete_after: float | None = None,
     ) -> None:
         self._done = True
-        self.sent.append({"content": content, "embed": embed, "file": file, "ephemeral": ephemeral})
+        self.sent.append(
+            {
+                "content": content,
+                "embed": embed,
+                "file": file,
+                "ephemeral": ephemeral,
+                "delete_after": delete_after,
+            }
+        )
 
     def is_done(self) -> bool:
         return self._done
@@ -156,6 +165,7 @@ def test_command_rejects_other_channel_without_drawing(tmp_path: Path) -> None:
     assert message["ephemeral"] is True
     assert message["embed"] is None
     assert str(CHANNEL_ID) in message["content"]
+    assert message["delete_after"] == REJECTION_DELETE_AFTER
     assert not (tmp_path / "state" / DECK_FILENAME).exists()
     assert not (tmp_path / "state" / DAILY_FILENAME).exists()
 
@@ -167,6 +177,7 @@ def test_command_rejects_other_guild_without_drawing(tmp_path: Path) -> None:
     asyncio.run(bot.handle_command(interaction))
 
     assert interaction.response.sent[0]["ephemeral"] is True
+    assert interaction.response.sent[0]["delete_after"] == REJECTION_DELETE_AFTER
     assert not (tmp_path / "state" / DECK_FILENAME).exists()
     assert not (tmp_path / "state" / DAILY_FILENAME).exists()
 

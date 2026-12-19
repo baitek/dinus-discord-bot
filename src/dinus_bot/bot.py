@@ -21,6 +21,7 @@ logger = logging.getLogger(__name__)
 
 COMMAND_NAME = "dinuś"
 COMMAND_DESCRIPTION = "jakim dinozaurem dzisiaj jesteś??"
+REJECTION_DELETE_AFTER = 5.0
 
 
 class DinusBot(commands.Bot):
@@ -75,6 +76,7 @@ class DinusBot(commands.Bot):
             await interaction.response.send_message(
                 f"**/dinuś** działa tylko na kanale <#{self.settings.channel_id}>.",
                 ephemeral=True,
+                delete_after=REJECTION_DELETE_AFTER,
             )
             return
 

@@ -5,7 +5,7 @@ Dinuś is a small Discord bot that tells each user which dinosaur they are today
 ## What it does
 
 - Adds one server slash command, `/dinuś`.
-- `/dinuś` works only in the configured server and dedicated channel, suggested name `#jakim-dinozaurem-jestem` (or the playful `#jakim-dinusiem-jestem`). The bot posts the embed publicly in that channel. In any other channel the bot sends an ephemeral message with the ID of the configured channel.
+- `/dinuś` works only in the configured server and dedicated channel, suggested name `#jakim-dinozaurem-jestem` (or the playful `#jakim-dinusiem-jestem`). The bot posts the embed publicly in that channel. In any other channel the bot sends an ephemeral message with the ID of the configured channel that disappears after 5 seconds.
 - Each user can draw once per calendar date, not once per 24 hours. A repeat command that day gets an ephemeral reply with the assigned dinosaur. The date uses `DINUS_TIMEZONE`, which defaults to `Europe/Warsaw`.
 - The bot draws facts from a persistent no-repeat deck, so published facts do not repeat until every ready fact is used.
 - Each post is one embed with these parts:
