@@ -4,10 +4,27 @@ from pathlib import Path
 
 import discord
 
-from dinus_bot.content import Fact
+from dinus_bot.content import BasicData, Fact
 
 EMBED_COLOR = 0x8A9A5B  # Moss green.
 FOOTER_TEXT = "Dinuś · Wikimedia Commons"
+BASIC_DATA_FIELD_NAME = "Podstawowe dane"
+
+
+def _basic_data_lines(basic_data: BasicData) -> list[str]:
+    lines = [
+        f"Czas: {basic_data.time}",
+        f"Długość: {basic_data.length}",
+    ]
+    if basic_data.height is not None:
+        lines.append(f"Wysokość: {basic_data.height}")
+    lines.extend(
+        [
+            f"Waga: {basic_data.weight}",
+            f"Pokarm: {basic_data.diet}",
+        ]
+    )
+    return lines
 
 
 def build_fact_embed(fact: Fact, content_root: Path) -> tuple[discord.Embed, discord.File]:
@@ -21,6 +38,11 @@ def build_fact_embed(fact: Fact, content_root: Path) -> tuple[discord.Embed, dis
         url=fact.image.source_url,
         description=fact.fact_pl,
         color=EMBED_COLOR,
+    )
+    embed.add_field(
+        name=BASIC_DATA_FIELD_NAME,
+        value="\n".join(_basic_data_lines(fact.basic_data)),
+        inline=False,
     )
     embed.set_author(
         name=f"Ilustracja: {fact.image.author} · {fact.image.license}",

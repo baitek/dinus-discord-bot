@@ -8,6 +8,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -17,6 +18,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -26,6 +28,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -35,6 +38,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -44,6 +48,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -53,6 +58,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -62,6 +68,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -71,6 +78,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -80,6 +88,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -89,6 +98,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -98,6 +108,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -107,6 +118,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -116,6 +128,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -125,6 +138,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -134,6 +148,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -143,6 +158,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -152,6 +168,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -161,6 +178,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -170,6 +188,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -179,6 +198,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -188,6 +208,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -197,6 +218,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -206,6 +228,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -215,6 +238,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -224,6 +248,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -233,6 +258,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -242,6 +268,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -251,6 +278,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -260,16 +288,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "albertosaurus",
       "source_name": "Albertosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Albertozaur",
+      "fact_pl": "Albertozaur był dużym tyranozaurem żyjącym w późnej kredzie na terenie dzisiejszej Kanady. W Dry Island znaleziono szczątki 26 osobników w różnym wieku, co sugeruje, że dinozaury te mogły żyć w grupach.",
+      "basic_data": {
+        "time": "73-68 mln lat temu",
+        "length": "8-9 m",
+        "height": null,
+        "weight": "1,7-3 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/albertosaurus.jpg",
+        "author": "Connor Ashbridge",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Albertosaurus_sarcophagus.png"
+      },
       "excluded_reason": null
     },
     {
@@ -278,6 +320,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -287,6 +330,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -296,6 +340,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -305,6 +350,13 @@
       "status": "ready",
       "display_name": "Allozaur",
       "fact_pl": "Allozaur był jednym z największych drapieżników późnej jury. Miał ostre, piłkowane zęby i prawdopodobnie polował na wielkie roślinożerne dinozaury, takie jak stegozaury.",
+      "basic_data": {
+        "time": "156-143 mln lat temu",
+        "length": "7-9 m",
+        "height": null,
+        "weight": "1,7-2,7 t",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/allosaurus.jpg",
         "author": "Fred Wierum",
@@ -320,6 +372,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -329,6 +382,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -338,6 +392,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -347,6 +402,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -356,6 +412,13 @@
       "status": "ready",
       "display_name": "Amargazaur",
       "fact_pl": "Amargazaur miał na szyi i grzbiecie rząd długich, rozdwojonych na końcach kolców. Naukowcy spierają się, czy tworzyły one żagiel, czy służyły do obrony i pokazów.",
+      "basic_data": {
+        "time": "130-120 mln lat temu",
+        "length": "9-13 m",
+        "height": "do 2,7 m",
+        "weight": "2,5-4 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/amargasaurus.jpg",
         "author": "Fred Wierum",
@@ -371,6 +434,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -380,6 +444,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -389,6 +454,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -398,6 +464,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -407,6 +474,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -416,6 +484,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -425,6 +494,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -434,6 +504,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -443,16 +514,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "anchiornis",
       "source_name": "Anchiornis",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Anchiornis",
+      "fact_pl": "Anchiornis był niewielkim, czteroskrzydłym dinozaurem żyjącym w późnej jurze na terenie dzisiejszych Chin. U dobrze zachowanego okazu zrekonstruowano czarno-szare upierzenie z rudym czubem, a w skamieniałościach znaleziono wypluwki z kośćmi jaszczurek i łuskami ryb.",
+      "basic_data": {
+        "time": "160,89-160,25 mln lat temu",
+        "length": "34-62 cm",
+        "height": null,
+        "weight": "0,11-1 kg",
+        "diet": "jaszczurki i ryby"
+      },
+      "image": {
+        "file": "assets/dinosaurs/anchiornis.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anchiornis_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -461,6 +546,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -470,6 +556,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -479,6 +566,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -488,6 +576,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -497,6 +586,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -506,6 +596,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -515,6 +606,13 @@
       "status": "ready",
       "display_name": "Ankylozaur",
       "fact_pl": "Ankylozaur był opancerzony od głowy po ogon: jego grzbiet pokrywały kostne płyty, a na końcu ogona miał ciężką maczugę. Dzięki temu mógł odstraszyć nawet dużego drapieżnika.",
+      "basic_data": {
+        "time": "70-66 mln lat temu",
+        "length": "6-8 m",
+        "height": "1,4-1,7 m (w biodrach)",
+        "weight": "4,8-8 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/ankylosaurus.jpg",
         "author": "Plegadis",
@@ -530,6 +628,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -539,6 +638,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -548,6 +648,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -557,6 +658,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -566,6 +668,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -575,6 +678,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -584,6 +688,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -593,6 +698,13 @@
       "status": "ready",
       "display_name": "Apatozaur",
       "fact_pl": "Apatozaur był ogromnym roślinożercą żyjącym w późnej jurze. Przez lata nazywano go brontozaurem, a dziś naukowcy wciąż spierają się, czy to rzeczywiście dwa różne dinozaury.",
+      "basic_data": {
+        "time": "152-151 mln lat temu",
+        "length": "21-23 m",
+        "height": null,
+        "weight": "16,4-22,4 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/apatosaurus.jpg",
         "author": "Durbed",
@@ -608,6 +720,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -617,6 +730,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -626,6 +740,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -635,6 +750,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -644,16 +760,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "archaeopteryx",
       "source_name": "Archaeopteryx",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Archeopteryks",
+      "fact_pl": "Archeopteryks żył w późnej jurze na terenach dzisiejszych Niemiec i łączył cechy dinozaurów i ptaków. Miał pierzaste skrzydła, zęby oraz długi, kostny ogon, a na każdym skrzydle zachował trzy palce z pazurami.",
+      "basic_data": {
+        "time": "150,8-148,5 mln lat temu",
+        "length": "do 50 cm",
+        "height": null,
+        "weight": "0,5-1 kg",
+        "diet": "drobne zwierzęta"
+      },
+      "image": {
+        "file": "assets/dinosaurs/archaeopteryx.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -662,6 +792,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -671,6 +802,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -680,6 +812,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -689,6 +822,13 @@
       "status": "ready",
       "display_name": "Argentynozaur",
       "fact_pl": "Argentynozaur należał do największych znanych dinozaurów - mógł ważyć ponad 70 ton, choć znaleziono tylko nieliczne szczątki. Żył w kredzie na terenie dzisiejszej Argentyny.",
+      "basic_data": {
+        "time": "ok. 106 mln lat temu",
+        "length": "30-35 m",
+        "height": "7,3 m (w kłębie)",
+        "weight": "65-80 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/argentinosaurus.jpg",
         "author": "Nobu Tamura",
@@ -704,6 +844,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -713,6 +854,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -722,6 +864,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -731,6 +874,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -740,6 +884,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -749,6 +894,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -758,6 +904,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -767,6 +914,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -776,6 +924,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -785,6 +934,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -794,6 +944,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -803,6 +954,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -812,6 +964,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -821,6 +974,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -830,6 +984,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -839,6 +994,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -848,6 +1004,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -857,6 +1014,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -866,6 +1024,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -875,6 +1034,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -884,6 +1044,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -893,6 +1054,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -902,6 +1064,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -911,6 +1074,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -920,6 +1084,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -929,6 +1094,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -938,6 +1104,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -947,16 +1114,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "baryonyx",
       "source_name": "Baryonyx",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Barionyks",
+      "fact_pl": "Barionyks był drapieżnym dinozaurem żyjącym we wczesnej kredzie na terenie dzisiejszej Europy. Na kciuku miał pazur długi około 31 centymetrów, a w jego brzuchu znaleziono łuski ryb i kości młodego dinozaura z grupy iguanodontów.",
+      "basic_data": {
+        "time": "130-125 mln lat temu",
+        "length": "7,5-10 m",
+        "height": "2,5 m (w biodrach)",
+        "weight": "1,2-2 t",
+        "diet": "ryby i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/baryonyx.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baryonyx_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -965,6 +1146,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -974,6 +1156,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -983,6 +1166,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -992,6 +1176,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1001,6 +1186,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1010,6 +1196,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1019,6 +1206,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1028,6 +1216,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1037,6 +1226,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1046,6 +1236,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1055,6 +1246,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1064,6 +1256,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1073,6 +1266,13 @@
       "status": "ready",
       "display_name": "Brachiozaur",
       "fact_pl": "Brachiozaur miał przednie nogi dłuższe od tylnych, dzięki czemu mógł sięgać wysoko w korony drzew. Był jednym z najwyższych dinozaurów i żywił się ogromnymi ilościami roślin.",
+      "basic_data": {
+        "time": "155,6-145,5 mln lat temu",
+        "length": "18-22 m",
+        "height": "9,4-13 m",
+        "weight": "28,3-46,9 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/brachiosaurus.jpg",
         "author": "Levi bernardo",
@@ -1088,6 +1288,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1097,6 +1298,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1106,6 +1308,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1115,6 +1318,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1124,6 +1328,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1133,6 +1338,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1142,6 +1348,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1151,16 +1358,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "camarasaurus",
       "source_name": "Camarasaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Kamarazaur",
+      "fact_pl": "Kamarazaur był najpospolitszym dinozaurem formacji Morrison w późnej jurze. Miał w kręgach puste komory, od których pochodzi jego nazwa, i prawdopodobnie żywił się roślinami na wysokości od 2 do 5 metrów.",
+      "basic_data": {
+        "time": "155-143 mln lat temu",
+        "length": "15-23 m",
+        "height": null,
+        "weight": "8,3-42,3 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/camarasaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Camarasaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1169,6 +1390,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1178,6 +1400,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1187,16 +1410,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "carcharodontosaurus",
       "source_name": "Carcharodontosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Karcharodontozaur",
+      "fact_pl": "Karcharodontozaur należał do największych drapieżników lądowych i żył w kredzie na terenie dzisiejszej Afryki Północnej. Miał ostre, zakrzywione zęby przypominające zęby rekina, od których pochodzi jego nazwa.",
+      "basic_data": {
+        "time": "100-94 mln lat temu",
+        "length": "12-12,5 m",
+        "height": null,
+        "weight": "5-7 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/carcharodontosaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1205,6 +1442,13 @@
       "status": "ready",
       "display_name": "Karnotaur",
       "fact_pl": "Karnotaur miał dwa rogi nad oczami i skrajnie krótkie przednie łapy, jeszcze krótsze niż tyranozaur. Jego nazwa znaczy „mięsożerny byk”.",
+      "basic_data": {
+        "time": "69-66 mln lat temu",
+        "length": "7,5-8 m",
+        "height": null,
+        "weight": "1,3-2,1 t",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/carnotaurus.jpg",
         "author": "Fred Wierum",
@@ -1220,6 +1464,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1229,6 +1474,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1238,6 +1484,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1247,16 +1494,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "ceratosaurus",
       "source_name": "Ceratosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Ceratozaur",
+      "fact_pl": "Ceratozaur miał na nosie wyraźny róg, a nad oczami parę mniejszych rogów. Wzdłuż szyi, grzbietu i ogona biegł mu rząd małych kostnych płytek, a prawdopodobnie polował na roślinożerne dinozaury.",
+      "basic_data": {
+        "time": "późna jura (kimeryd-tyton)",
+        "length": "5,3-7 m",
+        "height": null,
+        "weight": "450-1130 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/ceratosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1265,6 +1526,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1274,6 +1536,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1283,6 +1546,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1292,6 +1556,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1301,6 +1566,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1310,6 +1576,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1319,6 +1586,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1328,6 +1596,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1337,6 +1606,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1346,6 +1616,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1355,6 +1626,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1364,6 +1636,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1373,6 +1646,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1382,6 +1656,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1391,6 +1666,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1400,6 +1676,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1409,6 +1686,13 @@
       "status": "ready",
       "display_name": "Celofyz",
       "fact_pl": "Celofyz był niewielkim, smukłym drapieżnikiem z późnego triasu. W jego skamieniałościach znajdowano szczątki małych kręgowców, w tym innych celofyzów.",
+      "basic_data": {
+        "time": "215-201,4 mln lat temu",
+        "length": "do 3 m",
+        "height": "ponad 1 m (w biodrach)",
+        "weight": "15-25 kg",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/coelophysis.jpg",
         "author": "MakairodonX",
@@ -1424,6 +1708,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1433,6 +1718,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1442,6 +1728,13 @@
       "status": "ready",
       "display_name": "Kompsognat",
       "fact_pl": "Kompsognat dorastał do rozmiarów kurczaka i polował na małe zwierzęta, na przykład jaszczurki. Mimo niewielkiego wzrostu był szybkim i zwinnym drapieżnikiem.",
+      "basic_data": {
+        "time": "150,8-145 mln lat temu",
+        "length": "0,7-1,4 m",
+        "height": "20-29 cm (w biodrach)",
+        "weight": "0,32-3,5 kg",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/compsognathus.jpg",
         "author": "Conty",
@@ -1457,6 +1750,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1466,6 +1760,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1475,6 +1770,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1484,16 +1780,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "corythosaurus",
       "source_name": "Corythosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Korytozaur",
+      "fact_pl": "Korytozaur miał na głowie wysoki grzebień z kościstych komór, przypominający hełm. Prawdopodobnie służył on do wydawania głośnych dźwięków, które wzmacniały się, gdy powietrze przepływało przez grzebień.",
+      "basic_data": {
+        "time": "77-75,7 mln lat temu",
+        "length": "7,7-9 m",
+        "height": null,
+        "weight": "2,5-3,8 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/corythosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Corythosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1502,6 +1812,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1511,16 +1822,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "cryolophosaurus",
       "source_name": "Cryolophosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Kryolofozaur",
+      "fact_pl": "Kryolofozaur był jednym z największych drapieżników wczesnej jury i żył na terenie dzisiejszej Antarktydy. Na głowie miał wysoki grzebień w kształcie fryzury Elvisa Presleya, który prawdopodobnie służył do rozpoznawania osobników swojego gatunku.",
+      "basic_data": {
+        "time": "194,6-182 mln lat temu",
+        "length": "6-8 m",
+        "height": null,
+        "weight": "350-465 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/cryolophosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1529,6 +1854,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1538,6 +1864,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1547,6 +1874,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1556,6 +1884,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1565,6 +1894,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1574,6 +1904,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1583,6 +1914,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1592,6 +1924,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1601,16 +1934,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "deinocheirus",
       "source_name": "Deinocheirus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Deinocheir",
+      "fact_pl": "Deinocheir był największym znanym dinozaurem z grupy strusiopodobnych i żył pod koniec kredy na terenie dzisiejszej Mongolii. Miał 2,4-metrowe przednie łapy, szeroki dziób i wysoki żagiel na grzbiecie, a prawdopodobnie żywił się roślinami i rybami.",
+      "basic_data": {
+        "time": "ok. 70 mln lat temu",
+        "length": "ok. 11 m",
+        "height": "3,3-3,6 m (w biodrach)",
+        "weight": "6,5-7,3 t",
+        "diet": "rośliny i ryby"
+      },
+      "image": {
+        "file": "assets/dinosaurs/deinocheirus.jpg",
+        "author": "PaleoNeolitic",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Deinocheirus_Restoration.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1619,6 +1966,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1628,6 +1976,13 @@
       "status": "ready",
       "display_name": "Deinonych",
       "fact_pl": "Deinonych był drapieżnikiem wielkości dużego psa i miał pierzaste ciało. Na drugim palcu stopy nosił ruchomy, sierpowaty pazur, który unosił podczas biegu, żeby się nie stępił.",
+      "basic_data": {
+        "time": "115-98 mln lat temu",
+        "length": "3,3-3,4 m",
+        "height": "0,87 m (w biodrach)",
+        "weight": "60-73 kg",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/deinonychus.jpg",
         "author": "Fred Wierum",
@@ -1643,6 +1998,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1652,6 +2008,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1661,6 +2018,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1670,6 +2028,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1679,6 +2038,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1688,6 +2048,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1697,6 +2058,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1706,6 +2068,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1715,6 +2078,13 @@
       "status": "ready",
       "display_name": "Dilofozaur",
       "fact_pl": "Dilofozaur miał na głowie dwie cienkie, równoległe kryzy z kości, które prawdopodobnie służyły do pokazów. Wbrew filmowemu wizerunkowi nie pluł jadem.",
+      "basic_data": {
+        "time": "ok. 186 mln lat temu",
+        "length": "6-7 m",
+        "height": "1,36-1,75 m (w biodrach)",
+        "weight": "283-400 kg",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/dilophosaurus.jpg",
         "author": "Heather Kyoht Luterman",
@@ -1730,6 +2100,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1739,6 +2110,13 @@
       "status": "ready",
       "display_name": "Diplodok",
       "fact_pl": "Diplodok należał do najdłuższych dinozaurów - od głowy do końca ogona mógł mierzyć ponad 25 metrów. Miał biczowaty ogon, którym prawdopodobnie się bronił lub porozumiewał z innymi.",
+      "basic_data": {
+        "time": "152,07-149,1 mln lat temu",
+        "length": "24-26 m",
+        "height": null,
+        "weight": "12-14,8 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/diplodocus.jpg",
         "author": "Fred Wierum",
@@ -1754,6 +2132,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1763,6 +2142,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1772,6 +2152,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1781,6 +2162,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1790,6 +2172,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1799,16 +2182,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "dreadnoughtus",
       "source_name": "Dreadnoughtus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Dreadnoughtus",
+      "fact_pl": "Dreadnoughtus był jednym z największych znanych dinozaurów lądowych, a jego nazwa nawiązuje do potężnych pancerników. Żył w późnej kredzie na terenie dzisiejszej Argentyny, a jego szkielet jest lepiej zachowany niż szczątki innych olbrzymich tytanozaurów.",
+      "basic_data": {
+        "time": "76-70 mln lat temu",
+        "length": "ok. 26 m",
+        "height": "6 m (w kłębie)",
+        "weight": "22,1-38,2 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/dreadnoughtus.jpg",
+        "author": "Nobu Tamura",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dreadnoughtus_NT_small.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -1817,6 +2214,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1826,6 +2224,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1835,6 +2234,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1844,6 +2244,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1853,6 +2254,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1862,6 +2264,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1871,6 +2274,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1880,6 +2284,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1889,6 +2294,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1898,6 +2304,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1907,6 +2314,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1916,6 +2324,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1925,6 +2334,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1934,6 +2344,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1943,16 +2354,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "edmontosaurus",
       "source_name": "Edmontosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Edmontozaur",
+      "fact_pl": "Edmontozaur był jednym z największych kaczodziobych dinozaurów i żył pod koniec kredy w Ameryce Północnej. Dzięki dobrze zachowanym skamieniałościom z odciskami skóry naukowcy poznali wygląd jego łusek.",
+      "basic_data": {
+        "time": "73-66 mln lat temu",
+        "length": "12-15 m",
+        "height": null,
+        "weight": "5,6-15,9 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/edmontosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Edmontosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1961,6 +2386,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1970,6 +2396,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1979,6 +2406,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1988,6 +2416,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -1997,6 +2426,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2006,6 +2436,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2015,6 +2446,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2024,6 +2456,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2033,6 +2466,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2042,6 +2476,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2051,6 +2486,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2060,6 +2496,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2069,6 +2506,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2078,6 +2516,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2087,6 +2526,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2096,6 +2536,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2105,6 +2546,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2114,6 +2556,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2123,6 +2566,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2132,6 +2576,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2141,6 +2586,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2150,6 +2596,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2159,6 +2606,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2168,6 +2616,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2177,6 +2626,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2186,6 +2636,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2195,16 +2646,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "euoplocephalus",
       "source_name": "Euoplocephalus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Euoplocefal",
+      "fact_pl": "Euoplocefal był opancerzonym ankylozaurem z ciężką kostną maczugą na końcu ogona. Miał też kostne płytki, które prawdopodobnie osłaniały jego oczy jak powieki.",
+      "basic_data": {
+        "time": "76,4-75,6 mln lat temu",
+        "length": "5,3 m",
+        "height": null,
+        "weight": "2 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/euoplocephalus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Euoplocephalus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -2213,6 +2678,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2222,6 +2688,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2231,6 +2698,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2240,6 +2708,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2249,6 +2718,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2258,6 +2728,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2267,6 +2738,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2276,6 +2748,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2285,6 +2758,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2294,6 +2768,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2303,6 +2778,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2312,6 +2788,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2321,6 +2798,13 @@
       "status": "ready",
       "display_name": "Galimim",
       "fact_pl": "Galimim przypominał strusie: miał długą szyję, bezzębny dziób i długie nogi przystosowane do szybkiego biegania. Uważa się go za jednego z najszybszych dinozaurów.",
+      "basic_data": {
+        "time": "ok. 70 mln lat temu",
+        "length": "ok. 6 m",
+        "height": "1,9 m (w biodrach)",
+        "weight": "400-490 kg",
+        "diet": "prawdopodobnie rośliny i drobne zwierzęta"
+      },
       "image": {
         "file": "assets/dinosaurs/gallimimus.jpg",
         "author": "PaleoNeolitic",
@@ -2336,6 +2820,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2345,6 +2830,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2354,6 +2840,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2363,6 +2850,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2372,6 +2860,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2381,6 +2870,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2390,6 +2880,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2399,6 +2890,13 @@
       "status": "ready",
       "display_name": "Giganotozaur",
       "fact_pl": "Giganotozaur należał do największych drapieżników lądowych i dorównywał tyranozaurowi rozmiarem. Jego skamieniałości znaleziono w Argentynie.",
+      "basic_data": {
+        "time": "111-106 mln lat temu",
+        "length": "12-13 m",
+        "height": null,
+        "weight": "4,2-13,8 t",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/giganotosaurus.jpg",
         "author": "Durbed",
@@ -2414,6 +2912,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2423,6 +2922,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2432,16 +2932,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "giraffatitan",
       "source_name": "Giraffatitan",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Giraffatitan",
+      "fact_pl": "Giraffatitan był ogromnym zauropodem o długiej szyi i przednich nogach dłuższych od tylnych. Jego szkielet w Muzeum Historii Naturalnej w Berlinie jest uznawany za najwyższy zmontowany szkielet na świecie.",
+      "basic_data": {
+        "time": "150-145 mln lat temu",
+        "length": "21,8-22,5 m",
+        "height": "ok. 12 m",
+        "weight": "23,3-39,5 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/giraffatitan.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Giraffatitan_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -2450,6 +2964,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2459,6 +2974,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2468,6 +2984,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2477,6 +2994,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2486,6 +3004,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2495,6 +3014,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2504,6 +3024,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2513,6 +3034,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2522,6 +3044,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2531,6 +3054,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2540,6 +3064,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2549,6 +3074,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2558,6 +3084,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2567,6 +3094,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2576,6 +3104,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2585,6 +3114,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2594,6 +3124,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2603,6 +3134,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2612,6 +3144,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2621,6 +3154,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2630,16 +3164,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "herrerasaurus",
       "source_name": "Herrerasaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Herrerazaur",
+      "fact_pl": "Herrerazaur należał do najwcześniejszych znanych dinozaurów i żył w późnym triasie na terenie dzisiejszej Argentyny. Był lekkim, dwunożnym drapieżnikiem o długim ogonie i małej głowie.",
+      "basic_data": {
+        "time": "231,4-228,9 mln lat temu",
+        "length": "do 6 m",
+        "height": null,
+        "weight": "200-350 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/herrerasaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_reconstruction.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -2648,6 +3196,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2657,6 +3206,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2666,6 +3216,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2675,6 +3226,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2684,6 +3236,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2693,6 +3246,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2702,6 +3256,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2711,6 +3266,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2720,6 +3276,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2729,6 +3286,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2738,6 +3296,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2747,6 +3306,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2756,6 +3316,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2765,6 +3326,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2774,6 +3336,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2783,6 +3346,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2792,6 +3356,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2801,6 +3366,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2810,6 +3376,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2819,6 +3386,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2828,6 +3396,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2837,6 +3406,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2846,6 +3416,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2855,6 +3426,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2864,6 +3436,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2873,6 +3446,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2882,6 +3456,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2891,6 +3466,13 @@
       "status": "ready",
       "display_name": "Iguanodon",
       "fact_pl": "Iguanodon był jednym z pierwszych dinozaurów, którym nadano nazwę - stało się to w 1825 roku. Na kciuku miał charakterystyczny stożkowy kolec, który początkowo brano za róg na nosie.",
+      "basic_data": {
+        "time": "130-120 mln lat temu",
+        "length": "9-11 m",
+        "height": null,
+        "weight": "4,5 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/iguanodon.jpg",
         "author": "Davide Bonadonna",
@@ -2906,6 +3488,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2915,6 +3498,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2924,6 +3508,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2933,6 +3518,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2942,6 +3528,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2951,6 +3538,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2960,6 +3548,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2969,6 +3558,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2978,6 +3568,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2987,6 +3578,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -2996,6 +3588,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3005,6 +3598,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3014,6 +3608,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3023,6 +3618,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3032,6 +3628,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3041,6 +3638,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3050,6 +3648,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3059,6 +3658,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3068,6 +3668,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3077,6 +3678,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3086,6 +3688,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3095,6 +3698,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3104,16 +3708,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "kentrosaurus",
       "source_name": "Kentrosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Kentrozaur",
+      "fact_pl": "Kentrozaur był niewielkim stegozaurem żyjącym w późnej jurze na terenie dzisiejszej Tanzanii. Na szyi i grzbiecie miał małe płyty, które przechodziły w długie kolce na biodrach i ogonie.",
+      "basic_data": {
+        "time": "ok. 152 mln lat temu",
+        "length": "4-5 m",
+        "height": null,
+        "weight": "700-1600 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/kentrosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -3122,6 +3740,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3131,6 +3750,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3140,6 +3760,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3149,6 +3770,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3158,6 +3780,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3167,6 +3790,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3176,6 +3800,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3185,6 +3810,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3194,6 +3820,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3203,6 +3830,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3212,6 +3840,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3221,6 +3850,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3230,6 +3860,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3239,6 +3870,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3248,6 +3880,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3257,16 +3890,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "lambeosaurus",
       "source_name": "Lambeosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Lambeozaur",
+      "fact_pl": "Lambeozaur miał na głowie wydrążony grzebień, który u najlepiej poznanego gatunku przypominał toporek. Prawdopodobnie służył on do wydawania dźwięków i rozpoznawania osobników tego samego gatunku.",
+      "basic_data": {
+        "time": "76,5-74,4 mln lat temu",
+        "length": "7-7,7 m",
+        "height": null,
+        "weight": "2,6-3,4 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/lambeosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lambeosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -3275,6 +3922,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3284,6 +3932,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3293,6 +3942,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3302,6 +3952,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3311,6 +3962,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3320,6 +3972,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3329,6 +3982,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3338,6 +3992,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3347,6 +4002,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3356,6 +4012,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3365,6 +4022,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3374,6 +4032,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3383,6 +4042,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3392,6 +4052,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3401,6 +4062,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3410,6 +4072,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3419,6 +4082,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3428,6 +4092,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3437,6 +4102,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3446,6 +4112,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3455,6 +4122,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3464,6 +4132,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3473,6 +4142,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3482,6 +4152,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3491,6 +4162,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3500,6 +4172,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3509,6 +4182,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3518,6 +4192,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3527,6 +4202,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3536,6 +4212,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3545,6 +4222,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3554,6 +4232,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3563,6 +4242,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3572,6 +4252,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3581,6 +4262,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3590,6 +4272,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3599,6 +4282,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3608,6 +4292,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3617,6 +4302,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3626,6 +4312,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3635,25 +4322,52 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "maiasaura",
       "source_name": "Maiasaura",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Majazaura",
+      "fact_pl": "Majazaura oznacza „dobra jaszczurza matka”, bo jej gniazda znaleziono w wielkich koloniach, a pisklęta pozostawały w nich po wykluciu. Dorosłe osobniki mogły osiągać do 9 metrów długości i żywiły się roślinami.",
+      "basic_data": {
+        "time": "86,3-70,6 mln lat temu",
+        "length": "do 9 m",
+        "height": null,
+        "weight": "do 4 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/maiasaura.jpg",
+        "author": "TotalDino",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maiasaura_TD.png"
+      },
       "excluded_reason": null
     },
     {
       "id": "majungasaurus",
       "source_name": "Majungasaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Mażungazaur",
+      "fact_pl": "Mażungazaur był drapieżnikiem z Madagaskaru z pojedynczym, zaokrąglonym rogiem na szczycie czaszki. Na kościach mażungazaurów znaleziono ślady zębów innych osobników tego samego gatunku, co dostarcza bezpośredniego dowodu na kanibalizm.",
+      "basic_data": {
+        "time": "70-66 mln lat temu",
+        "length": "5,6-7 m",
+        "height": null,
+        "weight": "750-1100 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/majungasaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Majungasaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -3662,6 +4376,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3671,6 +4386,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3680,6 +4396,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3689,6 +4406,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3698,6 +4416,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3707,6 +4426,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3716,6 +4436,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3725,6 +4446,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3734,6 +4456,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3743,6 +4466,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3752,6 +4476,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3761,16 +4486,30 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
     {
       "id": "megalosaurus",
       "source_name": "Megalosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Megalozaur",
+      "fact_pl": "Megalozaur był pierwszym rodzajem dinozaura, który otrzymał ważną nazwę naukową - w 1824 roku opisał go William Buckland. Początkowo wyobrażano go sobie jako ogromnego, czworonożnego gada, dziś wiemy, że był dwunożnym drapieżnikiem.",
+      "basic_data": {
+        "time": "ok. 166 mln lat temu",
+        "length": "ok. 6 m",
+        "height": null,
+        "weight": "ok. 700 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/megalosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Megalosaurus_TD.png"
+      },
       "excluded_reason": null
     },
     {
@@ -3779,6 +4518,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3788,6 +4528,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3797,6 +4538,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3806,6 +4548,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3815,6 +4558,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3824,6 +4568,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3833,6 +4578,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3842,6 +4588,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3851,6 +4598,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3860,6 +4608,13 @@
       "status": "ready",
       "display_name": "Mikroraptor",
       "fact_pl": "Mikroraptor był niewielkim dinozaurem z czterema skrzydłami - pióra miał nie tylko na przednich, ale też na tylnych kończynach. Prawdopodobnie szybował między drzewami.",
+      "basic_data": {
+        "time": "125-120 mln lat temu",
+        "length": "0,65-0,8 m",
+        "height": null,
+        "weight": "0,5-1,88 kg",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/microraptor.jpg",
         "author": "Durbed",
@@ -3875,6 +4630,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3884,6 +4640,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3893,6 +4650,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3902,6 +4660,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3911,6 +4670,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3920,6 +4680,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3929,6 +4690,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3938,6 +4700,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3947,6 +4710,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3956,6 +4720,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3965,6 +4730,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3974,6 +4740,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3983,6 +4750,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -3992,6 +4760,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4001,6 +4770,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4010,6 +4780,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4019,6 +4790,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4028,6 +4800,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4037,6 +4810,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4046,6 +4820,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4055,6 +4830,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4064,6 +4840,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4073,6 +4850,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4082,6 +4860,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4091,6 +4870,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4100,6 +4880,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4109,6 +4890,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4118,6 +4900,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4127,6 +4910,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4136,6 +4920,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4145,6 +4930,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4154,6 +4940,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4163,6 +4950,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4172,6 +4960,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4181,6 +4970,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4190,6 +4980,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4199,6 +4990,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4208,6 +5000,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4217,6 +5010,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4226,6 +5020,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4235,6 +5030,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4244,6 +5040,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4253,6 +5050,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4262,6 +5060,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4271,6 +5070,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4280,6 +5080,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4289,6 +5090,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4298,6 +5100,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4307,6 +5110,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4316,6 +5120,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4325,6 +5130,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4334,6 +5140,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4343,6 +5150,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4352,6 +5160,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4361,6 +5170,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4370,6 +5180,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4379,6 +5190,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4388,6 +5200,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4397,6 +5210,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4406,6 +5220,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4415,6 +5230,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4424,6 +5240,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4433,6 +5250,13 @@
       "status": "ready",
       "display_name": "Pachycefalozaur",
       "fact_pl": "Pachycefalozaur miał czaszkę wzmocnioną grubą warstwą kości, a jej szczyt tworzył charakterystyczną kopułę. Prawdopodobnie używał jej do popisów i walk między osobnikami.",
+      "basic_data": {
+        "time": "70-66 mln lat temu",
+        "length": "4,5 m",
+        "height": null,
+        "weight": "370-450 kg",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/pachycephalosaurus.jpg",
         "author": "Fred Wierum",
@@ -4448,6 +5272,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4457,6 +5282,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4466,6 +5292,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4475,6 +5302,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4484,6 +5312,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4493,6 +5322,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4502,6 +5332,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4511,6 +5342,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4520,6 +5352,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4529,6 +5362,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4538,6 +5372,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4547,6 +5382,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4556,6 +5392,13 @@
       "status": "ready",
       "display_name": "Parazaurolof",
       "fact_pl": "Parazaurolof miał na głowie długi, wygięty do tyłu grzebień z pustych w środku kości. Prawdopodobnie wzmacniał on jego nawoływania, które niosły się daleko po okolicy.",
+      "basic_data": {
+        "time": "76,5-73 mln lat temu",
+        "length": "ponad 9 m",
+        "height": null,
+        "weight": "ponad 5 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/parasaurolophus.jpg",
         "author": "Marco Antonio Pineda",
@@ -4571,6 +5414,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4580,6 +5424,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4589,6 +5434,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4598,6 +5444,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4607,6 +5454,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4616,6 +5464,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4625,6 +5474,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4634,6 +5484,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4643,6 +5494,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4652,6 +5504,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4661,6 +5514,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4670,6 +5524,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4679,6 +5534,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4688,6 +5544,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4697,6 +5554,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4706,6 +5564,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4715,6 +5574,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4724,6 +5584,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4733,6 +5594,13 @@
       "status": "ready",
       "display_name": "Plateozaur",
       "fact_pl": "Plateozaur należał do wczesnych krewnych zauropodów i żył w późnym triasie, ponad 200 milionów lat temu. Mógł chodzić na dwóch lub czterech nogach, a jego szczątki znajdowano w wielkich skupiskach.",
+      "basic_data": {
+        "time": "214-204 mln lat temu",
+        "length": "4,8-10 m",
+        "height": null,
+        "weight": "600-4000 kg",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/plateosaurus.jpg",
         "author": "TotalDino",
@@ -4748,6 +5616,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4757,6 +5626,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4766,6 +5636,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4775,6 +5646,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4784,6 +5656,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4793,6 +5666,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4802,6 +5676,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4811,6 +5686,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4820,6 +5696,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4829,6 +5706,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4838,6 +5716,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4847,6 +5726,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4856,6 +5736,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4865,6 +5746,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4874,6 +5756,13 @@
       "status": "ready",
       "display_name": "Protoceratops",
       "fact_pl": "Protoceratops był niewielkim roślinożercą z dużą kostną kryzą, ale bez tak okazałych rogów jak triceratops. W Mongolii odkryto jego szkielet spleciony z welociraptorem - prawdopodobnie zwierzęta zginęły, walcząc ze sobą.",
+      "basic_data": {
+        "time": "75-71 mln lat temu",
+        "length": "2-2,5 m",
+        "height": null,
+        "weight": "62-104 kg",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/protoceratops.jpg",
         "author": "PaleoNeolitic",
@@ -4889,6 +5778,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4898,6 +5788,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4907,6 +5798,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4916,6 +5808,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4925,6 +5818,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4934,6 +5828,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4943,6 +5838,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4952,6 +5848,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4961,6 +5858,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4970,6 +5868,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4979,6 +5878,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4988,6 +5888,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -4997,6 +5898,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5006,6 +5908,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5015,6 +5918,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5024,6 +5928,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5033,6 +5938,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5042,6 +5948,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5051,6 +5958,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5060,6 +5968,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5069,6 +5978,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5078,6 +5988,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5087,6 +5998,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5096,6 +6008,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5105,6 +6018,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5114,6 +6028,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5123,6 +6038,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5132,6 +6048,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5141,6 +6058,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5150,6 +6068,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5159,6 +6078,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5168,6 +6088,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5177,6 +6098,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5186,6 +6108,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5195,6 +6118,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5204,6 +6128,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5213,6 +6138,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5222,6 +6148,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5231,6 +6158,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5240,6 +6168,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5249,6 +6178,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5258,6 +6188,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5267,6 +6198,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5276,6 +6208,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5285,6 +6218,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5294,6 +6228,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5303,6 +6238,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5312,6 +6248,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5321,6 +6258,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5330,6 +6268,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5339,6 +6278,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5348,6 +6288,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5357,6 +6298,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5366,6 +6308,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5375,6 +6318,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5384,6 +6328,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5393,6 +6338,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5402,6 +6348,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5411,6 +6358,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5420,6 +6368,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5429,6 +6378,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5438,6 +6388,13 @@
       "status": "ready",
       "display_name": "Szantungozaur",
       "fact_pl": "Szantungozaur był największym znanym kaczodziobym dinozaurem - mógł osiągać nawet 15 metrów długości. Żył pod koniec kredy na terenie dzisiejszych Chin.",
+      "basic_data": {
+        "time": "ok. 83-81 mln lat temu",
+        "length": "15-17 m",
+        "height": null,
+        "weight": "13-16 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/shantungosaurus.jpg",
         "author": "GabrielRiehl",
@@ -5453,6 +6410,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5462,6 +6420,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5471,6 +6430,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5480,6 +6440,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5489,6 +6450,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5498,6 +6460,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5507,6 +6470,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5516,6 +6480,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5525,6 +6490,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5534,6 +6500,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5543,6 +6510,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5552,6 +6520,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5561,6 +6530,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5570,6 +6540,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5579,6 +6550,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5588,6 +6560,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5597,6 +6570,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5606,6 +6580,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5615,6 +6590,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5624,6 +6600,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5633,6 +6610,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5642,6 +6620,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5651,6 +6630,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5660,6 +6640,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5669,6 +6650,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5678,6 +6660,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5687,6 +6670,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5696,6 +6680,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5705,6 +6690,13 @@
       "status": "ready",
       "display_name": "Spinozaur",
       "fact_pl": "Spinozaur miał na grzbiecie wysoki żagiel z wydłużonych wyrostków kręgowych i wąską, krokodylą paszczę. Współczesne badania sugerują, że dużo czasu spędzał w wodzie i polował na ryby.",
+      "basic_data": {
+        "time": "100-94 mln lat temu",
+        "length": "do 14 m",
+        "height": null,
+        "weight": "7,4 t",
+        "diet": "ryby i mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/spinosaurus.jpg",
         "author": "Gustavo Monroy-Becerril",
@@ -5720,6 +6712,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5729,6 +6722,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5738,6 +6732,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5747,6 +6742,13 @@
       "status": "ready",
       "display_name": "Stegozaur",
       "fact_pl": "Na grzbiecie stegozaura znajdowały się wielkie kostne płyty, a na końcu ogona cztery długie kolce. Przez lata sądzono, że płyty służyły tylko do obrony, dziś uważa się, że mogły też pomagać w pokazach i regulacji temperatury.",
+      "basic_data": {
+        "time": "155-145 mln lat temu",
+        "length": "do 9 m",
+        "height": "2-2,9 m",
+        "weight": "ponad 6,9 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/stegosaurus.jpg",
         "author": "Fred Wierum",
@@ -5762,6 +6764,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5771,6 +6774,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5780,6 +6784,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5789,6 +6794,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5798,6 +6804,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5807,6 +6814,13 @@
       "status": "ready",
       "display_name": "Styrakozaur",
       "fact_pl": "Styrakozaur miał na kryzie długie kolce, a na nosie pojedynczy, duży róg. Ta efektowna ozdoba prawdopodobnie służyła do pokazów i walk z rywalami.",
+      "basic_data": {
+        "time": "75,5-74,5 mln lat temu",
+        "length": "5-5,5 m",
+        "height": "ok. 1,8 m",
+        "weight": "1,8-2,7 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/styracosaurus.jpg",
         "author": "Connor Ashbridge",
@@ -5822,6 +6836,13 @@
       "status": "ready",
       "display_name": "Suchomim",
       "fact_pl": "Suchomim miał długi, wąski pysk przypominający krokodyli i stożkowe zęby przystosowane do chwytania ryb. Na kciukach miał wielkie pazury, a jego skamieniałości znaleziono w Nigerii.",
+      "basic_data": {
+        "time": "ok. 112 mln lat temu",
+        "length": "9,5-11 m",
+        "height": null,
+        "weight": "2,5-3,8 t",
+        "diet": "ryby"
+      },
       "image": {
         "file": "assets/dinosaurs/suchomimus.jpg",
         "author": "Sauroarchive",
@@ -5837,6 +6858,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5846,6 +6868,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5855,6 +6878,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5864,6 +6888,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5873,6 +6898,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5882,6 +6908,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5891,6 +6918,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5900,6 +6928,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5909,6 +6938,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5918,6 +6948,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5927,6 +6958,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5936,6 +6968,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5945,6 +6978,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5954,6 +6988,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5963,6 +6998,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5972,6 +7008,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5981,6 +7018,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5990,6 +7028,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -5999,6 +7038,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6008,6 +7048,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6017,6 +7058,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6026,6 +7068,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6035,6 +7078,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6044,6 +7088,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6053,6 +7098,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6062,6 +7108,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6071,6 +7118,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6080,6 +7128,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6089,6 +7138,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6098,6 +7148,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6107,6 +7158,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6116,6 +7168,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6125,6 +7178,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6134,6 +7188,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6143,6 +7198,13 @@
       "status": "ready",
       "display_name": "Terizinozaur",
       "fact_pl": "Terizinozaur miał na przednich łapach pazury długie na ponad pół metra - jedne z najdłuższych znanych pazurów wśród zwierząt. Mimo groźnego wyglądu prawdopodobnie był roślinożercą.",
+      "basic_data": {
+        "time": "późna kreda (mastrycht)",
+        "length": "9-10 m",
+        "height": "4-5 m",
+        "weight": "ponad 5 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/therizinosaurus.jpg",
         "author": "PaleoNeolitic",
@@ -6158,6 +7220,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6167,6 +7230,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6176,6 +7240,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6185,6 +7250,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6194,6 +7260,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6203,6 +7270,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6212,6 +7280,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6221,6 +7290,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6230,6 +7300,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6239,6 +7310,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6248,6 +7320,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6257,6 +7330,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6266,6 +7340,13 @@
       "status": "ready",
       "display_name": "Triceratops",
       "fact_pl": "Triceratops miał trzy rogi i ogromną kostną kryzę, która osłaniała kark. Żył w późnej kredzie obok tyranozaura i żywił się roślinami, a jego pysk zakończony był dziobem.",
+      "basic_data": {
+        "time": "69-66 mln lat temu",
+        "length": "8-9 m",
+        "height": "2,3-3 m",
+        "weight": "6-10 t",
+        "diet": "rośliny"
+      },
       "image": {
         "file": "assets/dinosaurs/triceratops.jpg",
         "author": "Antonio Rares Mihaila",
@@ -6281,6 +7362,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6290,6 +7372,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6299,6 +7382,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6308,6 +7392,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6317,6 +7402,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6326,6 +7412,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6335,6 +7422,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6344,6 +7432,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6353,6 +7442,13 @@
       "status": "ready",
       "display_name": "Tyranozaur",
       "fact_pl": "Tyranozaur miał jeden z najsilniejszych uścisków szczęk wśród lądowych zwierząt - szacuje się, że mógł zgniatać kości z siłą kilku ton. Jego zęby stale się wymieniały, więc w ciągu życia zużywał ich wiele.",
+      "basic_data": {
+        "time": "69,4-66 mln lat temu",
+        "length": "12,3-13 m",
+        "height": "3,7-4 m (w biodrach)",
+        "weight": "ok. 8,8 t",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/tyrannosaurus-rex.jpg",
         "author": "myfavoritedinosaur.com and LadyofHats",
@@ -6368,6 +7464,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6377,6 +7474,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6386,6 +7484,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6395,6 +7494,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6404,6 +7504,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6413,6 +7514,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6422,6 +7524,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6431,6 +7534,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6440,6 +7544,13 @@
       "status": "ready",
       "display_name": "Utahraptor",
       "fact_pl": "Utahraptor był jednym z największych przedstawicieli swojej grupy i mógł ważyć nawet pół tony. Jak inni dromeozaury miał pierze i sierpowaty pazur na stopie.",
+      "basic_data": {
+        "time": "139-135 mln lat temu",
+        "length": "6-7 m",
+        "height": null,
+        "weight": "ok. 500 kg",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/utahraptor.jpg",
         "author": "Fred Wierum",
@@ -6455,6 +7566,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6464,6 +7576,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6473,6 +7586,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6482,6 +7596,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6491,6 +7606,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6500,6 +7616,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6509,6 +7626,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6518,6 +7636,13 @@
       "status": "ready",
       "display_name": "Welociraptor",
       "fact_pl": "Welociraptor był wielkości indyka, a nie groźnego potwora z filmów. Miał pierzaste ciało i zakrzywiony pazur na drugim palcu stopy, którym przytrzymywał ofiarę.",
+      "basic_data": {
+        "time": "75-71 mln lat temu",
+        "length": "1,5-2,07 m",
+        "height": "ok. 0,5 m (w biodrach)",
+        "weight": "14,1-19,7 kg",
+        "diet": "mięso"
+      },
       "image": {
         "file": "assets/dinosaurs/velociraptor.jpg",
         "author": "Connor Ashbridge",
@@ -6533,6 +7658,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6542,6 +7668,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6551,6 +7678,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6560,6 +7688,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6569,6 +7698,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6578,6 +7708,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6587,6 +7718,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6596,6 +7728,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6605,6 +7738,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6614,6 +7748,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6623,6 +7758,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6632,6 +7768,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6641,6 +7778,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6650,6 +7788,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6659,6 +7798,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6668,6 +7808,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6677,6 +7818,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6686,6 +7828,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6695,6 +7838,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6704,6 +7848,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6713,6 +7858,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6722,6 +7868,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6731,6 +7878,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6740,6 +7888,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6749,6 +7898,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6758,6 +7908,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6767,6 +7918,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6776,6 +7928,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6785,6 +7938,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6794,6 +7948,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6803,6 +7958,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6812,6 +7968,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6821,6 +7978,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6830,6 +7988,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6839,6 +7998,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6848,6 +8008,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6857,6 +8018,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6866,6 +8028,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6875,6 +8038,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6884,6 +8048,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6893,6 +8058,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6902,6 +8068,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6911,6 +8078,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6920,6 +8088,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6929,6 +8098,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6938,6 +8108,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6947,6 +8118,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6956,6 +8128,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6965,6 +8138,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6974,6 +8148,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     },
@@ -6983,6 +8158,7 @@
       "status": "draft",
       "display_name": null,
       "fact_pl": null,
+      "basic_data": null,
       "image": null,
       "excluded_reason": null
     }

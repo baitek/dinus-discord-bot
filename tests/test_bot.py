@@ -9,7 +9,7 @@ import discord
 
 from dinus_bot.bot import COMMAND_NAME, DinusBot
 from dinus_bot.config import Settings
-from dinus_bot.content import Catalog, CatalogEntry, ImageCredit
+from dinus_bot.content import BasicData, Catalog, CatalogEntry, ImageCredit
 from dinus_bot.deck import DECK_FILENAME, FactDeck
 
 GUILD_ID = 111111111111111111
@@ -60,6 +60,13 @@ def make_bot(tmp_path: Path) -> DinusBot:
                 status="ready",
                 display_name="Testozaur",
                 fact_pl="Testowy fakt o testozaurze.",
+                basic_data=BasicData(
+                    time="150-145 mln lat temu",
+                    length="9 m",
+                    height="4 m",
+                    weight="2 t",
+                    diet="rośliny",
+                ),
                 image=ImageCredit(
                     file="assets/dinosaurs/testosaurus.jpg",
                     author="Jan Artysta",
@@ -107,6 +114,8 @@ def test_command_posts_public_embed_and_attachment(tmp_path: Path) -> None:
     assert message["content"] is None
     assert message["embed"].title == "Testozaur"
     assert message["embed"].description == "Testowy fakt o testozaurze."
+    assert message["embed"].fields[0].name == "Podstawowe dane"
+    assert "Czas: 150-145 mln lat temu" in message["embed"].fields[0].value
     assert message["file"].filename == "testosaurus.jpg"
     state = (tmp_path / "state" / DECK_FILENAME).read_text(encoding="utf-8")
     assert '"remaining": []' in state

@@ -101,6 +101,7 @@ def _draft_entry(entry: SourceEntry) -> dict[str, Any]:
         "status": "draft",
         "display_name": None,
         "fact_pl": None,
+        "basic_data": None,
         "image": None,
         "excluded_reason": None,
     }

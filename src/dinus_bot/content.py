@@ -15,7 +15,9 @@ MAX_IMAGE_BYTES = 1_048_576
 MAX_FACT_LENGTH = 600
 MAX_DISPLAY_NAME_LENGTH = 120
 MAX_CREDIT_LINE_LENGTH = 256
+MAX_BASIC_DATA_LENGTH = 120
 STATUSES = ("draft", "needs_image", "excluded", "ready")
+BASIC_DATA_FIELDS = ("time", "length", "height", "weight", "diet")
 _ID_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
@@ -37,11 +39,21 @@ class ImageCredit:
 
 
 @dataclass(frozen=True, slots=True)
+class BasicData:
+    time: str
+    length: str
+    weight: str
+    diet: str
+    height: str | None = None
+
+
+@dataclass(frozen=True, slots=True)
 class Fact:
     id: str
     source_name: str
     display_name: str
     fact_pl: str
+    basic_data: BasicData
     image: ImageCredit
 
 
@@ -52,6 +64,7 @@ class CatalogEntry:
     status: str
     display_name: str | None = None
     fact_pl: str | None = None
+    basic_data: BasicData | None = None
     image: ImageCredit | None = None
     excluded_reason: str | None = None
 
@@ -67,7 +80,12 @@ class Catalog:
         for entry in self.entries:
             if entry.status != "ready":
                 continue
-            if entry.display_name is None or entry.fact_pl is None or entry.image is None:
+            if (
+                entry.display_name is None
+                or entry.fact_pl is None
+                or entry.basic_data is None
+                or entry.image is None
+            ):
                 raise CatalogError(f"Ready entry {entry.id!r} is missing content")
             facts.append(
                 Fact(
@@ -75,6 +93,7 @@ class Catalog:
                     source_name=entry.source_name,
                     display_name=entry.display_name,
                     fact_pl=entry.fact_pl,
+                    basic_data=entry.basic_data,
                     image=entry.image,
                 )
             )
@@ -168,6 +187,52 @@ def _parse_image(
     )
 
 
+def _parse_basic_data(raw: Any, entry_id: str, errors: list[str]) -> BasicData | None:
+    prefix = f"Entry {entry_id!r}: basic_data"
+    if not isinstance(raw, dict):
+        errors.append(f"{prefix} must be an object")
+        return None
+
+    error_count = len(errors)
+    allowed = set(BASIC_DATA_FIELDS)
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        errors.append(f"{prefix} has unknown fields: {', '.join(unknown)}")
+    missing = [field for field in BASIC_DATA_FIELDS if field not in raw]
+    if missing:
+        errors.append(f"{prefix} is missing fields: {', '.join(missing)}")
+        return None
+
+    cleaned: dict[str, str | None] = {}
+    for field in BASIC_DATA_FIELDS:
+        value = raw[field]
+        if field == "height":
+            if value is not None and not _is_non_empty_string(value):
+                errors.append(f"{prefix}.height must be a non-empty string or null")
+                cleaned[field] = None
+            else:
+                cleaned[field] = value.strip() if isinstance(value, str) else None
+        elif not _is_non_empty_string(value):
+            errors.append(f"{prefix}.{field} must be a non-empty string")
+            cleaned[field] = None
+        else:
+            cleaned[field] = value.strip()
+
+        cleaned_value = cleaned[field]
+        if isinstance(cleaned_value, str) and len(cleaned_value) > MAX_BASIC_DATA_LENGTH:
+            errors.append(f"{prefix}.{field} exceeds {MAX_BASIC_DATA_LENGTH} characters")
+
+    if len(errors) > error_count:
+        return None
+    return BasicData(
+        time=str(cleaned["time"]),
+        length=str(cleaned["length"]),
+        height=cleaned["height"],
+        weight=str(cleaned["weight"]),
+        diet=str(cleaned["diet"]),
+    )
+
+
 def _parse_entry(raw: Any, root: Path) -> tuple[CatalogEntry | None, list[str]]:
     errors: list[str] = []
     if not isinstance(raw, dict):
@@ -189,6 +254,7 @@ def _parse_entry(raw: Any, root: Path) -> tuple[CatalogEntry | None, list[str]]:
 
     display_name = raw.get("display_name")
     fact_pl = raw.get("fact_pl")
+    basic_data_raw = raw.get("basic_data")
     excluded_reason = raw.get("excluded_reason")
     image_raw = raw.get("image")
 
@@ -206,11 +272,17 @@ def _parse_entry(raw: Any, root: Path) -> tuple[CatalogEntry | None, list[str]]:
     if image_raw is not None:
         image = _parse_image(image_raw, entry_id, root, errors)
 
+    basic_data: BasicData | None = None
+    if basic_data_raw is not None:
+        basic_data = _parse_basic_data(basic_data_raw, entry_id, errors)
+
     if status == "ready":
         if display_name is None:
             errors.append(f"{prefix}: display_name is required for ready entries")
         if fact_pl is None:
             errors.append(f"{prefix}: fact_pl is required for ready entries")
+        if basic_data_raw is None:
+            errors.append(f"{prefix}: basic_data is required for ready entries")
         if image_raw is None:
             errors.append(f"{prefix}: image is required for ready entries")
         if excluded_reason is not None:
@@ -220,16 +292,22 @@ def _parse_entry(raw: Any, root: Path) -> tuple[CatalogEntry | None, list[str]]:
             errors.append(f"{prefix}: display_name is required for needs_image entries")
         if fact_pl is None:
             errors.append(f"{prefix}: fact_pl is required for needs_image entries")
+        if basic_data_raw is not None:
+            errors.append(f"{prefix}: basic_data must be null for needs_image entries")
         if image_raw is not None:
             errors.append(f"{prefix}: image must be null for needs_image entries")
         if excluded_reason is not None:
             errors.append(f"{prefix}: excluded_reason is not allowed on needs_image entries")
     elif status == "draft":
+        if basic_data_raw is not None:
+            errors.append(f"{prefix}: basic_data must be null for draft entries")
         if image_raw is not None:
             errors.append(f"{prefix}: image must be null for draft entries")
     elif status == "excluded":
         if excluded_reason is None:
             errors.append(f"{prefix}: excluded_reason is required for excluded entries")
+        if basic_data_raw is not None:
+            errors.append(f"{prefix}: basic_data must be null for excluded entries")
         if image_raw is not None:
             errors.append(f"{prefix}: image must be null for excluded entries")
 
@@ -247,6 +325,7 @@ def _parse_entry(raw: Any, root: Path) -> tuple[CatalogEntry | None, list[str]]:
             status=status,
             display_name=display_name.strip() if isinstance(display_name, str) else None,
             fact_pl=fact_pl.strip() if isinstance(fact_pl, str) else None,
+            basic_data=basic_data,
             image=image,
             excluded_reason=excluded_reason.strip() if isinstance(excluded_reason, str) else None,
         ),

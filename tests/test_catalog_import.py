@@ -109,6 +109,7 @@ def test_merge_catalog_adds_drafts_and_preserves_existing_content() -> None:
         "status": "draft",
         "display_name": None,
         "fact_pl": None,
+        "basic_data": None,
         "image": None,
         "excluded_reason": None,
     }

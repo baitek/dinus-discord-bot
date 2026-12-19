@@ -1,0 +1,90 @@
+PYTHON := .venv/bin/python
+PIP := .venv/bin/pip
+DOCKER ?= docker
+IMAGE ?= dinus-bot
+CONTAINER ?= dinus-bot
+ENV_FILE ?= deploy/docker.env
+STATE_VOLUME ?= dinus-state
+
+.PHONY: help install run test lint format format-check content import-source missing-report check \
+	docker-env docker-build docker-deploy docker-down docker-logs docker-ps
+
+help:
+	@echo "Local development:"
+	@echo "  make install         Create .venv and install dependencies"
+	@echo "  make run             Run the bot with .env loaded"
+	@echo "  make test            Run pytest"
+	@echo "  make lint            Run ruff checks"
+	@echo "  make format          Format code with ruff"
+	@echo "  make format-check    Check formatting with ruff"
+	@echo "  make content         Validate catalog content"
+	@echo "  make import-source   Import the upstream list into the catalog"
+	@echo "  make missing-report  Regenerate the missing-image report"
+	@echo "  make check           Run tests, lint, format check, and content check"
+	@echo ""
+	@echo "Raspberry Pi deployment:"
+	@echo "  make docker-env      Create $(ENV_FILE) from the example"
+	@echo "  make docker-build    Build the $(IMAGE) image"
+	@echo "  make docker-deploy   Build the image and replace $(CONTAINER)"
+	@echo "  make docker-down     Stop and remove $(CONTAINER)"
+	@echo "  make docker-logs     Follow $(CONTAINER) logs"
+	@echo "  make docker-ps       Show $(CONTAINER) status"
+
+.venv/bin/python:
+	python3 -m venv .venv
+
+.venv/.installed: pyproject.toml .venv/bin/python
+	$(PIP) install -e ".[dev]"
+	touch .venv/.installed
+
+install: .venv/bin/python
+	$(PIP) install -e ".[dev]"
+	touch .venv/.installed
+
+run: .venv/.installed
+	@test -f .env || { echo "Missing .env. Run: cp .env.example .env"; exit 1; }
+	set -a; . ./.env; set +a; $(PYTHON) -m dinus_bot
+
+test: .venv/.installed
+	.venv/bin/pytest
+
+lint: .venv/.installed
+	.venv/bin/ruff check .
+
+format: .venv/.installed
+	.venv/bin/ruff format .
+
+format-check: .venv/.installed
+	.venv/bin/ruff format --check .
+
+content: .venv/.installed
+	$(PYTHON) scripts/check_content.py
+
+import-source: .venv/.installed
+	$(PYTHON) scripts/import_source.py
+
+missing-report: .venv/.installed
+	$(PYTHON) scripts/update_missing_report.py
+
+check: test lint format-check content
+	git diff --check
+
+docker-env:
+	@if [ ! -f "$(ENV_FILE)" ]; then cp deploy/docker.env.example "$(ENV_FILE)"; chmod 600 "$(ENV_FILE)"; echo "Created $(ENV_FILE). Edit it before deploying."; else chmod 600 "$(ENV_FILE)"; echo "$(ENV_FILE) already exists."; fi
+
+docker-build:
+	$(DOCKER) build -t "$(IMAGE)" .
+
+docker-deploy: docker-build
+	@test -f "$(ENV_FILE)" || { echo "Missing $(ENV_FILE). Run: make docker-env"; exit 1; }
+	-$(DOCKER) rm -f "$(CONTAINER)" >/dev/null 2>&1
+	$(DOCKER) run -d --name "$(CONTAINER)" --restart unless-stopped --env-file "$(ENV_FILE)" --mount type=volume,source="$(STATE_VOLUME)",destination=/state "$(IMAGE)"
+
+docker-down:
+	-$(DOCKER) rm -f "$(CONTAINER)"
+
+docker-logs:
+	$(DOCKER) logs -f "$(CONTAINER)"
+
+docker-ps:
+	$(DOCKER) ps -a --filter "name=$(CONTAINER)"

@@ -28,6 +28,7 @@ def make_entry(entry_id: str, status: str = "draft", **overrides: Any) -> dict[s
         "status": status,
         "display_name": None,
         "fact_pl": None,
+        "basic_data": None,
         "image": None,
         "excluded_reason": None,
     }
@@ -41,6 +42,13 @@ def make_ready_entry(entry_id: str, image_path: str = "assets/dinosaurs/test.jpg
         status="ready",
         display_name="Testozaur",
         fact_pl="Testowy fakt o dinozaurze.",
+        basic_data={
+            "time": "150-145 mln lat temu",
+            "length": "9 m",
+            "height": "4 m",
+            "weight": "2 t",
+            "diet": "rośliny",
+        },
         image={
             "file": image_path,
             "author": "Test Author",
@@ -94,6 +102,8 @@ def test_load_catalog_with_all_statuses(tmp_path: Path) -> None:
     assert len(ready) == 1
     assert ready[0].id == "ready-one"
     assert ready[0].display_name == "Testozaur"
+    assert ready[0].basic_data.time == "150-145 mln lat temu"
+    assert ready[0].basic_data.diet == "rośliny"
     assert ready[0].image.file == "assets/dinosaurs/test.jpg"
 
 
@@ -114,6 +124,7 @@ def test_invalid_json_is_reported(tmp_path: Path) -> None:
     [
         ("ready", {"display_name": None}, "display_name is required"),
         ("ready", {"fact_pl": None}, "fact_pl is required"),
+        ("ready", {"basic_data": None}, "basic_data is required"),
         ("ready", {"excluded_reason": "nope"}, "excluded_reason is not allowed"),
         ("needs_image", {"display_name": None}, "display_name is required"),
         ("needs_image", {"fact_pl": None}, "fact_pl is required"),
@@ -151,6 +162,68 @@ def test_needs_image_draft_and_excluded_reject_images(tmp_path: Path) -> None:
         entry = make_entry("one", status=status, image=ready_image, **extra)
         with pytest.raises(CatalogError, match="image must be null"):
             write_catalog(tmp_path, [entry])
+
+
+def test_non_ready_statuses_reject_basic_data(tmp_path: Path) -> None:
+    write_image(tmp_path)
+    basic_data = make_ready_entry("one")["basic_data"]
+    for status, extra in (
+        ("needs_image", {"display_name": "Test", "fact_pl": "Fakt."}),
+        ("draft", {}),
+        ("excluded", {"excluded_reason": "Nie dinozaur"}),
+    ):
+        entry = make_entry("one", status=status, basic_data=basic_data, **extra)
+        with pytest.raises(CatalogError, match="basic_data must be null"):
+            write_catalog(tmp_path, [entry])
+
+
+@pytest.mark.parametrize(
+    "basic_data,match",
+    [
+        ("dane", "must be an object"),
+        ({"time": "150 mya", "length": "9 m", "height": None, "weight": "2 t"}, "missing fields: diet"),
+        (
+            {
+                "time": "150 mya",
+                "length": "9 m",
+                "height": None,
+                "weight": "2 t",
+                "diet": "rośliny",
+                "extra": "x",
+            },
+            "unknown fields: extra",
+        ),
+        (
+            {"time": " ", "length": "9 m", "height": None, "weight": "2 t", "diet": "rośliny"},
+            ".time must be a non-empty string",
+        ),
+        (
+            {"time": "150 mya", "length": "9 m", "height": 4, "weight": "2 t", "diet": "rośliny"},
+            ".height must be a non-empty string or null",
+        ),
+        (
+            {"time": "150 mya", "length": "x" * 121, "height": None, "weight": "2 t", "diet": "rośliny"},
+            ".length exceeds 120 characters",
+        ),
+    ],
+)
+def test_basic_data_validation(tmp_path: Path, basic_data: Any, match: str) -> None:
+    write_image(tmp_path)
+    entry = make_ready_entry("one")
+    entry["basic_data"] = basic_data
+    with pytest.raises(CatalogError, match=match):
+        write_catalog(tmp_path, [entry])
+
+
+def test_basic_data_accepts_null_height_and_trims_values(tmp_path: Path) -> None:
+    write_image(tmp_path)
+    entry = make_ready_entry("one")
+    entry["basic_data"]["height"] = None
+    entry["basic_data"]["diet"] = "  mięso  "
+    catalog = write_catalog(tmp_path, [entry])
+    fact = catalog.ready_facts[0]
+    assert fact.basic_data.height is None
+    assert fact.basic_data.diet == "mięso"
 
 
 @pytest.mark.parametrize(
