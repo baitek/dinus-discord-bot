@@ -1,0 +1,72 @@
+from __future__ import annotations
+
+import os
+from collections.abc import Mapping
+from dataclasses import dataclass
+from pathlib import Path
+
+VALID_LOG_LEVELS = {"DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"}
+
+
+class ConfigError(ValueError):
+    """Raised when the runtime configuration is invalid."""
+
+
+@dataclass(frozen=True, slots=True)
+class Settings:
+    token: str
+    guild_id: int
+    channel_id: int
+    state_dir: Path
+    log_level: str = "INFO"
+
+
+def _parse_snowflake(value: str, name: str) -> int:
+    text = value.strip()
+    if not text.isdigit() or int(text) <= 0:
+        raise ConfigError(f"{name} must be a positive numeric Discord ID")
+    return int(text)
+
+
+def default_state_dir(env: Mapping[str, str] | None = None) -> Path:
+    values = os.environ if env is None else env
+    xdg_state_home = (values.get("XDG_STATE_HOME") or "").strip()
+    base = Path(xdg_state_home).expanduser() if xdg_state_home else Path.home() / ".local" / "state"
+    return base / "dinus-bot"
+
+
+def resolve_content_root(explicit: Path | None = None, env: Mapping[str, str] | None = None) -> Path:
+    values = os.environ if env is None else env
+    if explicit is not None:
+        return Path(explicit).expanduser().resolve()
+    configured = (values.get("DINUS_CONTENT_ROOT") or "").strip()
+    if configured:
+        return Path(configured).expanduser().resolve()
+    return Path.cwd().resolve()
+
+
+def load_settings(env: Mapping[str, str] | None = None) -> Settings:
+    values = os.environ if env is None else env
+
+    token = (values.get("DISCORD_BOT_TOKEN") or "").strip()
+    if not token:
+        raise ConfigError("DISCORD_BOT_TOKEN is required")
+
+    guild_id = _parse_snowflake(values.get("DISCORD_GUILD_ID", ""), "DISCORD_GUILD_ID")
+    channel_id = _parse_snowflake(values.get("DISCORD_CHANNEL_ID", ""), "DISCORD_CHANNEL_ID")
+
+    state_dir_value = (values.get("DINUS_STATE_DIR") or "").strip()
+    state_dir = Path(state_dir_value).expanduser() if state_dir_value else default_state_dir(values)
+
+    log_level = (values.get("DINUS_LOG_LEVEL") or "INFO").strip().upper()
+    if log_level not in VALID_LOG_LEVELS:
+        allowed = ", ".join(sorted(VALID_LOG_LEVELS))
+        raise ConfigError(f"DINUS_LOG_LEVEL must be one of: {allowed}")
+
+    return Settings(
+        token=token,
+        guild_id=guild_id,
+        channel_id=channel_id,
+        state_dir=state_dir,
+        log_level=log_level,
+    )

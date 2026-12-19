@@ -1,0 +1,104 @@
+from __future__ import annotations
+
+import asyncio
+import logging
+from pathlib import Path
+
+import discord
+from discord import app_commands
+from discord.ext import commands
+
+from dinus_bot.config import Settings
+from dinus_bot.content import Catalog, Fact
+from dinus_bot.deck import FactDeck
+from dinus_bot.embeds import build_fact_embed
+
+logger = logging.getLogger(__name__)
+
+COMMAND_NAME = "dinuś"
+COMMAND_DESCRIPTION = "Losowy fakt o dinozaurze z ilustracją z Wikimedia Commons"
+
+
+class DinusBot(commands.Bot):
+    def __init__(
+        self,
+        *,
+        settings: Settings,
+        catalog: Catalog,
+        content_root: Path,
+        deck: FactDeck,
+    ) -> None:
+        super().__init__(
+            command_prefix=commands.when_mentioned,
+            intents=discord.Intents(guilds=True),
+            help_command=None,
+        )
+        self.settings = settings
+        self.catalog = catalog
+        self.content_root = Path(content_root)
+        self.deck = deck
+        self.facts_by_id: dict[str, Fact] = {fact.id: fact for fact in catalog.ready_facts}
+        self._draw_lock = asyncio.Lock()
+        self.tree.on_error = self.on_app_command_error
+
+        guild = discord.Object(id=settings.guild_id)
+
+        @self.tree.command(name=COMMAND_NAME, description=COMMAND_DESCRIPTION, guild=guild)
+        async def dinuś(interaction: discord.Interaction) -> None:
+            await self.handle_command(interaction)
+
+    async def setup_hook(self) -> None:
+        guild = discord.Object(id=self.settings.guild_id)
+        synced = await self.tree.sync(guild=guild)
+        logger.info("Synced %d guild command(s)", len(synced))
+
+    async def on_ready(self) -> None:
+        logger.info("Logged in as %s (id=%s)", self.user, getattr(self.user, "id", None))
+
+    async def handle_command(self, interaction: discord.Interaction) -> None:
+        if (
+            interaction.guild_id != self.settings.guild_id
+            or interaction.channel_id != self.settings.channel_id
+        ):
+            await interaction.response.send_message(
+                f"Tej komendy można użyć tylko na kanale <#{self.settings.channel_id}>.",
+                ephemeral=True,
+            )
+            return
+
+        async with self._draw_lock:
+            try:
+                fact_id = self.deck.draw(self.facts_by_id.keys())
+            except Exception:
+                logger.exception("Could not draw a fact")
+                await interaction.response.send_message(
+                    "Nie udało się teraz wylosować faktu. Spróbuj ponownie za chwilę.",
+                    ephemeral=True,
+                )
+                return
+
+        fact = self.facts_by_id[fact_id]
+        try:
+            embed, file = build_fact_embed(fact, self.content_root)
+            await interaction.response.send_message(embed=embed, file=file)
+        except Exception:
+            logger.exception("Could not publish fact %s", fact_id)
+            if not interaction.response.is_done():
+                await interaction.response.send_message(
+                    "Nie udało się teraz opublikować faktu. Spróbuj ponownie za chwilę.",
+                    ephemeral=True,
+                )
+            return
+
+        logger.info("Published fact %s in channel %s", fact_id, interaction.channel_id)
+
+    async def on_app_command_error(
+        self,
+        interaction: discord.Interaction,
+        error: app_commands.AppCommandError,
+    ) -> None:
+        logger.error(
+            "Slash command error for interaction %s",
+            getattr(interaction, "id", None),
+            exc_info=(type(error), error, error.__traceback__),
+        )

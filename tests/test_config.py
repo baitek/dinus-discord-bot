@@ -1,0 +1,69 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+import pytest
+
+from dinus_bot.config import ConfigError, default_state_dir, load_settings, resolve_content_root
+
+VALID_ENV = {
+    "DISCORD_BOT_TOKEN": "  secret-token  ",
+    "DISCORD_GUILD_ID": "123456789012345678",
+    "DISCORD_CHANNEL_ID": "987654321098765432",
+    "DINUS_STATE_DIR": "/tmp/dinus-state",
+    "DINUS_LOG_LEVEL": "debug",
+}
+
+
+def test_load_settings_valid() -> None:
+    settings = load_settings(VALID_ENV)
+    assert settings.token == "secret-token"
+    assert settings.guild_id == 123456789012345678
+    assert settings.channel_id == 987654321098765432
+    assert settings.state_dir == Path("/tmp/dinus-state")
+    assert settings.log_level == "DEBUG"
+
+
+@pytest.mark.parametrize(
+    "key,value,match",
+    [
+        ("DISCORD_BOT_TOKEN", "", "DISCORD_BOT_TOKEN is required"),
+        ("DISCORD_GUILD_ID", "", "DISCORD_GUILD_ID must be a positive numeric"),
+        ("DISCORD_GUILD_ID", "abc", "DISCORD_GUILD_ID must be a positive numeric"),
+        ("DISCORD_CHANNEL_ID", "0", "DISCORD_CHANNEL_ID must be a positive numeric"),
+        ("DISCORD_CHANNEL_ID", "-5", "DISCORD_CHANNEL_ID must be a positive numeric"),
+        ("DINUS_LOG_LEVEL", "LOUD", "DINUS_LOG_LEVEL must be one of"),
+    ],
+)
+def test_load_settings_rejects_invalid_values(key: str, value: str, match: str) -> None:
+    env = dict(VALID_ENV)
+    env[key] = value
+    with pytest.raises(ConfigError, match=match):
+        load_settings(env)
+
+
+def test_default_state_dir_uses_xdg_state_home() -> None:
+    assert default_state_dir({"XDG_STATE_HOME": "/tmp/xdg-state"}) == Path("/tmp/xdg-state/dinus-bot")
+    assert default_state_dir({}) == Path.home() / ".local/state/dinus-bot"
+
+
+def test_state_dir_defaults_when_env_missing(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.delenv("XDG_STATE_HOME", raising=False)
+    env = {key: value for key, value in VALID_ENV.items() if key != "DINUS_STATE_DIR"}
+    settings = load_settings(env)
+    assert settings.state_dir == tmp_path / ".local/state/dinus-bot"
+
+
+def test_resolve_content_root_explicit_env_and_cwd(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    explicit = tmp_path / "explicit"
+    configured = tmp_path / "configured"
+    cwd = tmp_path / "cwd"
+    for directory in (explicit, configured, cwd):
+        directory.mkdir()
+
+    assert resolve_content_root(explicit, {"DINUS_CONTENT_ROOT": str(configured)}) == explicit.resolve()
+    assert resolve_content_root(None, {"DINUS_CONTENT_ROOT": str(configured)}) == configured.resolve()
+
+    monkeypatch.chdir(cwd)
+    assert resolve_content_root(None, {}) == cwd.resolve()

@@ -1,0 +1,33 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+from dinus_bot.content import check_content
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_repository_content_is_valid_and_complete() -> None:
+    catalog = check_content(REPO_ROOT)
+    counts = catalog.counts()
+
+    assert len(catalog.entries) == 756
+    assert counts == {"draft": 726, "needs_image": 0, "excluded": 0, "ready": 30}
+    assert len(catalog.ready_facts) == 30
+
+    image_files = {fact.image.file for fact in catalog.ready_facts}
+    assert len(image_files) == 30
+    for fact in catalog.ready_facts:
+        assert fact.display_name
+        assert fact.fact_pl
+        assert "—" not in fact.fact_pl
+        assert fact.image.author
+        assert fact.image.license
+        assert (REPO_ROOT / fact.image.file).is_file()
+
+    asset_files = {
+        path.relative_to(REPO_ROOT).as_posix()
+        for path in (REPO_ROOT / "assets/dinosaurs").iterdir()
+        if path.is_file()
+    }
+    assert asset_files == image_files

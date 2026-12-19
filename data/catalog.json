@@ -1,0 +1,6990 @@
+{
+  "schema_version": 1,
+  "source_url": "https://raw.githubusercontent.com/shultztom/dinosaur-fact-api/refs/heads/main/List%20of%20Dinosaurs.txt",
+  "entries": [
+    {
+      "id": "aardonyx",
+      "source_name": "Aardonyx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "abelisaurus",
+      "source_name": "Abelisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "abrictosaurus",
+      "source_name": "Abrictosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "abrosaurus",
+      "source_name": "Abrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "abydosaurus",
+      "source_name": "Abydosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "acanthopholis",
+      "source_name": "Acanthopholis",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "achelousaurus",
+      "source_name": "Achelousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "achillobator",
+      "source_name": "Achillobator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "acristavus",
+      "source_name": "Acristavus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "acrocanthosaurus",
+      "source_name": "Acrocanthosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "acrotholus",
+      "source_name": "Acrotholus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "adamantisaurus",
+      "source_name": "Adamantisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "adasaurus",
+      "source_name": "Adasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "adeopapposaurus",
+      "source_name": "Adeopapposaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aegyptosaurus",
+      "source_name": "Aegyptosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aeolosaurus",
+      "source_name": "Aeolosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aerosteon",
+      "source_name": "Aerosteon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "afrovenator",
+      "source_name": "Afrovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "agathaumas",
+      "source_name": "Agathaumas",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "agilisaurus",
+      "source_name": "Agilisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "agujaceratops",
+      "source_name": "Agujaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "agustinia",
+      "source_name": "Agustinia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ajkaceratops",
+      "source_name": "Ajkaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "alamosaurus",
+      "source_name": "Alamosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "alaskacephale",
+      "source_name": "Alaskacephale",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "albalophosaurus",
+      "source_name": "Albalophosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "albertaceratops",
+      "source_name": "Albertaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "albertadromeus",
+      "source_name": "Albertadromeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "albertonykus",
+      "source_name": "Albertonykus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "albertosaurus",
+      "source_name": "Albertosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "alectrosaurus",
+      "source_name": "Alectrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aletopelta",
+      "source_name": "Aletopelta",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "alioramus",
+      "source_name": "Alioramus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "allosaurus",
+      "source_name": "Allosaurus",
+      "status": "ready",
+      "display_name": "Allozaur",
+      "fact_pl": "Allozaur był jednym z największych drapieżników późnej jury. Miał ostre, piłkowane zęby i prawdopodobnie polował na wielkie roślinożerne dinozaury, takie jak stegozaury.",
+      "image": {
+        "file": "assets/dinosaurs/allosaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allosaurus_Revised.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "altirhinus",
+      "source_name": "Altirhinus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "alvarezsaurus",
+      "source_name": "Alvarezsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "alwalkeria",
+      "source_name": "Alwalkeria",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "alxasaurus",
+      "source_name": "Alxasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "amargasaurus",
+      "source_name": "Amargasaurus",
+      "status": "ready",
+      "display_name": "Amargazaur",
+      "fact_pl": "Amargazaur miał na szyi i grzbiecie rząd długich, rozdwojonych na końcach kolców. Naukowcy spierają się, czy tworzyły one żagiel, czy służyły do obrony i pokazów.",
+      "image": {
+        "file": "assets/dinosaurs/amargasaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Amargasaurus_Reconstruction_Fred_Wierum.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "amazonsaurus",
+      "source_name": "Amazonsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ammosaurus",
+      "source_name": "Ammosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ampelosaurus",
+      "source_name": "Ampelosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "amphicoelias",
+      "source_name": "Amphicoelias",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "amurosaurus",
+      "source_name": "Amurosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anabisetia",
+      "source_name": "Anabisetia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anatosaurus",
+      "source_name": "Anatosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anatotitan",
+      "source_name": "Anatotitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anchiceratops",
+      "source_name": "Anchiceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anchiornis",
+      "source_name": "Anchiornis",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anchisaurus",
+      "source_name": "Anchisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "andesaurus",
+      "source_name": "Andesaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "angaturama",
+      "source_name": "Angaturama",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "angolatitan",
+      "source_name": "Angolatitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "angulomastacator",
+      "source_name": "Angulomastacator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "animantarx",
+      "source_name": "Animantarx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ankylosaurus",
+      "source_name": "Ankylosaurus",
+      "status": "ready",
+      "display_name": "Ankylozaur",
+      "fact_pl": "Ankylozaur był opancerzony od głowy po ogon: jego grzbiet pokrywały kostne płyty, a na końcu ogona miał ciężką maczugę. Dzięki temu mógł odstraszyć nawet dużego drapieżnika.",
+      "image": {
+        "file": "assets/dinosaurs/ankylosaurus.jpg",
+        "author": "Plegadis",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_2026.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "anodontosaurus",
+      "source_name": "Anodontosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anserimimus",
+      "source_name": "Anserimimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "antarctopelta",
+      "source_name": "Antarctopelta",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "antarctosaurus",
+      "source_name": "Antarctosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "antetonitrus",
+      "source_name": "Antetonitrus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "anzu",
+      "source_name": "Anzu",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aorun",
+      "source_name": "Aorun",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "apatosaurus",
+      "source_name": "Apatosaurus",
+      "status": "ready",
+      "display_name": "Apatozaur",
+      "fact_pl": "Apatozaur był ogromnym roślinożercą żyjącym w późnej jurze. Przez lata nazywano go brontozaurem, a dziś naukowcy wciąż spierają się, czy to rzeczywiście dwa różne dinozaury.",
+      "image": {
+        "file": "assets/dinosaurs/apatosaurus.jpg",
+        "author": "Durbed",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Apatosaurus_louisae_by_durbed.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "appalachiosaurus",
+      "source_name": "Appalachiosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aquilops",
+      "source_name": "Aquilops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aragosaurus",
+      "source_name": "Aragosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aralosaurus",
+      "source_name": "Aralosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "archaeoceratops",
+      "source_name": "Archaeoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "archaeopteryx",
+      "source_name": "Archaeopteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "archaeornithomimus",
+      "source_name": "Archaeornithomimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "arcovenator",
+      "source_name": "Arcovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "arcusaurus",
+      "source_name": "Arcusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "argentinosaurus",
+      "source_name": "Argentinosaurus",
+      "status": "ready",
+      "display_name": "Argentynozaur",
+      "fact_pl": "Argentynozaur należał do największych znanych dinozaurów - mógł ważyć ponad 70 ton, choć znaleziono tylko nieliczne szczątki. Żył w kredzie na terenie dzisiejszej Argentyny.",
+      "image": {
+        "file": "assets/dinosaurs/argentinosaurus.jpg",
+        "author": "Nobu Tamura",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "argyrosaurus",
+      "source_name": "Argyrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aristosuchus",
+      "source_name": "Aristosuchus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "arrhinoceratops",
+      "source_name": "Arrhinoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "astrodon",
+      "source_name": "Astrodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "asylosaurus",
+      "source_name": "Asylosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "atlasaurus",
+      "source_name": "Atlasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "atlascopcosaurus",
+      "source_name": "Atlascopcosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "atrociraptor",
+      "source_name": "Atrociraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aublysodon",
+      "source_name": "Aublysodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aucasaurus",
+      "source_name": "Aucasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "auroraceratops",
+      "source_name": "Auroraceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "australodocus",
+      "source_name": "Australodocus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "australovenator",
+      "source_name": "Australovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "austroraptor",
+      "source_name": "Austroraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "austrosaurus",
+      "source_name": "Austrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "avaceratops",
+      "source_name": "Avaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "aviatyrannis",
+      "source_name": "Aviatyrannis",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "avimimus",
+      "source_name": "Avimimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bactrosaurus",
+      "source_name": "Bactrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bagaceratops",
+      "source_name": "Bagaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bagaraatan",
+      "source_name": "Bagaraatan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bahariasaurus",
+      "source_name": "Bahariasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "balaur",
+      "source_name": "Balaur",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bambiraptor",
+      "source_name": "Bambiraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "barapasaurus",
+      "source_name": "Barapasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "barilium",
+      "source_name": "Barilium",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "barosaurus",
+      "source_name": "Barosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "barsboldia",
+      "source_name": "Barsboldia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "baryonyx",
+      "source_name": "Baryonyx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "batyrosaurus",
+      "source_name": "Batyrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "becklespinax",
+      "source_name": "Becklespinax",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "beipiaosaurus",
+      "source_name": "Beipiaosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "beishanlong",
+      "source_name": "Beishanlong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bellusaurus",
+      "source_name": "Bellusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "berberosaurus",
+      "source_name": "Berberosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bicentenaria",
+      "source_name": "Bicentenaria",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bistahieversor",
+      "source_name": "Bistahieversor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bonapartenykus",
+      "source_name": "Bonapartenykus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bonitasaura",
+      "source_name": "Bonitasaura",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "borogovia",
+      "source_name": "Borogovia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bothriospondylus",
+      "source_name": "Bothriospondylus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "brachiosaurus",
+      "source_name": "Brachiosaurus",
+      "status": "ready",
+      "display_name": "Brachiozaur",
+      "fact_pl": "Brachiozaur miał przednie nogi dłuższe od tylnych, dzięki czemu mógł sięgać wysoko w korony drzew. Był jednym z najwyższych dinozaurów i żywił się ogromnymi ilościami roślin.",
+      "image": {
+        "file": "assets/dinosaurs/brachiosaurus.jpg",
+        "author": "Levi bernardo",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_althi.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "brachyceratops",
+      "source_name": "Brachyceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "brachylophosaurus",
+      "source_name": "Brachylophosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "brachytrachelopan",
+      "source_name": "Brachytrachelopan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bravoceratops",
+      "source_name": "Bravoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "brontomerus",
+      "source_name": "Brontomerus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "bruhathkayosaurus",
+      "source_name": "Bruhathkayosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "buitreraptor",
+      "source_name": "Buitreraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "byronosaurus",
+      "source_name": "Byronosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "camarasaurus",
+      "source_name": "Camarasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "camarillasaurus",
+      "source_name": "Camarillasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "camelotia",
+      "source_name": "Camelotia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "camptosaurus",
+      "source_name": "Camptosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "carcharodontosaurus",
+      "source_name": "Carcharodontosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "carnotaurus",
+      "source_name": "Carnotaurus",
+      "status": "ready",
+      "display_name": "Karnotaur",
+      "fact_pl": "Karnotaur miał dwa rogi nad oczami i skrajnie krótkie przednie łapy, jeszcze krótsze niż tyranozaur. Jego nazwa znaczy „mięsożerny byk”.",
+      "image": {
+        "file": "assets/dinosaurs/carnotaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carnotaurus_Reconstruction_(2022).png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "caudipteryx",
+      "source_name": "Caudipteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "centrosaurus",
+      "source_name": "Centrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "cerasinops",
+      "source_name": "Cerasinops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ceratonykus",
+      "source_name": "Ceratonykus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ceratosaurus",
+      "source_name": "Ceratosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "cetiosauriscus",
+      "source_name": "Cetiosauriscus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "cetiosaurus",
+      "source_name": "Cetiosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "changyuraptor",
+      "source_name": "Changyuraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chaoyangsaurus",
+      "source_name": "Chaoyangsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "charonosaurus",
+      "source_name": "Charonosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chasmosaurus",
+      "source_name": "Chasmosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chialingosaurus",
+      "source_name": "Chialingosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chilantaisaurus",
+      "source_name": "Chilantaisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chilesaurus",
+      "source_name": "Chilesaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chindesaurus",
+      "source_name": "Chindesaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chirostenotes",
+      "source_name": "Chirostenotes",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chubutisaurus",
+      "source_name": "Chubutisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "chungkingosaurus",
+      "source_name": "Chungkingosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "citipati",
+      "source_name": "Citipati",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "claosaurus",
+      "source_name": "Claosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "coahuilaceratops",
+      "source_name": "Coahuilaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "coelophysis",
+      "source_name": "Coelophysis",
+      "status": "ready",
+      "display_name": "Celofyz",
+      "fact_pl": "Celofyz był niewielkim, smukłym drapieżnikiem z późnego triasu. W jego skamieniałościach znajdowano szczątki małych kręgowców, w tym innych celofyzów.",
+      "image": {
+        "file": "assets/dinosaurs/coelophysis.jpg",
+        "author": "MakairodonX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Coelophysis_bauri_illustration.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "coelurus",
+      "source_name": "Coelurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "colepiocephale",
+      "source_name": "Colepiocephale",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "compsognathus",
+      "source_name": "Compsognathus",
+      "status": "ready",
+      "display_name": "Kompsognat",
+      "fact_pl": "Kompsognat dorastał do rozmiarów kurczaka i polował na małe zwierzęta, na przykład jaszczurki. Mimo niewielkiego wzrostu był szybkim i zwinnym drapieżnikiem.",
+      "image": {
+        "file": "assets/dinosaurs/compsognathus.jpg",
+        "author": "Conty",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Compsognathus_Conty.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "concavenator",
+      "source_name": "Concavenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "conchoraptor",
+      "source_name": "Conchoraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "condorraptor",
+      "source_name": "Condorraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "coronosaurus",
+      "source_name": "Coronosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "corythosaurus",
+      "source_name": "Corythosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "crichtonsaurus",
+      "source_name": "Crichtonsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "cruxicheiros",
+      "source_name": "Cruxicheiros",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "cryolophosaurus",
+      "source_name": "Cryolophosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "cryptovolans",
+      "source_name": "Cryptovolans",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "cumnoria",
+      "source_name": "Cumnoria",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dacentrurus",
+      "source_name": "Dacentrurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "daemonosaurus",
+      "source_name": "Daemonosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dahalokely",
+      "source_name": "Dahalokely",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dakotaraptor",
+      "source_name": "Dakotaraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "daspletosaurus",
+      "source_name": "Daspletosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "datousaurus",
+      "source_name": "Datousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "darwinsaurus",
+      "source_name": "Darwinsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "deinocheirus",
+      "source_name": "Deinocheirus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "deinodon",
+      "source_name": "Deinodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "deinonychus",
+      "source_name": "Deinonychus",
+      "status": "ready",
+      "display_name": "Deinonych",
+      "fact_pl": "Deinonych był drapieżnikiem wielkości dużego psa i miał pierzaste ciało. Na drugim palcu stopy nosił ruchomy, sierpowaty pazur, który unosił podczas biegu, żeby się nie stępił.",
+      "image": {
+        "file": "assets/dinosaurs/deinonychus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Deinonychus_Restoration.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "delapparentia",
+      "source_name": "Delapparentia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "deltadromeus",
+      "source_name": "Deltadromeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "demandasaurus",
+      "source_name": "Demandasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "diabloceratops",
+      "source_name": "Diabloceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "diamantinasaurus",
+      "source_name": "Diamantinasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "diceratops",
+      "source_name": "Diceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dicraeosaurus",
+      "source_name": "Dicraeosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dilong",
+      "source_name": "Dilong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dilophosaurus",
+      "source_name": "Dilophosaurus",
+      "status": "ready",
+      "display_name": "Dilofozaur",
+      "fact_pl": "Dilofozaur miał na głowie dwie cienkie, równoległe kryzy z kości, które prawdopodobnie służyły do pokazów. Wbrew filmowemu wizerunkowi nie pluł jadem.",
+      "image": {
+        "file": "assets/dinosaurs/dilophosaurus.jpg",
+        "author": "Heather Kyoht Luterman",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dilophosaurus_wetherilli_cropped.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "dimetrodon",
+      "source_name": "Dimetrodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "diplodocus",
+      "source_name": "Diplodocus",
+      "status": "ready",
+      "display_name": "Diplodok",
+      "fact_pl": "Diplodok należał do najdłuższych dinozaurów - od głowy do końca ogona mógł mierzyć ponad 25 metrów. Miał biczowaty ogon, którym prawdopodobnie się bronił lub porozumiewał z innymi.",
+      "image": {
+        "file": "assets/dinosaurs/diplodocus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "dollodon",
+      "source_name": "Dollodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "draconyx",
+      "source_name": "Draconyx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dracopelta",
+      "source_name": "Dracopelta",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dracorex",
+      "source_name": "Dracorex",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dracovenator",
+      "source_name": "Dracovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dravidosaurus",
+      "source_name": "Dravidosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dreadnoughtus",
+      "source_name": "Dreadnoughtus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "drinker",
+      "source_name": "Drinker",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dromaeosauroides",
+      "source_name": "Dromaeosauroides",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dromaeosaurus",
+      "source_name": "Dromaeosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dromiceiomimus",
+      "source_name": "Dromiceiomimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dryosaurus",
+      "source_name": "Dryosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dryptosaurus",
+      "source_name": "Dryptosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dubreuillosaurus",
+      "source_name": "Dubreuillosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "duriavenator",
+      "source_name": "Duriavenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dyoplosaurus",
+      "source_name": "Dyoplosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dysalotosaurus",
+      "source_name": "Dysalotosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dyslocosaurus",
+      "source_name": "Dyslocosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "dystrophaeus",
+      "source_name": "Dystrophaeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "echinodon",
+      "source_name": "Echinodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "edmarka",
+      "source_name": "Edmarka",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "edmontonia",
+      "source_name": "Edmontonia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "edmontosaurus",
+      "source_name": "Edmontosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "efraasia",
+      "source_name": "Efraasia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "einiosaurus",
+      "source_name": "Einiosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ekrixinatosaurus",
+      "source_name": "Ekrixinatosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "elaphrosaurus",
+      "source_name": "Elaphrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "elmisaurus",
+      "source_name": "Elmisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "elopteryx",
+      "source_name": "Elopteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "elrhazosaurus",
+      "source_name": "Elrhazosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "enigmosaurus",
+      "source_name": "Enigmosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eoabelisaurus",
+      "source_name": "Eoabelisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eobrontosaurus",
+      "source_name": "Eobrontosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eocarcharia",
+      "source_name": "Eocarcharia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eocursor",
+      "source_name": "Eocursor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eodromaeus",
+      "source_name": "Eodromaeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eolambia",
+      "source_name": "Eolambia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eoraptor",
+      "source_name": "Eoraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eosinopteryx",
+      "source_name": "Eosinopteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eotriceratops",
+      "source_name": "Eotriceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eotyrannus",
+      "source_name": "Eotyrannus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "epachthosaurus",
+      "source_name": "Epachthosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "epidendrosaurus",
+      "source_name": "Epidendrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "epidexipteryx",
+      "source_name": "Epidexipteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "equijubus",
+      "source_name": "Equijubus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "erectopus",
+      "source_name": "Erectopus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "erketu",
+      "source_name": "Erketu",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "erliansaurus",
+      "source_name": "Erliansaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "erlikosaurus",
+      "source_name": "Erlikosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "euhelopus",
+      "source_name": "Euhelopus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "euoplocephalus",
+      "source_name": "Euoplocephalus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "europasaurus",
+      "source_name": "Europasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "europelta",
+      "source_name": "Europelta",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "euskelosaurus",
+      "source_name": "Euskelosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "eustreptospondylus",
+      "source_name": "Eustreptospondylus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "fabrosaurus",
+      "source_name": "Fabrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "falcarius",
+      "source_name": "Falcarius",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ferganasaurus",
+      "source_name": "Ferganasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "fruitadens",
+      "source_name": "Fruitadens",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "fukuiraptor",
+      "source_name": "Fukuiraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "fukuisaurus",
+      "source_name": "Fukuisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "fulgurotherium",
+      "source_name": "Fulgurotherium",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "futalognkosaurus",
+      "source_name": "Futalognkosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gallimimus",
+      "source_name": "Gallimimus",
+      "status": "ready",
+      "display_name": "Galimim",
+      "fact_pl": "Galimim przypominał strusie: miał długą szyję, bezzębny dziób i długie nogi przystosowane do szybkiego biegania. Uważa się go za jednego z najszybszych dinozaurów.",
+      "image": {
+        "file": "assets/dinosaurs/gallimimus.jpg",
+        "author": "PaleoNeolitic",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "gargoyleosaurus",
+      "source_name": "Gargoyleosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "garudimimus",
+      "source_name": "Garudimimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gasosaurus",
+      "source_name": "Gasosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gasparinisaura",
+      "source_name": "Gasparinisaura",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gastonia",
+      "source_name": "Gastonia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "genyodectes",
+      "source_name": "Genyodectes",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gideonmantellia",
+      "source_name": "Gideonmantellia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "giganotosaurus",
+      "source_name": "Giganotosaurus",
+      "status": "ready",
+      "display_name": "Giganotozaur",
+      "fact_pl": "Giganotozaur należał do największych drapieżników lądowych i dorównywał tyranozaurowi rozmiarem. Jego skamieniałości znaleziono w Argentynie.",
+      "image": {
+        "file": "assets/dinosaurs/giganotosaurus.jpg",
+        "author": "Durbed",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_carolinii_by_durbed.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "gigantoraptor",
+      "source_name": "Gigantoraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gigantspinosaurus",
+      "source_name": "Gigantspinosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gilmoreosaurus",
+      "source_name": "Gilmoreosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "giraffatitan",
+      "source_name": "Giraffatitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "glacialisaurus",
+      "source_name": "Glacialisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gobiceratops",
+      "source_name": "Gobiceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gobisaurus",
+      "source_name": "Gobisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gobivenator",
+      "source_name": "Gobivenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gojirasaurus",
+      "source_name": "Gojirasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gondwanatitan",
+      "source_name": "Gondwanatitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gorgosaurus",
+      "source_name": "Gorgosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "goyocephale",
+      "source_name": "Goyocephale",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "graciliraptor",
+      "source_name": "Graciliraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gryphoceratops",
+      "source_name": "Gryphoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gryponyx",
+      "source_name": "Gryponyx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "gryposaurus",
+      "source_name": "Gryposaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "guaibasaurus",
+      "source_name": "Guaibasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "guanlong",
+      "source_name": "Guanlong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hadrosaurus",
+      "source_name": "Hadrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hagryphus",
+      "source_name": "Hagryphus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "halticosaurus",
+      "source_name": "Halticosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "haplocanthosaurus",
+      "source_name": "Haplocanthosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "haplocheirus",
+      "source_name": "Haplocheirus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "harpymimus",
+      "source_name": "Harpymimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "haya",
+      "source_name": "Haya",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "herrerasaurus",
+      "source_name": "Herrerasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hesperonychus",
+      "source_name": "Hesperonychus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hesperosaurus",
+      "source_name": "Hesperosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "heterodontosaurus",
+      "source_name": "Heterodontosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hexing",
+      "source_name": "Hexing",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hexinlusaurus",
+      "source_name": "Hexinlusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "heyuannia",
+      "source_name": "Heyuannia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hippodraco",
+      "source_name": "Hippodraco",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "homalocephale",
+      "source_name": "Homalocephale",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hongshanosaurus",
+      "source_name": "Hongshanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hoplitosaurus",
+      "source_name": "Hoplitosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "huabeisaurus",
+      "source_name": "Huabeisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "huanghetitan",
+      "source_name": "Huanghetitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "huaxiagnathus",
+      "source_name": "Huaxiagnathus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "huaxiaosaurus",
+      "source_name": "Huaxiaosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "huayangosaurus",
+      "source_name": "Huayangosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "huehuecanauhtlus",
+      "source_name": "Huehuecanauhtlus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hungarosaurus",
+      "source_name": "Hungarosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "huxleysaurus",
+      "source_name": "Huxleysaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hylaeosaurus",
+      "source_name": "Hylaeosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hypacrosaurus",
+      "source_name": "Hypacrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hypselosaurus",
+      "source_name": "Hypselosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hypselospinus",
+      "source_name": "Hypselospinus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hypsibema",
+      "source_name": "Hypsibema",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "hypsilophodon",
+      "source_name": "Hypsilophodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ichthyovenator",
+      "source_name": "Ichthyovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ignavusaurus",
+      "source_name": "Ignavusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "iguanacolossus",
+      "source_name": "Iguanacolossus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "iguanodon",
+      "source_name": "Iguanodon",
+      "status": "ready",
+      "display_name": "Iguanodon",
+      "fact_pl": "Iguanodon był jednym z pierwszych dinozaurów, którym nadano nazwę - stało się to w 1825 roku. Na kciuku miał charakterystyczny stożkowy kolec, który początkowo brano za róg na nosie.",
+      "image": {
+        "file": "assets/dinosaurs/iguanodon.jpg",
+        "author": "Davide Bonadonna",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Iguanodon_bernissartensis_(Davide_Bonadonna).png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "ilokelesia",
+      "source_name": "Ilokelesia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "incisivosaurus",
+      "source_name": "Incisivosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "indosuchus",
+      "source_name": "Indosuchus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ingenia",
+      "source_name": "Ingenia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "irritator",
+      "source_name": "Irritator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "isanosaurus",
+      "source_name": "Isanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "isisaurus",
+      "source_name": "Isisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jainosaurus",
+      "source_name": "Jainosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "janenschia",
+      "source_name": "Janenschia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jaxartosaurus",
+      "source_name": "Jaxartosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jeholosaurus",
+      "source_name": "Jeholosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jeyawati",
+      "source_name": "Jeyawati",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jianchangosaurus",
+      "source_name": "Jianchangosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jinfengopteryx",
+      "source_name": "Jinfengopteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jingshanosaurus",
+      "source_name": "Jingshanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jinzhousaurus",
+      "source_name": "Jinzhousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "jobaria",
+      "source_name": "Jobaria",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "judiceratops",
+      "source_name": "Judiceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "juratyrant",
+      "source_name": "Juratyrant",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "juravenator",
+      "source_name": "Juravenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kaatedocus",
+      "source_name": "Kaatedocus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kaijiangosaurus",
+      "source_name": "Kaijiangosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kazaklambia",
+      "source_name": "Kazaklambia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kentrosaurus",
+      "source_name": "Kentrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kerberosaurus",
+      "source_name": "Kerberosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "khaan",
+      "source_name": "Khaan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kileskus",
+      "source_name": "Kileskus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kinnareemimus",
+      "source_name": "Kinnareemimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kol",
+      "source_name": "Kol",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "koreaceratops",
+      "source_name": "Koreaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "koreanosaurus",
+      "source_name": "Koreanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kosmoceratops",
+      "source_name": "Kosmoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kotasaurus",
+      "source_name": "Kotasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kritosaurus",
+      "source_name": "Kritosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kryptops",
+      "source_name": "Kryptops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kukufeldia",
+      "source_name": "Kukufeldia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kulindadromeus",
+      "source_name": "Kulindadromeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "kundurosaurus",
+      "source_name": "Kundurosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "labocania",
+      "source_name": "Labocania",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lagosuchus",
+      "source_name": "Lagosuchus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lambeosaurus",
+      "source_name": "Lambeosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lamplughsaura",
+      "source_name": "Lamplughsaura",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lanzhousaurus",
+      "source_name": "Lanzhousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "laosaurus",
+      "source_name": "Laosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lapparentosaurus",
+      "source_name": "Lapparentosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "laquintasaura",
+      "source_name": "Laquintasaura",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "latirhinus",
+      "source_name": "Latirhinus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "leaellynasaura",
+      "source_name": "Leaellynasaura",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "leinkupal",
+      "source_name": "Leinkupal",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "leonerasaurus",
+      "source_name": "Leonerasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "leptoceratops",
+      "source_name": "Leptoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "leshansaurus",
+      "source_name": "Leshansaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lesothosaurus",
+      "source_name": "Lesothosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lessemsaurus",
+      "source_name": "Lessemsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lexovisaurus",
+      "source_name": "Lexovisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "leyesaurus",
+      "source_name": "Leyesaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "liaoceratops",
+      "source_name": "Liaoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "liaoningosaurus",
+      "source_name": "Liaoningosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "liliensternus",
+      "source_name": "Liliensternus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "limaysaurus",
+      "source_name": "Limaysaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "limusaurus",
+      "source_name": "Limusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "linhenykus",
+      "source_name": "Linhenykus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "linheraptor",
+      "source_name": "Linheraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "linhevenator",
+      "source_name": "Linhevenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lophorhothon",
+      "source_name": "Lophorhothon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lophostropheus",
+      "source_name": "Lophostropheus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "loricatosaurus",
+      "source_name": "Loricatosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lourinhanosaurus",
+      "source_name": "Lourinhanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lourinhasaurus",
+      "source_name": "Lourinhasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "luanchuanraptor",
+      "source_name": "Luanchuanraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lufengosaurus",
+      "source_name": "Lufengosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lurdusaurus",
+      "source_name": "Lurdusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lusotitan",
+      "source_name": "Lusotitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lycorhinus",
+      "source_name": "Lycorhinus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "lythronax",
+      "source_name": "Lythronax",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "machairasaurus",
+      "source_name": "Machairasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "macrogryphosaurus",
+      "source_name": "Macrogryphosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "magnapaulia",
+      "source_name": "Magnapaulia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "magnirostris",
+      "source_name": "Magnirostris",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "magnosaurus",
+      "source_name": "Magnosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "magyarosaurus",
+      "source_name": "Magyarosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mahakala",
+      "source_name": "Mahakala",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "maiasaura",
+      "source_name": "Maiasaura",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "majungasaurus",
+      "source_name": "Majungasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "malawisaurus",
+      "source_name": "Malawisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mamenchisaurus",
+      "source_name": "Mamenchisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "manidens",
+      "source_name": "Manidens",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mantellisaurus",
+      "source_name": "Mantellisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mantellodon",
+      "source_name": "Mantellodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mapusaurus",
+      "source_name": "Mapusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "marshosaurus",
+      "source_name": "Marshosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "martharaptor",
+      "source_name": "Martharaptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "masiakasaurus",
+      "source_name": "Masiakasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "massospondylus",
+      "source_name": "Massospondylus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "maxakalisaurus",
+      "source_name": "Maxakalisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "medusaceratops",
+      "source_name": "Medusaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "megalosaurus",
+      "source_name": "Megalosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "megapnosaurus",
+      "source_name": "Megapnosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "megaraptor",
+      "source_name": "Megaraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mei",
+      "source_name": "Mei",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "melanorosaurus",
+      "source_name": "Melanorosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mendozasaurus",
+      "source_name": "Mendozasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mercuriceratops",
+      "source_name": "Mercuriceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "metriacanthosaurus",
+      "source_name": "Metriacanthosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "microceratops",
+      "source_name": "Microceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "micropachycephalosaurus",
+      "source_name": "Micropachycephalosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "microraptor",
+      "source_name": "Microraptor",
+      "status": "ready",
+      "display_name": "Mikroraptor",
+      "fact_pl": "Mikroraptor był niewielkim dinozaurem z czterema skrzydłami - pióra miał nie tylko na przednich, ale też na tylnych kończynach. Prawdopodobnie szybował między drzewami.",
+      "image": {
+        "file": "assets/dinosaurs/microraptor.jpg",
+        "author": "Durbed",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Microraptor_by_durbed.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "microvenator",
+      "source_name": "Microvenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "minmi",
+      "source_name": "Minmi",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "minotaurasaurus",
+      "source_name": "Minotaurasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "miragaia",
+      "source_name": "Miragaia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mirischia",
+      "source_name": "Mirischia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mochlodon",
+      "source_name": "Mochlodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mojoceratops",
+      "source_name": "Mojoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "monkonosaurus",
+      "source_name": "Monkonosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "monoclonius",
+      "source_name": "Monoclonius",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "monolophosaurus",
+      "source_name": "Monolophosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mononykus",
+      "source_name": "Mononykus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "montanoceratops",
+      "source_name": "Montanoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mussaurus",
+      "source_name": "Mussaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "muttaburrasaurus",
+      "source_name": "Muttaburrasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "mymoorapelta",
+      "source_name": "Mymoorapelta",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nankangia",
+      "source_name": "Nankangia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nanosaurus",
+      "source_name": "Nanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nanotyrannus",
+      "source_name": "Nanotyrannus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nanshiungosaurus",
+      "source_name": "Nanshiungosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nanuqsaurus",
+      "source_name": "Nanuqsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nanyangosaurus",
+      "source_name": "Nanyangosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nasutoceratops",
+      "source_name": "Nasutoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nebulasaurus",
+      "source_name": "Nebulasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nedcolbertia",
+      "source_name": "Nedcolbertia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "neimongosaurus",
+      "source_name": "Neimongosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nemegtomaia",
+      "source_name": "Nemegtomaia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nemegtosaurus",
+      "source_name": "Nemegtosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "neovenator",
+      "source_name": "Neovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "neuquenraptor",
+      "source_name": "Neuquenraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "neuquensaurus",
+      "source_name": "Neuquensaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nigersaurus",
+      "source_name": "Nigersaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nipponosaurus",
+      "source_name": "Nipponosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "noasaurus",
+      "source_name": "Noasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nodocephalosaurus",
+      "source_name": "Nodocephalosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nodosaurus",
+      "source_name": "Nodosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nomingia",
+      "source_name": "Nomingia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nothronychus",
+      "source_name": "Nothronychus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "notohypsilophodon",
+      "source_name": "Notohypsilophodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nqwebasaurus",
+      "source_name": "Nqwebasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nuthetes",
+      "source_name": "Nuthetes",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "nyasasaurus",
+      "source_name": "Nyasasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ojoceratops",
+      "source_name": "Ojoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "olorotitan",
+      "source_name": "Olorotitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "omeisaurus",
+      "source_name": "Omeisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "oohkotokia",
+      "source_name": "Oohkotokia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "opisthocoelicaudia",
+      "source_name": "Opisthocoelicaudia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "orkoraptor",
+      "source_name": "Orkoraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ornithodesmus",
+      "source_name": "Ornithodesmus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ornitholestes",
+      "source_name": "Ornitholestes",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ornithomimus",
+      "source_name": "Ornithomimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ornithopsis",
+      "source_name": "Ornithopsis",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "orodromeus",
+      "source_name": "Orodromeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "orthomerus",
+      "source_name": "Orthomerus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "oryctodromeus",
+      "source_name": "Oryctodromeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ostafrikasaurus",
+      "source_name": "Ostafrikasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "othnielia",
+      "source_name": "Othnielia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "othnielosaurus",
+      "source_name": "Othnielosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ouranosaurus",
+      "source_name": "Ouranosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "overosaurus",
+      "source_name": "Overosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "oviraptor",
+      "source_name": "Oviraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "oxalaia",
+      "source_name": "Oxalaia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "ozraptor",
+      "source_name": "Ozraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pachycephalosaurus",
+      "source_name": "Pachycephalosaurus",
+      "status": "ready",
+      "display_name": "Pachycefalozaur",
+      "fact_pl": "Pachycefalozaur miał czaszkę wzmocnioną grubą warstwą kości, a jej szczyt tworzył charakterystyczną kopułę. Prawdopodobnie używał jej do popisów i walk między osobnikami.",
+      "image": {
+        "file": "assets/dinosaurs/pachycephalosaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "pachyrhinosaurus",
+      "source_name": "Pachyrhinosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "palaeoscincus",
+      "source_name": "Palaeoscincus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "paluxysaurus",
+      "source_name": "Paluxysaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pampadromaeus",
+      "source_name": "Pampadromaeus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pamparaptor",
+      "source_name": "Pamparaptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "panamericansaurus",
+      "source_name": "Panamericansaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "panoplosaurus",
+      "source_name": "Panoplosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "panphagia",
+      "source_name": "Panphagia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pantydraco",
+      "source_name": "Pantydraco",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "paralititan",
+      "source_name": "Paralititan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "paranthodon",
+      "source_name": "Paranthodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pararhabdodon",
+      "source_name": "Pararhabdodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "parasaurolophus",
+      "source_name": "Parasaurolophus",
+      "status": "ready",
+      "display_name": "Parazaurolof",
+      "fact_pl": "Parazaurolof miał na głowie długi, wygięty do tyłu grzebień z pustych w środku kości. Prawdopodobnie wzmacniał on jego nawoływania, które niosły się daleko po okolicy.",
+      "image": {
+        "file": "assets/dinosaurs/parasaurolophus.jpg",
+        "author": "Marco Antonio Pineda",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_walkeri_Dinosaur_Park.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "parksosaurus",
+      "source_name": "Parksosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "paronychodon",
+      "source_name": "Paronychodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "parvicursor",
+      "source_name": "Parvicursor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "patagosaurus",
+      "source_name": "Patagosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pawpawsaurus",
+      "source_name": "Pawpawsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pedopenna",
+      "source_name": "Pedopenna",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pegomastax",
+      "source_name": "Pegomastax",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pelecanimimus",
+      "source_name": "Pelecanimimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "peloroplites",
+      "source_name": "Peloroplites",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pelorosaurus",
+      "source_name": "Pelorosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pentaceratops",
+      "source_name": "Pentaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "philovenator",
+      "source_name": "Philovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "phuwiangosaurus",
+      "source_name": "Phuwiangosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "piatnitzkysaurus",
+      "source_name": "Piatnitzkysaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pinacosaurus",
+      "source_name": "Pinacosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pisanosaurus",
+      "source_name": "Pisanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "piveteausaurus",
+      "source_name": "Piveteausaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "planicoxa",
+      "source_name": "Planicoxa",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "plateosaurus",
+      "source_name": "Plateosaurus",
+      "status": "ready",
+      "display_name": "Plateozaur",
+      "fact_pl": "Plateozaur należał do wczesnych krewnych zauropodów i żył w późnym triasie, ponad 200 milionów lat temu. Mógł chodzić na dwóch lub czterech nogach, a jego szczątki znajdowano w wielkich skupiskach.",
+      "image": {
+        "file": "assets/dinosaurs/plateosaurus.jpg",
+        "author": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Plateosaurus_TD.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "pleurocoelus",
+      "source_name": "Pleurocoelus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pneumatoraptor",
+      "source_name": "Pneumatoraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "podokesaurus",
+      "source_name": "Podokesaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "poekilopleuron",
+      "source_name": "Poekilopleuron",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "polacanthus",
+      "source_name": "Polacanthus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "prenocephale",
+      "source_name": "Prenocephale",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "prenoceratops",
+      "source_name": "Prenoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "proa",
+      "source_name": "Proa",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "probactrosaurus",
+      "source_name": "Probactrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "proceratosaurus",
+      "source_name": "Proceratosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "procompsognathus",
+      "source_name": "Procompsognathus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "propanoplosaurus",
+      "source_name": "Propanoplosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "prosaurolophus",
+      "source_name": "Prosaurolophus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "protarchaeopteryx",
+      "source_name": "Protarchaeopteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "protoceratops",
+      "source_name": "Protoceratops",
+      "status": "ready",
+      "display_name": "Protoceratops",
+      "fact_pl": "Protoceratops był niewielkim roślinożercą z dużą kostną kryzą, ale bez tak okazałych rogów jak triceratops. W Mongolii odkryto jego szkielet spleciony z welociraptorem - prawdopodobnie zwierzęta zginęły, walcząc ze sobą.",
+      "image": {
+        "file": "assets/dinosaurs/protoceratops.jpg",
+        "author": "PaleoNeolitic",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_Restoration.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "protohadros",
+      "source_name": "Protohadros",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "psittacosaurus",
+      "source_name": "Psittacosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "puertasaurus",
+      "source_name": "Puertasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "pyroraptor",
+      "source_name": "Pyroraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "qantassaurus",
+      "source_name": "Qantassaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "qianzhousaurus",
+      "source_name": "Qianzhousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "qiaowanlong",
+      "source_name": "Qiaowanlong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "qiupalong",
+      "source_name": "Qiupalong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "quaesitosaurus",
+      "source_name": "Quaesitosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "quilmesaurus",
+      "source_name": "Quilmesaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rahiolisaurus",
+      "source_name": "Rahiolisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rahonavis",
+      "source_name": "Rahonavis",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rajasaurus",
+      "source_name": "Rajasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rapator",
+      "source_name": "Rapator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rapetosaurus",
+      "source_name": "Rapetosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "raptorex",
+      "source_name": "Raptorex",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rebbachisaurus",
+      "source_name": "Rebbachisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "regaliceratops",
+      "source_name": "Regaliceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "regnosaurus",
+      "source_name": "Regnosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rhabdodon",
+      "source_name": "Rhabdodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rhinorex",
+      "source_name": "Rhinorex",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rhoetosaurus",
+      "source_name": "Rhoetosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "richardoestesia",
+      "source_name": "Richardoestesia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rinchenia",
+      "source_name": "Rinchenia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rinconsaurus",
+      "source_name": "Rinconsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "riojasaurus",
+      "source_name": "Riojasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rubeosaurus",
+      "source_name": "Rubeosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "rugops",
+      "source_name": "Rugops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sahaliyania",
+      "source_name": "Sahaliyania",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saichania",
+      "source_name": "Saichania",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saltasaurus",
+      "source_name": "Saltasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saltopus",
+      "source_name": "Saltopus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sanjuansaurus",
+      "source_name": "Sanjuansaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "santanaraptor",
+      "source_name": "Santanaraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sarahsaurus",
+      "source_name": "Sarahsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sarcolestes",
+      "source_name": "Sarcolestes",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sarcosaurus",
+      "source_name": "Sarcosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saturnalia",
+      "source_name": "Saturnalia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saurolophus",
+      "source_name": "Saurolophus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sauroniops",
+      "source_name": "Sauroniops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sauropelta",
+      "source_name": "Sauropelta",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saurophaganax",
+      "source_name": "Saurophaganax",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sauroposeidon",
+      "source_name": "Sauroposeidon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saurornithoides",
+      "source_name": "Saurornithoides",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "saurornitholestes",
+      "source_name": "Saurornitholestes",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "savannasaurus",
+      "source_name": "Savannasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "scansoriopteryx",
+      "source_name": "Scansoriopteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "scelidosaurus",
+      "source_name": "Scelidosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "scipionyx",
+      "source_name": "Scipionyx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sciurumimus",
+      "source_name": "Sciurumimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "scolosaurus",
+      "source_name": "Scolosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "scutellosaurus",
+      "source_name": "Scutellosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "secernosaurus",
+      "source_name": "Secernosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "seitaad",
+      "source_name": "Seitaad",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "segisaurus",
+      "source_name": "Segisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "segnosaurus",
+      "source_name": "Segnosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "seismosaurus",
+      "source_name": "Seismosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sellosaurus",
+      "source_name": "Sellosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "serendipaceratops",
+      "source_name": "Serendipaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "shamosaurus",
+      "source_name": "Shamosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "shanag",
+      "source_name": "Shanag",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "shantungosaurus",
+      "source_name": "Shantungosaurus",
+      "status": "ready",
+      "display_name": "Szantungozaur",
+      "fact_pl": "Szantungozaur był największym znanym kaczodziobym dinozaurem - mógł osiągać nawet 15 metrów długości. Żył pod koniec kredy na terenie dzisiejszych Chin.",
+      "image": {
+        "file": "assets/dinosaurs/shantungosaurus.jpg",
+        "author": "GabrielRiehl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shantungosaurus.riehl.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "shaochilong",
+      "source_name": "Shaochilong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "shenzhousaurus",
+      "source_name": "Shenzhousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "shunosaurus",
+      "source_name": "Shunosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "shuvosaurus",
+      "source_name": "Shuvosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "shuvuuia",
+      "source_name": "Shuvuuia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "siamodon",
+      "source_name": "Siamodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "siamosaurus",
+      "source_name": "Siamosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "siamotyrannus",
+      "source_name": "Siamotyrannus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "siats",
+      "source_name": "Siats",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sigilmassasaurus",
+      "source_name": "Sigilmassasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "silvisaurus",
+      "source_name": "Silvisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "similicaudipteryx",
+      "source_name": "Similicaudipteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinocalliopteryx",
+      "source_name": "Sinocalliopteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinoceratops",
+      "source_name": "Sinoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinornithoides",
+      "source_name": "Sinornithoides",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinornithomimus",
+      "source_name": "Sinornithomimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinornithosaurus",
+      "source_name": "Sinornithosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinosauropteryx",
+      "source_name": "Sinosauropteryx",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinosaurus",
+      "source_name": "Sinosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinotyrannus",
+      "source_name": "Sinotyrannus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinovenator",
+      "source_name": "Sinovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinraptor",
+      "source_name": "Sinraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sinusonasus",
+      "source_name": "Sinusonasus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "skorpiovenator",
+      "source_name": "Skorpiovenator",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sonorasaurus",
+      "source_name": "Sonorasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "sphaerotholus",
+      "source_name": "Sphaerotholus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "spinophorosaurus",
+      "source_name": "Spinophorosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "spinops",
+      "source_name": "Spinops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "spinosaurus",
+      "source_name": "Spinosaurus",
+      "status": "ready",
+      "display_name": "Spinozaur",
+      "fact_pl": "Spinozaur miał na grzbiecie wysoki żagiel z wydłużonych wyrostków kręgowych i wąską, krokodylą paszczę. Współczesne badania sugerują, że dużo czasu spędzał w wodzie i polował na ryby.",
+      "image": {
+        "file": "assets/dinosaurs/spinosaurus.jpg",
+        "author": "Gustavo Monroy-Becerril",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Spinosaurus_aegyptiacus_underwater.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "spinostropheus",
+      "source_name": "Spinostropheus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "staurikosaurus",
+      "source_name": "Staurikosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "stegoceras",
+      "source_name": "Stegoceras",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "stegosaurus",
+      "source_name": "Stegosaurus",
+      "status": "ready",
+      "display_name": "Stegozaur",
+      "fact_pl": "Na grzbiecie stegozaura znajdowały się wielkie kostne płyty, a na końcu ogona cztery długie kolce. Przez lata sądzono, że płyty służyły tylko do obrony, dziś uważa się, że mogły też pomagać w pokazach i regulacji temperatury.",
+      "image": {
+        "file": "assets/dinosaurs/stegosaurus.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "stenopelix",
+      "source_name": "Stenopelix",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "stokesosaurus",
+      "source_name": "Stokesosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "struthiomimus",
+      "source_name": "Struthiomimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "struthiosaurus",
+      "source_name": "Struthiosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "stygimoloch",
+      "source_name": "Stygimoloch",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "styracosaurus",
+      "source_name": "Styracosaurus",
+      "status": "ready",
+      "display_name": "Styrakozaur",
+      "fact_pl": "Styrakozaur miał na kryzie długie kolce, a na nosie pojedynczy, duży róg. Ta efektowna ozdoba prawdopodobnie służyła do pokazów i walk z rywalami.",
+      "image": {
+        "file": "assets/dinosaurs/styracosaurus.jpg",
+        "author": "Connor Ashbridge",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Styracosaurus_albertensis.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "suchomimus",
+      "source_name": "Suchomimus",
+      "status": "ready",
+      "display_name": "Suchomim",
+      "fact_pl": "Suchomim miał długi, wąski pysk przypominający krokodyli i stożkowe zęby przystosowane do chwytania ryb. Na kciukach miał wielkie pazury, a jego skamieniałości znaleziono w Nigerii.",
+      "image": {
+        "file": "assets/dinosaurs/suchomimus.jpg",
+        "author": "Sauroarchive",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Suchomimus_life_restoration_(2024).png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "sulaimanisaurus",
+      "source_name": "Sulaimanisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "supersaurus",
+      "source_name": "Supersaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "suuwassea",
+      "source_name": "Suuwassea",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "suzhousaurus",
+      "source_name": "Suzhousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "szechuanosaurus",
+      "source_name": "Szechuanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tachiraptor",
+      "source_name": "Tachiraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "talarurus",
+      "source_name": "Talarurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "talenkauen",
+      "source_name": "Talenkauen",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "talos",
+      "source_name": "Talos",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tangvayosaurus",
+      "source_name": "Tangvayosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tanius",
+      "source_name": "Tanius",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tanycolagreus",
+      "source_name": "Tanycolagreus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "taohelong",
+      "source_name": "Taohelong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tapuiasaurus",
+      "source_name": "Tapuiasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tarascosaurus",
+      "source_name": "Tarascosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tarbosaurus",
+      "source_name": "Tarbosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tarchia",
+      "source_name": "Tarchia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tastavinsaurus",
+      "source_name": "Tastavinsaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tatankacephalus",
+      "source_name": "Tatankacephalus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tatankaceratops",
+      "source_name": "Tatankaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tataouinea",
+      "source_name": "Tataouinea",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tawa",
+      "source_name": "Tawa",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tazoudasaurus",
+      "source_name": "Tazoudasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "technosaurus",
+      "source_name": "Technosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tehuelchesaurus",
+      "source_name": "Tehuelchesaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "telmatosaurus",
+      "source_name": "Telmatosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tendaguria",
+      "source_name": "Tendaguria",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tenontosaurus",
+      "source_name": "Tenontosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "teratophoneus",
+      "source_name": "Teratophoneus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tethyshadros",
+      "source_name": "Tethyshadros",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "texacephale",
+      "source_name": "Texacephale",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "thecocoelurus",
+      "source_name": "Thecocoelurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "thecodontosaurus",
+      "source_name": "Thecodontosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "theiophytalia",
+      "source_name": "Theiophytalia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "therizinosaurus",
+      "source_name": "Therizinosaurus",
+      "status": "ready",
+      "display_name": "Terizinozaur",
+      "fact_pl": "Terizinozaur miał na przednich łapach pazury długie na ponad pół metra - jedne z najdłuższych znanych pazurów wśród zwierząt. Mimo groźnego wyglądu prawdopodobnie był roślinożercą.",
+      "image": {
+        "file": "assets/dinosaurs/therizinosaurus.jpg",
+        "author": "PaleoNeolitic",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "thescelosaurus",
+      "source_name": "Thescelosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tianchisaurus",
+      "source_name": "Tianchisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tianyulong",
+      "source_name": "Tianyulong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tianyuraptor",
+      "source_name": "Tianyuraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tianzhenosaurus",
+      "source_name": "Tianzhenosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "timimus",
+      "source_name": "Timimus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "titanoceratops",
+      "source_name": "Titanoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "titanosaurus",
+      "source_name": "Titanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tochisaurus",
+      "source_name": "Tochisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tornieria",
+      "source_name": "Tornieria",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "torosaurus",
+      "source_name": "Torosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "torvosaurus",
+      "source_name": "Torvosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "triceratops",
+      "source_name": "Triceratops",
+      "status": "ready",
+      "display_name": "Triceratops",
+      "fact_pl": "Triceratops miał trzy rogi i ogromną kostną kryzę, która osłaniała kark. Żył w późnej kredzie obok tyranozaura i żywił się roślinami, a jego pysk zakończony był dziobem.",
+      "image": {
+        "file": "assets/dinosaurs/triceratops.jpg",
+        "author": "Antonio Rares Mihaila",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Triceratops_horridus_2.jpg"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "trinisaura",
+      "source_name": "Trinisaura",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "troodon",
+      "source_name": "Troodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tsaagan",
+      "source_name": "Tsaagan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tsintaosaurus",
+      "source_name": "Tsintaosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tuojiangosaurus",
+      "source_name": "Tuojiangosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "turanoceratops",
+      "source_name": "Turanoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "turiasaurus",
+      "source_name": "Turiasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tylocephale",
+      "source_name": "Tylocephale",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "tyrannosaurus-rex",
+      "source_name": "Tyrannosaurus Rex",
+      "status": "ready",
+      "display_name": "Tyranozaur",
+      "fact_pl": "Tyranozaur miał jeden z najsilniejszych uścisków szczęk wśród lądowych zwierząt - szacuje się, że mógł zgniatać kości z siłą kilku ton. Jego zęby stale się wymieniały, więc w ciągu życia zużywał ich wiele.",
+      "image": {
+        "file": "assets/dinosaurs/tyrannosaurus-rex.jpg",
+        "author": "myfavoritedinosaur.com and LadyofHats",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_colored.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "tyrannotitan",
+      "source_name": "Tyrannotitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "uberabatitan",
+      "source_name": "Uberabatitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "udanoceratops",
+      "source_name": "Udanoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "unaysaurus",
+      "source_name": "Unaysaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "unenlagia",
+      "source_name": "Unenlagia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "unescoceratops",
+      "source_name": "Unescoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "urbacodon",
+      "source_name": "Urbacodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "utahceratops",
+      "source_name": "Utahceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "utahraptor",
+      "source_name": "Utahraptor",
+      "status": "ready",
+      "display_name": "Utahraptor",
+      "fact_pl": "Utahraptor był jednym z największych przedstawicieli swojej grupy i mógł ważyć nawet pół tony. Jak inni dromeozaury miał pierze i sierpowaty pazur na stopie.",
+      "image": {
+        "file": "assets/dinosaurs/utahraptor.jpg",
+        "author": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "uteodon",
+      "source_name": "Uteodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "vagaceratops",
+      "source_name": "Vagaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "vahiny",
+      "source_name": "Vahiny",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "valdoraptor",
+      "source_name": "Valdoraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "valdosaurus",
+      "source_name": "Valdosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "variraptor",
+      "source_name": "Variraptor",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "velafrons",
+      "source_name": "Velafrons",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "velociraptor",
+      "source_name": "Velociraptor",
+      "status": "ready",
+      "display_name": "Welociraptor",
+      "fact_pl": "Welociraptor był wielkości indyka, a nie groźnego potwora z filmów. Miał pierzaste ciało i zakrzywiony pazur na drugim palcu stopy, którym przytrzymywał ofiarę.",
+      "image": {
+        "file": "assets/dinosaurs/velociraptor.jpg",
+        "author": "Connor Ashbridge",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Velociraptor_mongoliensis.png"
+      },
+      "excluded_reason": null
+    },
+    {
+      "id": "velocisaurus",
+      "source_name": "Velocisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "venenosaurus",
+      "source_name": "Venenosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "veterupristisaurus",
+      "source_name": "Veterupristisaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "vulcanodon",
+      "source_name": "Vulcanodon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "wannanosaurus",
+      "source_name": "Wannanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "wellnhoferia",
+      "source_name": "Wellnhoferia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "wendiceratops",
+      "source_name": "Wendiceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "willinakaqe",
+      "source_name": "Willinakaqe",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "wintonotitan",
+      "source_name": "Wintonotitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "wuerhosaurus",
+      "source_name": "Wuerhosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "wulagasaurus",
+      "source_name": "Wulagasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xenoceratops",
+      "source_name": "Xenoceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xenoposeidon",
+      "source_name": "Xenoposeidon",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xenotarsosaurus",
+      "source_name": "Xenotarsosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xiaosaurus",
+      "source_name": "Xiaosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xiaotingia",
+      "source_name": "Xiaotingia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xinjiangtitan",
+      "source_name": "Xinjiangtitan",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xiongguanlong",
+      "source_name": "Xiongguanlong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xixianykus",
+      "source_name": "Xixianykus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xuanhanosaurus",
+      "source_name": "Xuanhanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xuanhuaceratops",
+      "source_name": "Xuanhuaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "xuwulong",
+      "source_name": "Xuwulong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yamaceratops",
+      "source_name": "Yamaceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yandusaurus",
+      "source_name": "Yandusaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yangchuanosaurus",
+      "source_name": "Yangchuanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yaverlandia",
+      "source_name": "Yaverlandia",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yi-qi",
+      "source_name": "Yi Qi",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yimenosaurus",
+      "source_name": "Yimenosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yinlong",
+      "source_name": "Yinlong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yixianosaurus",
+      "source_name": "Yixianosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yizhousaurus",
+      "source_name": "Yizhousaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yongjinglong",
+      "source_name": "Yongjinglong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yueosaurus",
+      "source_name": "Yueosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yulong",
+      "source_name": "Yulong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yunnanosaurus",
+      "source_name": "Yunnanosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "yutyrannus",
+      "source_name": "Yutyrannus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zalmoxes",
+      "source_name": "Zalmoxes",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zanabazar",
+      "source_name": "Zanabazar",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zapalasaurus",
+      "source_name": "Zapalasaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zby",
+      "source_name": "Zby",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zephyrosaurus",
+      "source_name": "Zephyrosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zhanghenglong",
+      "source_name": "Zhanghenglong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zhejiangosaurus",
+      "source_name": "Zhejiangosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zhenyuanlong",
+      "source_name": "Zhenyuanlong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zhongyuansaurus",
+      "source_name": "Zhongyuansaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zhuchengceratops",
+      "source_name": "Zhuchengceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zhuchengosaurus",
+      "source_name": "Zhuchengosaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zhuchengtyrannus",
+      "source_name": "Zhuchengtyrannus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zuniceratops",
+      "source_name": "Zuniceratops",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zuolong",
+      "source_name": "Zuolong",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    },
+    {
+      "id": "zupaysaurus",
+      "source_name": "Zupaysaurus",
+      "status": "draft",
+      "display_name": null,
+      "fact_pl": null,
+      "image": null,
+      "excluded_reason": null
+    }
+  ]
+}
