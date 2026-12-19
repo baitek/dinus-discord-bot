@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Import the upstream dinosaur list into data/catalog.json.
 
-Existing entries are preserved. New upstream entries are appended as drafts.
+The script keeps existing entries and appends new upstream entries as drafts.
 Usage: python scripts/import_source.py [--source-file PATH] [--source-url URL]
 """
 

@@ -23,7 +23,7 @@ def main() -> int:
         return 1
     counts = catalog.counts()
     print(
-        f"OK: {len(catalog.entries)} entries - "
+        f"OK: {len(catalog.entries)} entries. "
         f"draft={counts['draft']}, needs_image={counts['needs_image']}, "
         f"excluded={counts['excluded']}, ready={counts['ready']}"
     )

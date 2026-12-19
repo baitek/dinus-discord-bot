@@ -15,8 +15,8 @@ _LETTER_LINE = re.compile(r"^[A-Z]$")
 _SECTION_LINE = re.compile(r"^[A-Z](?: to [A-Z])? Dinosaurs$")
 _ENTRY_LINE = re.compile(r"^(?P<name>[^-]+?)\s+[-\u2013\u2014]\s+(?P<fact>.+)$")
 
-# Several upstream lines are missing their "Name - fact" separator or have a
-# stray dash attached to the fact.
+# Several upstream lines do not contain the usual separator between the name
+# and the fact. Other lines attach a dash to the fact.
 _MALFORMED_PREFIXES = (
     ("Cryolophosaurus -", "Cryolophosaurus"),
     ("Daemonosauru 0s ", "Daemonosaurus"),

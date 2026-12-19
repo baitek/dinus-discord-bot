@@ -1,30 +1,30 @@
 # Dinuś
 
-Dinuś is a small Discord bot that posts random facts about dinosaurs in Polish, paired with an illustration from Wikimedia Commons. It is designed to run on a Raspberry Pi as a systemd service and to work from bundled content only at runtime.
+Dinuś is a small Discord bot that posts random facts about dinosaurs in Polish with an image from Wikimedia Commons. It runs on a Raspberry Pi as a systemd service. At runtime it uses only bundled content.
 
 ## What it does
 
-- Adds a guild slash command: `/dinuś`.
-- The command works only in the configured channel and only in the configured guild. A public embed is posted in that channel; elsewhere the bot answers with an ephemeral message explaining where to use it.
-- Each post is an embed with:
-  - a moss-green accent and the dinosaur's Polish name as a link to its Commons file page,
+- Adds one server slash command, `/dinuś`.
+- The command works only in the configured server and dedicated channel. The bot posts the embed publicly in that channel. In any other channel the bot sends an ephemeral message with the ID of the configured channel.
+- Each post is one embed with these parts:
+  - a moss-green accent and the dinosaur's Polish name linked to its Wikimedia Commons file page,
   - a Polish fact,
-  - an author line in the form `Ilustracja: {author} · {license}` linking to the license,
+  - the author and license line `Ilustracja: {author} · {license}` with a link to the license,
   - a bundled image attachment,
   - the footer `Dinuś · Wikimedia Commons`.
-- Posts are drawn without repeats until every ready fact has been used. The deck is shuffled again after it is exhausted, and the remaining deck survives restarts.
-- No privileged Discord intents are required. The bot needs View Channels, Send Messages, Embed Links, and Attach Files.
-- Runtime does not download images or call external APIs. It only talks to Discord. Content importing is a separate manual script.
+- The bot draws facts without repeats until it uses every ready fact. After all ready facts are used, the bot shuffles the deck again. It saves the remaining deck after every draw, so the order continues after a restart.
+- The bot uses no privileged Discord intents. It needs only View Channels, Send Messages, Embed Links, and Attach Files.
+- At runtime the bot does not download images or call external APIs. It connects only to Discord. A separate manual script imports content.
 
-The source backlog comes from the dinosaur list at
+The upstream list is the dinosaur list at
 `https://raw.githubusercontent.com/shultztom/dinosaur-fact-api/refs/heads/main/List%20of%20Dinosaurs.txt`.
-The upstream list is not redistributed; only source names and our own Polish content are stored.
+The repository does not contain a copy of the upstream list. It stores source names and the project's Polish content.
 
 ## Repository layout
 
 ```text
-assets/dinosaurs/        Bundled JPEG illustrations for ready facts
-data/catalog.json        Backlog and published facts, validated at startup
+assets/dinosaurs/        Bundled JPEG images for ready facts
+data/catalog.json        Upstream entries and published facts, validated at startup
 data/missing_images.txt  Generated report of entries without images
 deploy/                  systemd unit and environment template
 scripts/                 Source import, report generation, content check
@@ -34,14 +34,14 @@ tests/                   pytest suite
 
 ## Content model
 
-`data/catalog.json` has one entry per source dinosaur. Each entry has one of four statuses:
+`data/catalog.json` has one entry per dinosaur from the upstream list. Each entry has one of these statuses.
 
-- `draft`: imported from the source list, not yet prepared.
-- `needs_image`: Polish text is ready, but an image is still missing.
-- `excluded`: intentionally excluded, with an `excluded_reason`.
-- `ready`: display name, Polish fact, image credit, and bundled image are all present. Only `ready` entries are published.
+- `draft` entries come from the upstream list and are not yet prepared.
+- `needs_image` entries have the Polish text but no image.
+- `excluded` entries are ones the bot will not publish. `excluded_reason` explains why.
+- `ready` entries have a display name, Polish fact, image credit, and image file. The bot publishes only `ready` entries.
 
-Entry fields:
+An entry uses these fields.
 
 ```json
 {
@@ -61,7 +61,7 @@ Entry fields:
 }
 ```
 
-Image requirements enforced by the content check:
+The content check enforces these rules for images.
 
 - `file` is a relative path under `assets/dinosaurs/`.
 - The extension is `.jpg`, `.jpeg`, `.png`, or `.webp`.
@@ -69,39 +69,40 @@ Image requirements enforced by the content check:
 - `license_url` and `source_url` are `http(s)` URLs.
 - `fact_pl` is at most 600 characters and the credit line is at most 256 characters.
 
-The current catalog covers all 756 entries parsed from the upstream list. The launch batch has 30 `ready` entries; the remaining 726 are `draft`.
+The catalog contains all 756 entries from the upstream list. 30 entries are `ready` for the launch batch; the other 726 are `draft`.
 
 ### Content workflow
 
-Fetch or import the upstream list and merge it into the catalog. Existing entries are preserved; new source entries are added as drafts:
+Run one of these commands to fetch the upstream list and merge it into the catalog.
 
 ```bash
 .venv/bin/python scripts/import_source.py
-# Or with a local copy:
 .venv/bin/python scripts/import_source.py --source-file /path/to/List\ of\ Dinosaurs.txt
 ```
 
-Prepare entries by editing `data/catalog.json`, adding the corresponding files to `assets/dinosaurs/`, and then regenerate and validate the report:
+The import script keeps existing entries and adds new upstream entries as drafts.
+
+To prepare entries, edit `data/catalog.json` and add the matching image files to `assets/dinosaurs/`. Then regenerate the missing-image report and validate the catalog.
 
 ```bash
 .venv/bin/python scripts/update_missing_report.py
 .venv/bin/python scripts/check_content.py
 ```
 
-`data/missing_images.txt` is generated from the catalog. Do not edit it by hand. Entries in `needs_image` and `draft` without an image are listed there.
+`data/missing_images.txt` is the generated missing-image report. Do not edit it by hand. The report lists `needs_image` and `draft` entries that have no image.
 
-To add a future batch, give each entry a Polish display name and checked Polish fact, add an image file, fill in the `image` credit block, and set `status` to `ready`. Upstream fact text is only a starting point; some entries are jokes, outdated, or not actually dinosaurs. Use `excluded` for non-dinosaurs and `needs_image` when text is ready but no suitable image exists.
+To add more entries, give each entry a Polish display name and verified Polish fact, add an image file, fill in the `image` credit fields, and set `status` to `ready`. Use upstream fact text only as reference because some entries are jokes, outdated, or not dinosaurs. Use `excluded` for non-dinosaurs and `needs_image` when the text is ready but no suitable image exists.
 
 ## Local development
 
-Requirements: Python 3.11 or newer.
+Python 3.11 or newer is required.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -e ".[dev]"
 ```
 
-Export the environment variables shown in `.env.example` (the process reads the environment directly; it does not load `.env` files itself):
+`.env.example` lists the environment variables for local development. The process reads the environment directly and does not load `.env` files.
 
 ```bash
 export DISCORD_BOT_TOKEN='your-bot-token'
@@ -111,7 +112,7 @@ export DINUS_STATE_DIR="$PWD/.state"
 export DINUS_LOG_LEVEL=INFO
 ```
 
-Run the bot from the repository root:
+Run the bot from the repository root.
 
 ```bash
 .venv/bin/python -m dinus_bot
@@ -119,7 +120,7 @@ Run the bot from the repository root:
 
 If the working directory is not the repository root, set `DINUS_CONTENT_ROOT=/path/to/repository`.
 
-Run checks:
+Run these checks.
 
 ```bash
 .venv/bin/pytest
@@ -128,20 +129,20 @@ Run checks:
 .venv/bin/python scripts/check_content.py
 ```
 
-The bot validates `data/catalog.json`, its image files, and the generated missing-image report at startup. On startup it also syncs the guild-scoped `/dinuś` command to `DISCORD_GUILD_ID`.
+At startup the bot validates `data/catalog.json`, its image files, and the missing-image report. It also syncs the `/dinuś` command to the server in `DISCORD_GUILD_ID`.
 
 ## Environment variables
 
 | Variable | Required | Description |
 | --- | --- | --- |
-| `DISCORD_BOT_TOKEN` | Yes | Discord bot token. Never commit the real value. |
-| `DISCORD_GUILD_ID` | Yes | Discord server ID where the command is registered and allowed. |
-| `DISCORD_CHANNEL_ID` | Yes | Dedicated channel ID where `/dinuś` may post. |
-| `DINUS_STATE_DIR` | No | Directory for the persisted deck. Defaults to `$XDG_STATE_HOME/dinus-bot` or `~/.local/state/dinus-bot`. |
+| `DISCORD_BOT_TOKEN` | Yes | Discord bot token. Do not commit the real token. |
+| `DISCORD_GUILD_ID` | Yes | Discord server ID where the bot registers and accepts `/dinuś`. |
+| `DISCORD_CHANNEL_ID` | Yes | Dedicated channel ID where `/dinuś` posts. |
+| `DINUS_STATE_DIR` | No | Directory for deck state. Defaults to `$XDG_STATE_HOME/dinus-bot` or `~/.local/state/dinus-bot`. |
 | `DINUS_LOG_LEVEL` | No | `DEBUG`, `INFO`, `WARNING`, `ERROR`, or `CRITICAL`. Defaults to `INFO`. |
-| `DINUS_CONTENT_ROOT` | No | Repository/content directory if not starting from it. Defaults to the current working directory. |
+| `DINUS_CONTENT_ROOT` | No | Repository or content directory when the bot starts outside it. Defaults to the current working directory. |
 
-The persistent state is a single `deck.json` in the state directory, written atomically with mode `0600` and updated after every draw. No database is used.
+The bot stores deck state in one `deck.json` file in the state directory. It writes the file atomically with mode `0600` after every draw. It does not use a database.
 
 ## Discord setup
 
@@ -149,15 +150,15 @@ The persistent state is a single `deck.json` in the state directory, written ato
 2. Copy the bot token into `DISCORD_BOT_TOKEN`.
 3. Invite the bot to your server with the `bot` and `applications.commands` scopes and the permissions View Channels, Send Messages, Embed Links, and Attach Files.
 4. Enable Developer Mode in Discord, copy the server ID and the channel ID, and set `DISCORD_GUILD_ID` and `DISCORD_CHANNEL_ID`.
-5. Do not enable privileged intents; none are needed.
+5. Do not enable privileged intents. The bot needs none.
 
-The slash command is registered per guild and synced when the bot starts.
+The bot registers `/dinuś` for one server and syncs it at startup.
 
 ## Raspberry Pi deployment
 
-The provided unit is in `deploy/dinus-bot.service`. It runs as the unprivileged `dinus` system user, keeps code in `/opt/dinos-bot`, reads secrets from `/etc/dinos-bot/dinus-bot.env`, and stores state in `/var/lib/dinos-bot` via systemd's `StateDirectory`.
+`deploy/dinus-bot.service` runs the bot as the unprivileged `dinus` system user. The service uses code in `/opt/dinos-bot`, reads credentials from `/etc/dinos-bot/dinus-bot.env`, and keeps deck state in `/var/lib/dinos-bot`. The `StateDirectory=dinus-bot` setting makes systemd create `/var/lib/dinos-bot`.
 
-On the Pi, from a checkout of this repository:
+On the Pi, run these commands from a repository checkout.
 
 ```bash
 sudo useradd --system --home-dir /var/lib/dinos-bot --shell /usr/sbin/nologin dinus
@@ -175,17 +176,17 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now dinus-bot.service
 ```
 
-Check status and logs:
+Check the service status and logs.
 
 ```bash
 sudo systemctl status dinus-bot.service
 sudo journalctl -u dinus-bot.service -f
 ```
 
-To deploy new content or code, update `/opt/dinos-bot` and restart:
+To deploy new content or code, update `/opt/dinos-bot` and restart the service.
 
 ```bash
 sudo systemctl restart dinus-bot.service
 ```
 
-The deck state in `/var/lib/dinos-bot` remains intact across restarts and deployments.
+The bot keeps deck state in `/var/lib/dinos-bot` across restarts and deployments.

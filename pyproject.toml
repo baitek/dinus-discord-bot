@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "dinUS-discord-bot"
 version = "0.1.0"
-description = "Dinuś - a Discord bot sharing Polish dinosaur facts"
+description = "Discord bot that posts Polish dinosaur facts"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
