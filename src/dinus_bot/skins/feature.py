@@ -22,7 +22,7 @@ from dinus_bot.skins.state import SkinClaims, SkinDeck
 logger = logging.getLogger(__name__)
 
 SKIN_COMMAND_NAME = "gun"
-SKIN_COMMAND_DESCRIPTION = "jakim bronią z Valoranta dzisiaj jesteś??"
+SKIN_COMMAND_DESCRIPTION = "jaką bronią z Valoranta dzisiaj jesteś??"
 REJECTION_DELETE_AFTER = 5.0
 
 
