@@ -6,9 +6,9 @@ CONTAINER ?= dinus-bot
 ENV_FILE ?= deploy/docker.env
 STATE_VOLUME ?= dinus-state
 
-.PHONY: help install run test lint format format-check content import-source missing-report check \
-	reset-state docker-env docker-build docker-deploy docker-down docker-reset-state docker-logs \
-	docker-ps
+.PHONY: help install run test lint format format-check content skins-content import-source \
+	missing-report check reset-state docker-env docker-build docker-deploy docker-down \
+	docker-reset-state docker-logs docker-ps
 
 help:
 	@echo "Local development:"
@@ -18,11 +18,12 @@ help:
 	@echo "  make lint            Run ruff checks"
 	@echo "  make format          Format code with ruff"
 	@echo "  make format-check    Check formatting with ruff"
-	@echo "  make content         Validate catalog content"
+	@echo "  make content         Validate dinosaur catalog content"
+	@echo "  make skins-content   Validate Valorant skin catalog content"
 	@echo "  make import-source   Import the upstream list into the catalog"
 	@echo "  make missing-report  Regenerate the missing-image report"
-	@echo "  make check           Run tests, lint, format check, and content check"
-	@echo "  make reset-state     Delete local deck and daily claim state"
+	@echo "  make check           Run tests, lint, format check, and content checks"
+	@echo "  make reset-state     Delete local deck and daily claim state for both features"
 	@echo ""
 	@echo "Raspberry Pi deployment:"
 	@echo "  make docker-env      Create $(ENV_FILE) from the example"
@@ -63,13 +64,16 @@ format-check: .venv/.installed
 content: .venv/.installed
 	$(PYTHON) scripts/check_content.py
 
+skins-content: .venv/.installed
+	$(PYTHON) scripts/check_skins.py
+
 import-source: .venv/.installed
 	$(PYTHON) scripts/import_source.py
 
 missing-report: .venv/.installed
 	$(PYTHON) scripts/update_missing_report.py
 
-check: test lint format-check content
+check: test lint format-check content skins-content
 	git --no-pager diff --check
 
 reset-state:
@@ -83,8 +87,10 @@ reset-state:
 			printf '%s' "$${XDG_STATE_HOME:-$$HOME/.local/state}/dinus-bot"; \
 		fi \
 	)"; \
-	if [ -e "$$state_dir/deck.json" ] || [ -e "$$state_dir/daily.json" ]; then \
-		rm -f "$$state_dir/deck.json" "$$state_dir/daily.json"; \
+	if [ -e "$$state_dir/deck.json" ] || [ -e "$$state_dir/daily.json" ] || \
+		[ -e "$$state_dir/skin_deck.json" ] || [ -e "$$state_dir/skin_daily.json" ]; then \
+		rm -f "$$state_dir/deck.json" "$$state_dir/daily.json" \
+			"$$state_dir/skin_deck.json" "$$state_dir/skin_daily.json"; \
 		echo "Cleared local state in $$state_dir."; \
 	else \
 		echo "No local state found in $$state_dir."; \

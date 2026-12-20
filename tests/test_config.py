@@ -4,12 +4,12 @@ from pathlib import Path
 
 import pytest
 
-from dinus_bot.config import ConfigError, default_state_dir, load_settings, resolve_content_root
+from dinus_bot.dinosaurs.config import ConfigError, default_state_dir, load_settings, resolve_content_root
 
 VALID_ENV = {
     "DISCORD_BOT_TOKEN": "  secret-token  ",
     "DISCORD_GUILD_ID": "123456789012345678",
-    "DISCORD_CHANNEL_ID": "987654321098765432",
+    "DISCORD_DINUS_CHANNEL_ID": "987654321098765432",
     "DINUS_STATE_DIR": "/tmp/dinus-state",
     "DINUS_LOG_LEVEL": "debug",
 }
@@ -23,6 +23,7 @@ def test_load_settings_valid() -> None:
     assert settings.state_dir == Path("/tmp/dinus-state")
     assert settings.log_level == "DEBUG"
     assert settings.timezone == "Europe/Warsaw"
+    assert settings.daily_limit == 1
 
 
 @pytest.mark.parametrize(
@@ -31,10 +32,14 @@ def test_load_settings_valid() -> None:
         ("DISCORD_BOT_TOKEN", "", "DISCORD_BOT_TOKEN is required"),
         ("DISCORD_GUILD_ID", "", "DISCORD_GUILD_ID must be a positive numeric"),
         ("DISCORD_GUILD_ID", "abc", "DISCORD_GUILD_ID must be a positive numeric"),
-        ("DISCORD_CHANNEL_ID", "0", "DISCORD_CHANNEL_ID must be a positive numeric"),
-        ("DISCORD_CHANNEL_ID", "-5", "DISCORD_CHANNEL_ID must be a positive numeric"),
+        ("DISCORD_DINUS_CHANNEL_ID", "0", "DISCORD_DINUS_CHANNEL_ID must be a positive numeric"),
+        ("DISCORD_DINUS_CHANNEL_ID", "-5", "DISCORD_DINUS_CHANNEL_ID must be a positive numeric"),
         ("DINUS_TIMEZONE", "Mars/Olympus", "DINUS_TIMEZONE must be a valid IANA timezone name"),
         ("DINUS_LOG_LEVEL", "LOUD", "DINUS_LOG_LEVEL must be one of"),
+        ("DINUS_DAILY_LIMIT", "0", "DINUS_DAILY_LIMIT must be a positive integer"),
+        ("DINUS_DAILY_LIMIT", "-2", "DINUS_DAILY_LIMIT must be a positive integer"),
+        ("DINUS_DAILY_LIMIT", "abc", "DINUS_DAILY_LIMIT must be a positive integer"),
+        ("DINUS_DAILY_LIMIT", "1.5", "DINUS_DAILY_LIMIT must be a positive integer"),
     ],
 )
 def test_load_settings_rejects_invalid_values(key: str, value: str, match: str) -> None:
@@ -44,10 +49,29 @@ def test_load_settings_rejects_invalid_values(key: str, value: str, match: str) 
         load_settings(env)
 
 
+def test_load_settings_does_not_accept_legacy_channel_variable() -> None:
+    env = {key: value for key, value in VALID_ENV.items() if key != "DISCORD_DINUS_CHANNEL_ID"}
+    env["DISCORD_CHANNEL_ID"] = "987654321098765432"
+    with pytest.raises(ConfigError, match="DISCORD_DINUS_CHANNEL_ID must be a positive numeric"):
+        load_settings(env)
+
+
 def test_load_settings_uses_custom_timezone() -> None:
     env = dict(VALID_ENV)
     env["DINUS_TIMEZONE"] = "Europe/Paris"
     assert load_settings(env).timezone == "Europe/Paris"
+
+
+def test_load_settings_uses_custom_daily_limit() -> None:
+    env = dict(VALID_ENV)
+    env["DINUS_DAILY_LIMIT"] = " 3 "
+    assert load_settings(env).daily_limit == 3
+
+
+def test_load_settings_blank_daily_limit_uses_default() -> None:
+    env = dict(VALID_ENV)
+    env["DINUS_DAILY_LIMIT"] = " "
+    assert load_settings(env).daily_limit == 1
 
 
 def test_default_state_dir_uses_xdg_state_home() -> None:

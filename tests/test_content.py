@@ -6,7 +6,7 @@ from typing import Any
 
 import pytest
 
-from dinus_bot.content import (
+from dinus_bot.dinosaurs.content import (
     CATALOG_RELATIVE_PATH,
     REPORT_RELATIVE_PATH,
     Catalog,

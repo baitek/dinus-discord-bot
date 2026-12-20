@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from dinus_bot.catalog_import import SOURCE_URL, merge_catalog, parse_source, slugify
+from dinus_bot.dinosaurs.catalog_import import SOURCE_URL, merge_catalog, parse_source, slugify
 
 SAMPLE_SOURCE = """\ufeffA to Z Dinosaurs
 

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from dinus_bot.deck import DECK_FILENAME, DeckError, FactDeck
+from dinus_bot.dinosaurs.deck import DECK_FILENAME, DeckError, FactDeck
 
 
 def test_draw_cycles_through_every_available_id_once(tmp_path: Path) -> None:

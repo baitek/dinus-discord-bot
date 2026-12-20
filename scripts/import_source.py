@@ -17,8 +17,8 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
-from dinus_bot.catalog_import import SOURCE_URL, merge_catalog, parse_source  # noqa: E402
-from dinus_bot.content import CATALOG_RELATIVE_PATH  # noqa: E402
+from dinus_bot.dinosaurs.catalog_import import SOURCE_URL, merge_catalog, parse_source  # noqa: E402
+from dinus_bot.dinosaurs.content import CATALOG_RELATIVE_PATH  # noqa: E402
 
 USER_AGENT = "DinusDiscordBot/0.1 (content import)"
 

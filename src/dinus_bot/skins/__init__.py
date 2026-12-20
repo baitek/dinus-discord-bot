@@ -1,0 +1,1 @@
+"""Independent Valorant skin feature."""

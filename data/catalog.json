@@ -15,11 +15,23 @@
     {
       "id": "abelisaurus",
       "source_name": "Abelisaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Abelizaur",
+      "fact_pl": "Abelizaur był drapieżnym teropodem z późnej kredy na terenie dzisiejszej Argentyny, znanym tylko z jednej, niepełnej czaszki o długości ponad 85 centymetrów. Szacuje się, że osiągał około 7,4 metra długości, a jego nazwa upamiętnia argentyńskiego paleontologa Roberto Abela.",
+      "basic_data": {
+        "time": "83-80 mln lat temu",
+        "length": "ok. 7,4 m",
+        "height": null,
+        "weight": "ok. 1,65 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/abelisaurus.jpg",
+        "author": "Christophe Hendrickx",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Abelisaurus_skull.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -361,11 +373,23 @@
     {
       "id": "alioramus",
       "source_name": "Alioramus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Alioram",
+      "fact_pl": "Alioram był tyranozaurem z późnej kredy Mongolii, który miał na pysku rząd pięciu kostnych grzebieni i więcej zębów niż inne tyranozaury. Osiągał około 5-6 metrów długości i ważył przypuszczalnie 500-700 kilogramów, polując na mniejsze zwierzęta.",
+      "basic_data": {
+        "time": "ok. 70 mln lat temu",
+        "length": "5-6 m",
+        "height": null,
+        "weight": "500-700 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/alioramus.jpg",
+        "author": "Texas A&M University-Commerce Marketing Communications Photography",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Texas_Alioramus.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -535,11 +559,23 @@
     {
       "id": "anchiceratops",
       "source_name": "Anchiceratops",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Anchiceratops",
+      "fact_pl": "Anchiceratops był średniej wielkości ceratopsem z późnej kredy kanadyjskiej Alberty. Miał dwa długie rogi nad oczami, krótki róg na nosie oraz wydłużoną, prostokątną kryzę zakończoną szorstkimi trójkątnymi wyrostkami. Osiągał około 4,3 metra długości i ważył przypuszczalnie 1,2 tony.",
+      "basic_data": {
+        "time": "73-68 mln lat temu",
+        "length": "ok. 4,3 m",
+        "height": null,
+        "weight": "ok. 1,2 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/anchiceratops.jpg",
+        "author": "Jonathan Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anchiceratops_UMMNH.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -1067,11 +1103,23 @@
     {
       "id": "bagaceratops",
       "source_name": "Bagaceratops",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Bagaceratops",
+      "fact_pl": "Bagaceratops należał do najmniejszych ceratopsów i żył w późnej kredzie na terenie dzisiejszej Mongolii. Dorosłe osobniki miały zaledwie 1-1,5 metra długości i ważyły 22,7-45 kilogramów. Miał niewielką kryzę i rogi, a jego nazwa znaczy „mała rogata twarz”.",
+      "basic_data": {
+        "time": "72-71 mln lat temu",
+        "length": "1-1,5 m",
+        "height": null,
+        "weight": "22,7-45 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/bagaceratops.jpg",
+        "author": "PaleoNeolitic",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bagaceratops_Skeleton_Reconstruction.png"
+      },
       "excluded_reason": null
     },
     {
@@ -1455,11 +1503,23 @@
     {
       "id": "camptosaurus",
       "source_name": "Camptosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Kamptozaur",
+      "fact_pl": "Kamptozaur był roślinożernym dinozaurem z późnej jury Ameryki Północnej. Miał masywne tylne kończyny i szerokie stopy z czterema palcami, a dorosłe osobniki osiągały zwykle 5-6 metrów długości i ważyły 500-1000 kilogramów. Ślady intensywnego ścierania na zębach wskazują, że żywił się twardymi roślinami.",
+      "basic_data": {
+        "time": "późna jura (ok. 150 mln lat temu)",
+        "length": "5-6 m",
+        "height": null,
+        "weight": "500-1000 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/camptosaurus.jpg",
+        "author": "★Kumiko★",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Camptosaurus_dispar_skeleton.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -1843,11 +1903,23 @@
     {
       "id": "concavenator",
       "source_name": "Concavenator",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Konkawenator",
+      "fact_pl": "Konkawenator był średniej wielkości teropodem z wczesnej kredy Hiszpanii, żyjącym około 125 milionów lat temu. Miał 5-6 metrów długości i 320-400 kilogramów masy, a jego szczególną cechą były dwa bardzo wysokie wyrostki kręgowe przed biodrami, tworzące na grzbiecie wysoki, wąski grzebień. Na kości ramiennej zachowały się też ślady sugerujące obecność prymitywnych piór.",
+      "basic_data": {
+        "time": "ok. 125 mln lat temu",
+        "length": "5-6 m",
+        "height": null,
+        "weight": "320-400 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/concavenator.jpg",
+        "author": "UNED Universidad Nacional de Educación a Distancia",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Concavenator.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -2359,11 +2431,23 @@
     {
       "id": "dryosaurus",
       "source_name": "Dryosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Dryozaur",
+      "fact_pl": "Dryozaur był lekkim, dwunożnym roślinożercą z późnej jury zachodniej Ameryki Północnej. Miał długą szyję, smukłe nogi i sztywny ogon, a dorosłe osobniki osiągały do 3 metrów długości i ważyły do 100 kilogramów. Jego nazwa, „jaszczur drzewny”, nawiązuje do lesistego środowiska, w którym żył.",
+      "basic_data": {
+        "time": "późna jura (ok. 150 mln lat temu)",
+        "length": "do 3 m",
+        "height": null,
+        "weight": "do 100 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/dryosaurus.jpg",
+        "author": "Jonathan Chen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dryosaurus_altus_Beneski.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -2501,11 +2585,23 @@
     {
       "id": "einiosaurus",
       "source_name": "Einiosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Einiozaur",
+      "fact_pl": "Einiozaur był roślinożernym ceratopsem z późnej kredy Montany. Jego nazwa znaczy „bizon jaszczur”, a charakterystyczny róg na nosie wyrastał z szerokiej podstawy i zakrzywiał się do przodu. Osiągał około 4,5 metra długości i ważył około 1,3 tony.",
+      "basic_data": {
+        "time": "83-74 mln lat temu",
+        "length": "ok. 4,5 m",
+        "height": null,
+        "weight": "ok. 1,3 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/einiosaurus.jpg",
+        "author": "Jonathan Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Einiosaurus_LACM.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -2521,11 +2617,23 @@
     {
       "id": "elaphrosaurus",
       "source_name": "Elaphrosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Elafrozaur",
+      "fact_pl": "Elafrozaur był smukłym teropodem z późnej jury Tanzanii, który prawdopodobnie prowadził wszystkożerny lub roślinożerny tryb życia, podobnie jak jego bliski krewny Limusaurus. Miał długą szyję, stosunkowo krótkie tylne nogi i osiągał do 6,2 metra długości przy masie 200-210 kilogramów. Nie znaleziono dotąd jego czaszki.",
+      "basic_data": {
+        "time": "155-145 mln lat temu",
+        "length": "do 6,2 m",
+        "height": "1,46 m (w biodrach)",
+        "weight": "200-210 kg",
+        "diet": "prawdopodobnie rośliny i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/elaphrosaurus.jpg",
+        "author": "Etemenanki3",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Elaphrosaurus_mount_MfN_Berlin_2018_2.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -2703,11 +2811,23 @@
     {
       "id": "epidexipteryx",
       "source_name": "Epidexipteryx",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Epideksipteryks",
+      "fact_pl": "Epideksipteryks był niewielkim, upierzonym dinozaurem z jury na terenie dzisiejszych Chin. Na ogonie miał cztery długie pióra ozdobne pozbawione typowych dla ptaków rozgałęzionych wici, a jego długie pazury mogły pomagać w poszukiwaniu owadów w korze drzew. Osiągał zaledwie około 30 centymetrów długości i ważył 164-220 gramów.",
+      "basic_data": {
+        "time": "ok. 160 mln lat temu",
+        "length": "ok. 30 cm",
+        "height": null,
+        "weight": "164-220 g",
+        "diet": "owady"
+      },
+      "image": {
+        "file": "assets/dinosaurs/epidexipteryx.jpg",
+        "author": "Jonathan Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Epidexipteryx_hui_Holotype_IVPP.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -2977,11 +3097,23 @@
     {
       "id": "gastonia",
       "source_name": "Gastonia",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Gastonia",
+      "fact_pl": "Gastonia był roślinożernym ankylozaurem z wczesnej kredy Ameryki Północnej, żyjącym około 139-126 milionów lat temu. Jego grzbiet osłaniała ciężka tarcza kostna, a wokół ramion sterczały duże kolce. Dorosłe osobniki osiągały około 5 metrów długości i ważyły blisko 1,9 tony.",
+      "basic_data": {
+        "time": "ok. 139-126 mln lat temu",
+        "length": "ok. 5 m",
+        "height": "1,12 m (w biodrach)",
+        "weight": "ok. 1,9 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/gastonia.jpg",
+        "author": "Etemenanki3",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gastonia_mount_BYU_4.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -3029,11 +3161,23 @@
     {
       "id": "gigantoraptor",
       "source_name": "Gigantoraptor",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Gigantoraptor",
+      "fact_pl": "Gigantoraptor był największym znanym owiraptorozaurem i żył w późnej kredzie na terenie dzisiejszych Chin. Osiągał 8-8,6 metra długości i ważył 1,4-2 tony, a jego bezzębny dziób i głęboka żuchwa sugerują ogólną dietę roślinną z możliwym dodatkiem mięsa. Miał długie przednie łapy i kości wypełnione licznymi komorami powietrznymi.",
+      "basic_data": {
+        "time": "późna kreda (ok. 90 mln lat temu)",
+        "length": "8-8,6 m",
+        "height": "3,5 m (w biodrach)",
+        "weight": "1,4-2 t",
+        "diet": "prawdopodobnie rośliny i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/gigantoraptor.jpg",
+        "author": "Jonathan Chen",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gigantoraptor_-_Baoding.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -3477,11 +3621,23 @@
     {
       "id": "huayangosaurus",
       "source_name": "Huayangosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Huajangozaur",
+      "fact_pl": "Huajangozaur był jednym z najmniejszych stegozaurów i żył w środkowej jurze na terenie dzisiejszych Chin, około 20 milionów lat przed stegozaurem. Osiągał około 4 metrów długości i ważył 500 kilogramów, a na grzbiecie miał dwa rzędy płyt, które były bardziej kolczaste niż u późniejszych krewnych.",
+      "basic_data": {
+        "time": "ok. 165 mln lat temu",
+        "length": "ok. 4 m",
+        "height": null,
+        "weight": "ok. 500 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/huayangosaurus.jpg",
+        "author": "Giloun",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Huayangosaurus_taibaii_20050707_07.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -3669,11 +3825,23 @@
     {
       "id": "irritator",
       "source_name": "Irritator",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Irritator",
+      "fact_pl": "Irritator był spininozaurem z wczesnej kredy Brazylii, znanym z niemal kompletnej czaszki. Miał długi, wąski pysk z prostymi, stożkowymi zębami i prawdopodobnie polował głównie na ryby, podobnie jak współczesne krokodyle. Osiągał 6-8 metrów długości i ważył około tony, a jego nazwa nawiązuje do irytacji paleontologów wywołanej uszkodzeniem okazu przez handlarzy skamieniałościami.",
+      "basic_data": {
+        "time": "ok. 113-110 mln lat temu",
+        "length": "6-8 m",
+        "height": null,
+        "weight": "ok. 1 t",
+        "diet": "ryby i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/irritator.jpg",
+        "author": "Kabacchi",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irritator_challengeri_mount_01.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -4645,11 +4813,23 @@
     {
       "id": "masiakasaurus",
       "source_name": "Masiakasaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Masiakazaur",
+      "fact_pl": "Masiakazaur był niewielkim drapieżnikiem z późnej kredy Madagaskaru, osiągającym 1,8-2,1 metra długości i ważącym około 20 kilogramów. Jego przednie zęby żuchwy wyrastały do przodu i miały łyżeczkowaty kształt, co pomagało mu chwytać ryby i inne drobne zwierzęta. Jego nazwa znaczy „złośliwy jaszczur”.",
+      "basic_data": {
+        "time": "72,1-66 mln lat temu",
+        "length": "1,8-2,1 m",
+        "height": null,
+        "weight": "ok. 20 kg",
+        "diet": "ryby i drobne zwierzęta"
+      },
+      "image": {
+        "file": "assets/dinosaurs/masiakasaurus.jpg",
+        "author": "Eduard Solà",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Masiakasaurus.JPG"
+      },
       "excluded_reason": null
     },
     {
@@ -4729,11 +4909,23 @@
     {
       "id": "megaraptor",
       "source_name": "Megaraptor",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Megaraptor",
+      "fact_pl": "Megaraptor był dużym teropodem z późnej kredy Patagonii, który osiągał około 8 metrów długości i ważył około tony. Na pierwszym palcu przedniej łapy miał silnie zakrzywiony pazur długi na 35 centymetrów, który pierwotnie wzięto za pazur stopy i przez lata uważano go za bliskiego krewnego dromeozaurów.",
+      "basic_data": {
+        "time": "90-88 mln lat temu",
+        "length": "ok. 8 m",
+        "height": "2,35 m (w biodrach)",
+        "weight": "ok. 1 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/megaraptor.jpg",
+        "author": "ケケケノケ",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Megaraptor_whole_body_skeleton.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -5125,11 +5317,23 @@
     {
       "id": "neovenator",
       "source_name": "Neovenator",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Neowenator",
+      "fact_pl": "Neowenator był drapieżnym teropodem z wczesnej kredy wyspy Wight u południowych wybrzeży Anglii. Znany jest z kilku dość kompletnych szkieletów i osiągał około 7 metrów długości przy masie około tony, choć pojedyncze większe szczątki mogą należeć do osobnika długości 10 metrów. Jego nazwa znaczy „nowy myśliwy”.",
+      "basic_data": {
+        "time": "ok. 125 mln lat temu",
+        "length": "ok. 7 m",
+        "height": "ok. 2 m (w biodrach)",
+        "weight": "ok. 1 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/neovenator.jpg",
+        "author": "ケラトプスユウタ",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Neovenator.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -5347,21 +5551,45 @@
     {
       "id": "ornitholestes",
       "source_name": "Ornitholestes",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Ornitolest",
+      "fact_pl": "Ornitolest był niewielkim drapieżnikiem z późnej jury Ameryki Północnej, znanym z pojedynczego, częściowo zgniecionego szkieletu. Miał około 2 metrów długości i ważył 12,6-15 kilogramów, a jego stosunkowo duże oczodoły i masywna głowa sugerują zwinnego łowcę drobnej zdobyczy.",
+      "basic_data": {
+        "time": "ok. 154 mln lat temu",
+        "length": "ok. 2 m",
+        "height": null,
+        "weight": "12,6-15 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/ornitholestes.jpg",
+        "author": "Etemenanki3",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ornitholestes_Royal_Tyrrell_2.jpg"
+      },
       "excluded_reason": null
     },
     {
       "id": "ornithomimus",
       "source_name": "Ornithomimus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Ornitomim",
+      "fact_pl": "Ornitomim był szybkim, dwunożnym dinozaurem z późnej kredy Ameryki Północnej, pokrytym puchem i piórami oraz zaopatrzonym w mały, bezzębny dziób. Dorosłe osobniki osiągały około 3,8 metra długości i ważyły około 170 kilogramów, a ich dieta prawdopodobnie obejmowała zarówno rośliny, jak i drobne zwierzęta.",
+      "basic_data": {
+        "time": "76-66 mln lat temu",
+        "length": "ok. 3,8 m",
+        "height": null,
+        "weight": "ok. 170 kg",
+        "diet": "prawdopodobnie rośliny i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/ornithomimus.jpg",
+        "author": "Eduard Solà",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:OrnithomimusROM.JPG"
+      },
       "excluded_reason": null
     },
     {
@@ -5437,11 +5665,23 @@
     {
       "id": "ouranosaurus",
       "source_name": "Ouranosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Ouranozaur",
+      "fact_pl": "Ouranozaur był roślinożernym dinozaurem z wczesnej kredy dzisiejszego Nigru, osiągającym 7-8,3 metra długości i ważącym około 2,2 tony. Na grzbiecie miał wysoki żagiel z wydłużonych wyrostków kręgowych, a jego szeroki dziób i liczne zęby służyły do zjadania dużych ilości roślin.",
+      "basic_data": {
+        "time": "ok. 125-113 mln lat temu",
+        "length": "7-8,3 m",
+        "height": null,
+        "weight": "ok. 2,2 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/ouranosaurus.jpg",
+        "author": "Filippo Bertozzo, Fabio Marco Dalla Vecchia, Matteo Fabbri",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_MSNVE_3714.png"
+      },
       "excluded_reason": null
     },
     {
@@ -5775,11 +6015,23 @@
     {
       "id": "pentaceratops",
       "source_name": "Pentaceratops",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Pentaceratops",
+      "fact_pl": "Pentaceratops był dużym ceratopsem z późnej kredy Nowego Meksyku. Osiągał 5,5-6 metrów długości i ważył około 2,5 tony, a oprócz trzech rogów na głowie miał parę długich kolców na kościach jarzmowych, przez co jego nazwa znaczy „pięciorogi pysk”. Jego kryza była bardzo długa i zdobiona trójkątnymi wyrostkami.",
+      "basic_data": {
+        "time": "76-73 mln lat temu",
+        "length": "5,5-6 m",
+        "height": null,
+        "weight": "ok. 2,5 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/pentaceratops.jpg",
+        "author": "Henry Fairfield Osborn, Charles H. Sternberg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pentaceratops_sternbergii_holotype_AMNH6325.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -5967,11 +6219,23 @@
     {
       "id": "proceratosaurus",
       "source_name": "Proceratosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Proceratozaur",
+      "fact_pl": "Proceratozaur był niewielkim tyranozauroidem ze środkowej jury Anglii, znanym z jednej czaszki długości 26,9 centymetra. Osiągał około 3 metrów długości i ważył 28-36 kilogramów, a na czubku pyska miał niski grzebień kostny, który prawdopodobnie służył do pokazów.",
+      "basic_data": {
+        "time": "środkowa jura (ok. 168 mln lat temu)",
+        "length": "ok. 3 m",
+        "height": null,
+        "weight": "28-36 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/proceratosaurus.jpg",
+        "author": "The Trustees of the Natural History Museum, London",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Proceratosaurus_holotype_skull.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -6521,11 +6785,23 @@
     {
       "id": "scelidosaurus",
       "source_name": "Scelidosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Scelidozaur",
+      "fact_pl": "Scelidozaur był wczesnym, opancerzonym dinozaurem roślinożernym z wczesnej jury Anglii. Żył około 191 milionów lat temu, osiągał do 4 metrów długości i ważył około 270 kilogramów, a jego ciało chroniły podłużne rzędy owalnych kostnych płyt biegnące od szyi po ogon.",
+      "basic_data": {
+        "time": "ok. 191 mln lat temu",
+        "length": "ok. 4 m",
+        "height": null,
+        "weight": "ok. 270 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/scelidosaurus.jpg",
+        "author": "5of7",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Scelidosaurus_harrisonii_(1).jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -6703,11 +6979,23 @@
     {
       "id": "shunosaurus",
       "source_name": "Shunosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Szunozaur",
+      "fact_pl": "Szunozaur był zauropodem z późnej jury Chin, którego nazwa pochodzi od dawnej nazwy Syczuanu. Osiągał około 9,5 metra długości i ważył około 3 ton, a na końcu ogona miał kostną maczugę z dwoma kolcami. Dzięki licznym, dobrze zachowanym szkieletom należy do najlepiej poznanych dinozaurów swojej grupy.",
+      "basic_data": {
+        "time": "161-157 mln lat temu",
+        "length": "ok. 9,5 m",
+        "height": null,
+        "weight": "ok. 3 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/shunosaurus.jpg",
+        "author": "Daderot",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shunosaurus_-_Finnish_Museum_of_Natural_History.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -6843,11 +7131,23 @@
     {
       "id": "sinornithosaurus",
       "source_name": "Sinornithosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Sinornitozaur",
+      "fact_pl": "Sinornitozaur był jednym z najmniejszych dromeozaurów i żył we wczesnej kredzie na terenie dzisiejszych Chin. Miał około 1,2 metra długości i ważył 3-5 kilogramów, a jego ciało pokrywały włókienkowate pióra. Naukowcy wysunęli hipotezę o jadowitym ugryzieniu, ale późniejsze badania zakwestionowały ten pomysł.",
+      "basic_data": {
+        "time": "124,5-122 mln lat temu",
+        "length": "ok. 1,2 m",
+        "height": null,
+        "weight": "3-5 kg",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/sinornithosaurus.jpg",
+        "author": "Laikayiu",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sinornithosaurus_millenii_2.JPG"
+      },
       "excluded_reason": null
     },
     {
@@ -6905,11 +7205,23 @@
     {
       "id": "sinraptor",
       "source_name": "Sinraptor",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Sinraptor",
+      "fact_pl": "Sinraptor był dużym mięsożernym teropodem z późnej jury Chin, osiągającym około 7,6 metra długości i niemal 3 metry wysokości. Należał do wczesnych karnozaurow, a jego dobrze zachowana czaszka miała około 90 centymetrów długości. Wraz z bliskim krewnym Yangchuanosaurusem polował prawdopodobnie na średniej wielkości roślinożerne dinozaury.",
+      "basic_data": {
+        "time": "ok. 161-157 mln lat temu",
+        "length": "ok. 7,6 m",
+        "height": "ok. 3 m",
+        "weight": "ok. 1,3 t",
+        "diet": "mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/sinraptor.jpg",
+        "author": "Ian Armstrong",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sinraptor_dongi.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -7069,11 +7381,23 @@
     {
       "id": "struthiomimus",
       "source_name": "Struthiomimus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Strutiomim",
+      "fact_pl": "Strutiomim był strusiopodobnym dinozaurem z późnej kredy Ameryki Północnej, który prawdopodobnie biegał równie szybko jak dzisiejsze strusie. Miał bezzębny dziób, długie, smukłe łapy i osiągał 4,3 metra długości przy masie około 150-233 kilogramów. Mógł być wszystkożercą, zjadającym rośliny oraz drobne zwierzęta i owady.",
+      "basic_data": {
+        "time": "78-67 mln lat temu",
+        "length": "ok. 4,3 m",
+        "height": "1,4 m (w biodrach)",
+        "weight": "150-233 kg",
+        "diet": "prawdopodobnie rośliny i mięso"
+      },
+      "image": {
+        "file": "assets/dinosaurs/struthiomimus.jpg",
+        "author": "MCDinosaurhunter",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Struthiomimus_isolated.png"
+      },
       "excluded_reason": null
     },
     {
@@ -7605,11 +7929,23 @@
     {
       "id": "torosaurus",
       "source_name": "Torosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Torozaur",
+      "fact_pl": "Torozaur był ogromnym ceratopsem z końca kredy Ameryki Północnej, osiągającym 7,5-9 metrów długości i ważącym około 8 ton. Miał najdłuższą znaną czaszkę wśród zwierząt lądowych - wraz z kryzą mierzyła ona do 2,77 metra. W kryzie znajdowały się duże owalne otwory, od których pochodzi znaczenie jego nazwy: „dziurawy jaszczur”.",
+      "basic_data": {
+        "time": "69-66 mln lat temu",
+        "length": "7,5-9 m",
+        "height": null,
+        "weight": "ok. 8 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/torosaurus.jpg",
+        "author": "David Wipf",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tiny_the_Torosaurus.jpg"
+      },
       "excluded_reason": null
     },
     {
@@ -7677,11 +8013,23 @@
     {
       "id": "tsintaosaurus",
       "source_name": "Tsintaosaurus",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Tsintaozaur",
+      "fact_pl": "Tsintaozaur był kaczodziobym dinozaurem z późnej kredy wschodnich Chin, osiągającym około 8,3 metra długości i ważącym 2,5 tony. Na pysku miał charakterystyczny, skierowany do góry grzebień, którego budowa przez lata była przedmiotem sporów naukowców. Prawdopodobnie żył w stadach i żywił się roślinami.",
+      "basic_data": {
+        "time": "późna kreda (kampan)",
+        "length": "ok. 8,3 m",
+        "height": null,
+        "weight": "ok. 2,5 t",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/tsintaosaurus.jpg",
+        "author": "Albert Prieto-Márquez, Jonathan R. Wagner",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tsintaosaurus_nasal.png"
+      },
       "excluded_reason": null
     },
     {
@@ -8435,11 +8783,23 @@
     {
       "id": "zuniceratops",
       "source_name": "Zuniceratops",
-      "status": "draft",
-      "display_name": null,
-      "fact_pl": null,
-      "basic_data": null,
-      "image": null,
+      "status": "ready",
+      "display_name": "Zuniceratops",
+      "fact_pl": "Zuniceratops był niewielkim ceratopsem z późnej kredy Nowego Meksyku, osiągającym 2,2-3,5 metra długości i ważącym około 175 kilogramów. Miał parę długich rogów nad oczami i kryzę, ale nie miał rogu na nosie, co czyni go ważnym ogniwem między wczesnymi ceratopsami a późniejszymi dużymi formami.",
+      "basic_data": {
+        "time": "ok. 93-91 mln lat temu",
+        "length": "2,2-3,5 m",
+        "height": "1 m (w biodrach)",
+        "weight": "ok. 175 kg",
+        "diet": "rośliny"
+      },
+      "image": {
+        "file": "assets/dinosaurs/zuniceratops.jpg",
+        "author": "MWAK",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ZuniceratopsArizona.jpg"
+      },
       "excluded_reason": null
     },
     {

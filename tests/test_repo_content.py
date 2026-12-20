@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from dinus_bot.content import check_content
+from dinus_bot.dinosaurs.content import check_content
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -12,11 +12,11 @@ def test_repository_content_is_valid_and_complete() -> None:
     counts = catalog.counts()
 
     assert len(catalog.entries) == 756
-    assert counts == {"draft": 681, "needs_image": 0, "excluded": 0, "ready": 75}
-    assert len(catalog.ready_facts) == 75
+    assert counts == {"draft": 651, "needs_image": 0, "excluded": 0, "ready": 105}
+    assert len(catalog.ready_facts) == 105
 
     image_files = {fact.image.file for fact in catalog.ready_facts}
-    assert len(image_files) == 75
+    assert len(image_files) == 105
     for fact in catalog.ready_facts:
         assert fact.display_name
         assert fact.fact_pl

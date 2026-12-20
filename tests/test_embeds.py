@@ -4,8 +4,14 @@ from pathlib import Path
 
 import pytest
 
-from dinus_bot.content import BasicData, Fact, ImageCredit
-from dinus_bot.embeds import BASIC_DATA_FIELD_NAME, EMBED_COLOR, build_fact_embed
+from dinus_bot.dinosaurs.content import BasicData, Fact, ImageCredit
+from dinus_bot.dinosaurs.embeds import (
+    BASIC_DATA_FIELD_NAME,
+    EMBED_COLOR,
+    build_fact_embed,
+    decline_dinosaur_name,
+    format_dinosaur_identity,
+)
 
 
 def make_fact(
@@ -43,7 +49,7 @@ def test_build_fact_embed_matches_content_and_credit(tmp_path: Path) -> None:
 
     embed, file = build_fact_embed(make_fact(), tmp_path)
 
-    assert embed.title == "**Testozaur** to Twój dinozaur na dziś!!"
+    assert embed.title == "Dzisiaj jesteś **Testozaurem**!!"
     assert embed.url == "https://commons.wikimedia.org/wiki/File:Testosaurus.jpg"
     assert embed.description == "**Testozaur** jest polskim dinozaurem."
     assert embed.color.value == EMBED_COLOR
@@ -57,6 +63,28 @@ def test_build_fact_embed_matches_content_and_credit(tmp_path: Path) -> None:
     assert embed.image.url == "attachment://testosaurus.jpg"
     assert embed.footer.text is None
     assert file.filename == "testosaurus.jpg"
+
+
+def test_format_dinosaur_identity_uses_simplified_declension() -> None:
+    assert format_dinosaur_identity("Tyranozaur") == "Dzisiaj jesteś **Tyranozaurem**!!"
+    assert format_dinosaur_identity("Majazaura") == "Dzisiaj jesteś **Majazaurą**!!"
+
+
+@pytest.mark.parametrize(
+    "display_name,expected",
+    [
+        ("Tyranozaur", "Tyranozaurem"),
+        ("Stegozaur", "Stegozaurem"),
+        ("Karnotaur", "Karnotaurem"),
+        ("Majazaura", "Majazaurą"),
+        ("Diplodok", "Diplodokiem"),
+        ("Citipati", "Citipatim"),
+        ("Anzu", "Anzu"),
+        ("Anchiornis", "Anchiornisem"),
+    ],
+)
+def test_decline_dinosaur_name(display_name: str, expected: str) -> None:
+    assert decline_dinosaur_name(display_name) == expected
 
 
 def test_missing_image_raises(tmp_path: Path) -> None:

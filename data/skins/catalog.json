@@ -1,0 +1,4796 @@
+{
+  "schema_version": 1,
+  "release_dates_source_url": "https://www.strafe.com/articles/read/valorant-all-skin-bundles/",
+  "entries": [
+    {
+      "id": "aristocrat-ares",
+      "display_name": "Aristocrat Ares",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aristocrat-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/45b00d43-4b76-8953-a87d-50b43c309d98/fullrender.png"
+      }
+    },
+    {
+      "id": "aristocrat-bulldog",
+      "display_name": "Aristocrat Bulldog",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aristocrat-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d2710367-42b2-cf4e-8b87-2f9d09a41261/fullrender.png"
+      }
+    },
+    {
+      "id": "aristocrat-sheriff",
+      "display_name": "Aristocrat Sheriff",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aristocrat-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d7216a04-4148-e210-8cc7-e1aaf06255f2/fullrender.png"
+      }
+    },
+    {
+      "id": "aristocrat-stinger",
+      "display_name": "Aristocrat Stinger",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aristocrat-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c78e4616-4499-7926-0f1e-93977020063f/fullrender.png"
+      }
+    },
+    {
+      "id": "aristocrat-vandal",
+      "display_name": "Aristocrat Vandal",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aristocrat-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d2cb89c5-4be5-efde-765e-43896e6e0a48/fullrender.png"
+      }
+    },
+    {
+      "id": "avalanche-classic",
+      "display_name": "Avalanche Classic",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/avalanche-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4bd1574a-436b-eafb-3611-588a44ef066a/fullrender.png"
+      }
+    },
+    {
+      "id": "avalanche-marshal",
+      "display_name": "Avalanche Marshal",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/avalanche-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3ee65b06-48e5-5046-db49-65b0635ac005/fullrender.png"
+      }
+    },
+    {
+      "id": "avalanche-phantom",
+      "display_name": "Avalanche Phantom",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/avalanche-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f9bde748-403a-acd2-e760-33b8ea9c1b80/fullrender.png"
+      }
+    },
+    {
+      "id": "avalanche-spectre",
+      "display_name": "Avalanche Spectre",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/avalanche-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4cc2203e-4ee9-1dbf-fd6b-3597cc965540/fullrender.png"
+      }
+    },
+    {
+      "id": "avalanche-vandal",
+      "display_name": "Avalanche Vandal",
+      "release_date": "2020-06-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/avalanche-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3b47b889-493b-b28f-131b-adaf01e18970/fullrender.png"
+      }
+    },
+    {
+      "id": "convex-bulldog",
+      "display_name": "Convex Bulldog",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/convex-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1789be1e-42fb-a43a-2f40-eb9b793481b0/fullrender.png"
+      }
+    },
+    {
+      "id": "convex-judge",
+      "display_name": "Convex Judge",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/convex-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5f0e190d-4693-f36a-3f63-b9bd22b1b379/fullrender.png"
+      }
+    },
+    {
+      "id": "convex-operator",
+      "display_name": "Convex Operator",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/convex-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5d5942c0-4824-11e9-0e91-65b4b76d3bea/fullrender.png"
+      }
+    },
+    {
+      "id": "convex-sheriff",
+      "display_name": "Convex Sheriff",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/convex-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a74b5b26-4bf2-3d4c-4176-15806ebed55e/fullrender.png"
+      }
+    },
+    {
+      "id": "convex-spectre",
+      "display_name": "Convex Spectre",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/convex-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b6a4a45d-4592-8216-21ac-c7bc26e947ba/fullrender.png"
+      }
+    },
+    {
+      "id": "galleria-bucky",
+      "display_name": "Galleria Bucky",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/galleria-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2b9aaf1d-492a-fcb7-b22b-4c8ba8d67efa/fullrender.png"
+      }
+    },
+    {
+      "id": "galleria-classic",
+      "display_name": "Galleria Classic",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/galleria-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ab72692d-4447-3cb0-e8a8-30ac11d82213/fullrender.png"
+      }
+    },
+    {
+      "id": "galleria-guardian",
+      "display_name": "Galleria Guardian",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/galleria-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/fc0c6d41-496e-5ac5-6c8f-9787f4e71c0d/fullrender.png"
+      }
+    },
+    {
+      "id": "galleria-marshal",
+      "display_name": "Galleria Marshal",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/galleria-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f9800505-4923-a557-494b-02bf4c47ec2b/fullrender.png"
+      }
+    },
+    {
+      "id": "galleria-phantom",
+      "display_name": "Galleria Phantom",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/galleria-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/7a53dd42-48c0-ddf9-424d-d7bb478a24ad/fullrender.png"
+      }
+    },
+    {
+      "id": "luxe-ghost",
+      "display_name": "Luxe Ghost",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/luxe-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f0d9bad3-4c59-743e-c5da-54bab6d7c328/fullrender.png"
+      }
+    },
+    {
+      "id": "luxe-judge",
+      "display_name": "Luxe Judge",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/luxe-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5fc0a963-47d1-9336-ddf1-0c99d7169ad8/fullrender.png"
+      }
+    },
+    {
+      "id": "luxe-operator",
+      "display_name": "Luxe Operator",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/luxe-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6a0320ac-4cfc-c805-f75c-b9879cd842c1/fullrender.png"
+      }
+    },
+    {
+      "id": "luxe-spectre",
+      "display_name": "Luxe Spectre",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/luxe-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c1959560-4b63-054a-0ad1-fba311b6b50a/fullrender.png"
+      }
+    },
+    {
+      "id": "luxe-vandal",
+      "display_name": "Luxe Vandal",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/luxe-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/86f3352f-49b1-603f-6752-60bdfcddf318/fullrender.png"
+      }
+    },
+    {
+      "id": "prime-classic",
+      "display_name": "Prime Classic",
+      "release_date": "2020-06-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/prime-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d9dce0ec-464c-df67-63a3-1f9a05d322ad/fullrender.png"
+      }
+    },
+    {
+      "id": "prime-guardian",
+      "display_name": "Prime Guardian",
+      "release_date": "2020-06-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/prime-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e2f5a979-4e9a-f931-7f52-d99f0ec4a61b/fullrender.png"
+      }
+    },
+    {
+      "id": "prime-spectre",
+      "display_name": "Prime Spectre",
+      "release_date": "2020-06-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/prime-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/48b6e421-4f93-5a00-62b3-20a1d320b040/fullrender.png"
+      }
+    },
+    {
+      "id": "prime-vandal",
+      "display_name": "Prime Vandal",
+      "release_date": "2020-06-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/prime-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a26e0d1d-4886-7d62-6b4f-1996e706463d/fullrender.png"
+      }
+    },
+    {
+      "id": "rush-ares",
+      "display_name": "Rush Ares",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rush-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d2c1a05e-44ca-5bf9-21ad-48b989e164d2/fullrender.png"
+      }
+    },
+    {
+      "id": "rush-bulldog",
+      "display_name": "Rush Bulldog",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rush-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f9ec80f9-498b-fab1-cc27-9c867aa1de49/fullrender.png"
+      }
+    },
+    {
+      "id": "rush-frenzy",
+      "display_name": "Rush Frenzy",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rush-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1ee55fe2-49b9-67d3-13c3-6cbf7b8a23ef/fullrender.png"
+      }
+    },
+    {
+      "id": "rush-judge",
+      "display_name": "Rush Judge",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rush-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d770df24-4aab-3377-a790-a2afd30010e7/fullrender.png"
+      }
+    },
+    {
+      "id": "rush-phantom",
+      "display_name": "Rush Phantom",
+      "release_date": "2020-06-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rush-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2e3b98b6-46e9-e233-1e1b-269ebd84598a/fullrender.png"
+      }
+    },
+    {
+      "id": "sovereign-ghost",
+      "display_name": "Sovereign Ghost",
+      "release_date": "2020-06-13",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/sovereign-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a84764d9-4f1e-a652-3530-1497e2505285/fullrender.png"
+      }
+    },
+    {
+      "id": "sovereign-guardian",
+      "display_name": "Sovereign Guardian",
+      "release_date": "2020-06-13",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/sovereign-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/df1786b2-4f3d-f207-b92c-0780f4dffb79/fullrender.png"
+      }
+    },
+    {
+      "id": "sovereign-marshal",
+      "display_name": "Sovereign Marshal",
+      "release_date": "2020-06-13",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/sovereign-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/18c67b9a-419d-aa6d-224f-869f7e541fff/fullrender.png"
+      }
+    },
+    {
+      "id": "sovereign-stinger",
+      "display_name": "Sovereign Stinger",
+      "release_date": "2020-06-13",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/sovereign-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1d42a0ab-4748-674f-c181-798a1ac5c63a/fullrender.png"
+      }
+    },
+    {
+      "id": "prism-ghost",
+      "display_name": "Prism Ghost",
+      "release_date": "2020-06-24",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/prism-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bea3e75c-4156-e05d-dd06-70acf06ccf96/fullrender.png"
+      }
+    },
+    {
+      "id": "prism-operator",
+      "display_name": "Prism Operator",
+      "release_date": "2020-06-24",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/prism-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1522aac3-4c78-b8f0-6a80-118b00d3b850/fullrender.png"
+      }
+    },
+    {
+      "id": "prism-phantom",
+      "display_name": "Prism Phantom",
+      "release_date": "2020-06-24",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/prism-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/940b7589-4f19-a242-b038-838e3bda51ac/fullrender.png"
+      }
+    },
+    {
+      "id": "prism-spectre",
+      "display_name": "Prism Spectre",
+      "release_date": "2020-06-24",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/prism-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0b9bb062-41f3-5e60-91b7-ec91e0f22dbe/fullrender.png"
+      }
+    },
+    {
+      "id": "elderflame-frenzy",
+      "display_name": "Elderflame Frenzy",
+      "release_date": "2020-07-10",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/elderflame-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/eee0c458-474a-b80f-871c-c188f3929a79/fullrender.png"
+      }
+    },
+    {
+      "id": "elderflame-judge",
+      "display_name": "Elderflame Judge",
+      "release_date": "2020-07-10",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/elderflame-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/72b9e3f7-427f-3d24-f618-11b0f28feb89/fullrender.png"
+      }
+    },
+    {
+      "id": "elderflame-operator",
+      "display_name": "Elderflame Operator",
+      "release_date": "2020-07-10",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/elderflame-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/61583c81-4332-ff81-2ede-2a8248863c80/fullrender.png"
+      }
+    },
+    {
+      "id": "elderflame-vandal",
+      "display_name": "Elderflame Vandal",
+      "release_date": "2020-07-10",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/elderflame-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/835ad8e3-4b0e-071b-ce38-00a05032ac43/fullrender.png"
+      }
+    },
+    {
+      "id": "oni-bucky",
+      "display_name": "Oni Bucky",
+      "release_date": "2020-07-22",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/oni-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/88d497c4-4d21-22d6-02d0-6caef087d263/fullrender.png"
+      }
+    },
+    {
+      "id": "oni-guardian",
+      "display_name": "Oni Guardian",
+      "release_date": "2020-07-22",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/oni-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9e97de52-4080-8311-2505-8faade37fe46/fullrender.png"
+      }
+    },
+    {
+      "id": "oni-phantom",
+      "display_name": "Oni Phantom",
+      "release_date": "2020-07-22",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/oni-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6096a66f-43d2-d4ad-6421-84aee3386921/fullrender.png"
+      }
+    },
+    {
+      "id": "oni-shorty",
+      "display_name": "Oni Shorty",
+      "release_date": "2020-07-22",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/oni-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/212df9b7-4f66-ce5d-687a-a8a80c7b5976/fullrender.png"
+      }
+    },
+    {
+      "id": "glitchpop-bulldog",
+      "display_name": "Glitchpop Bulldog",
+      "release_date": "2020-08-04",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/glitchpop-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f7dd47c7-467b-36f1-0d13-beb53372b666/fullrender.png"
+      }
+    },
+    {
+      "id": "glitchpop-frenzy",
+      "display_name": "Glitchpop Frenzy",
+      "release_date": "2020-08-04",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/glitchpop-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/de8ea7bb-4006-906d-d1c7-25ae5ccb8b48/fullrender.png"
+      }
+    },
+    {
+      "id": "glitchpop-judge",
+      "display_name": "Glitchpop Judge",
+      "release_date": "2020-08-04",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/glitchpop-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5966c88b-4662-be62-5ae6-50bc036700b5/fullrender.png"
+      }
+    },
+    {
+      "id": "glitchpop-odin",
+      "display_name": "Glitchpop Odin",
+      "release_date": "2020-08-04",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/glitchpop-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9667983e-4c8c-e5b2-68d7-be84f9b3d46c/fullrender.png"
+      }
+    },
+    {
+      "id": "glitchpop-vandal",
+      "display_name": "Glitchpop Vandal",
+      "release_date": "2020-08-04",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/glitchpop-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b58f249b-4e8f-5532-6f35-a9b3b39dc15c/fullrender.png"
+      }
+    },
+    {
+      "id": "nebula-ares",
+      "display_name": "Nebula Ares",
+      "release_date": "2020-08-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/nebula-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0856fa2a-472a-2cc6-fb33-1c984d6cecba/fullrender.png"
+      }
+    },
+    {
+      "id": "nebula-guardian",
+      "display_name": "Nebula Guardian",
+      "release_date": "2020-08-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/nebula-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e6f6e321-4de6-5d25-69ea-baa30d693373/fullrender.png"
+      }
+    },
+    {
+      "id": "nebula-phantom",
+      "display_name": "Nebula Phantom",
+      "release_date": "2020-08-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/nebula-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/388dada2-4bbd-0cd9-f9a9-4c9b66c64240/fullrender.png"
+      }
+    },
+    {
+      "id": "nebula-sheriff",
+      "display_name": "Nebula Sheriff",
+      "release_date": "2020-08-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/nebula-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/27881222-49ea-88b1-c2f6-c5b440ed91c1/fullrender.png"
+      }
+    },
+    {
+      "id": "spline-classic",
+      "display_name": "Spline Classic",
+      "release_date": "2020-09-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/spline-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8f71e44b-4eae-3963-c71b-11a2167d34dc/fullrender.png"
+      }
+    },
+    {
+      "id": "spline-operator",
+      "display_name": "Spline Operator",
+      "release_date": "2020-09-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/spline-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/be0446ff-444c-2ab4-de70-599d8a152ab8/fullrender.png"
+      }
+    },
+    {
+      "id": "spline-phantom",
+      "display_name": "Spline Phantom",
+      "release_date": "2020-09-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/spline-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c755dcd9-4ce8-86b5-4f1f-ab96a32de2f1/fullrender.png"
+      }
+    },
+    {
+      "id": "spline-spectre",
+      "display_name": "Spline Spectre",
+      "release_date": "2020-09-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/spline-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0eb31648-47c2-7922-a944-c1904757640c/fullrender.png"
+      }
+    },
+    {
+      "id": "ego-ghost",
+      "display_name": "Ego Ghost",
+      "release_date": "2020-09-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ego-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c8e92efe-4cde-8c70-4d8b-32bf22f72091/fullrender.png"
+      }
+    },
+    {
+      "id": "ego-guardian",
+      "display_name": "Ego Guardian",
+      "release_date": "2020-09-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ego-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4648ecfb-4667-77b7-2723-d3a531a942ea/fullrender.png"
+      }
+    },
+    {
+      "id": "ego-stinger",
+      "display_name": "Ego Stinger",
+      "release_date": "2020-09-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ego-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ff619aae-4a06-acaa-39a6-0c8c561952f9/fullrender.png"
+      }
+    },
+    {
+      "id": "ego-vandal",
+      "display_name": "Ego Vandal",
+      "release_date": "2020-09-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ego-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/57ee65cc-4b0b-0460-7c05-43890e3b5792/fullrender.png"
+      }
+    },
+    {
+      "id": "smite-classic",
+      "display_name": "Smite Classic",
+      "release_date": "2020-09-23",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/smite-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6853e4e7-4241-a574-f4cd-0d9949008cfe/fullrender.png"
+      }
+    },
+    {
+      "id": "smite-judge",
+      "display_name": "Smite Judge",
+      "release_date": "2020-09-23",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/smite-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b56dc59c-4b76-bee2-9896-a5b778041865/fullrender.png"
+      }
+    },
+    {
+      "id": "smite-odin",
+      "display_name": "Smite Odin",
+      "release_date": "2020-09-23",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/smite-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5da04039-4875-92ec-759f-5b9928d12b30/fullrender.png"
+      }
+    },
+    {
+      "id": "smite-phantom",
+      "display_name": "Smite Phantom",
+      "release_date": "2020-09-23",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/smite-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3af79e9d-4e55-425e-22da-dcab4985706a/fullrender.png"
+      }
+    },
+    {
+      "id": "gravitational-uranium-neuroblaster-bucky",
+      "display_name": "Gravitational Uranium Neuroblaster Bucky",
+      "release_date": "2020-09-30",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gravitational-uranium-neuroblaster-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ba632e0d-4f74-2b45-5094-c2baa0764cd6/fullrender.png"
+      }
+    },
+    {
+      "id": "gravitational-uranium-neuroblaster-classic",
+      "display_name": "Gravitational Uranium Neuroblaster Classic",
+      "release_date": "2020-09-30",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gravitational-uranium-neuroblaster-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/16b745ac-4e5f-10ab-32b0-fa8384ecb69f/fullrender.png"
+      }
+    },
+    {
+      "id": "gravitational-uranium-neuroblaster-operator",
+      "display_name": "Gravitational Uranium Neuroblaster Operator",
+      "release_date": "2020-09-30",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gravitational-uranium-neuroblaster-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/fc0a7435-4786-e732-9f08-a6a9e84f42ce/fullrender.png"
+      }
+    },
+    {
+      "id": "gravitational-uranium-neuroblaster-spectre",
+      "display_name": "Gravitational Uranium Neuroblaster Spectre",
+      "release_date": "2020-09-30",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gravitational-uranium-neuroblaster-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/271728d3-47c2-cc82-f850-debaad2f84c8/fullrender.png"
+      }
+    },
+    {
+      "id": "singularity-ares",
+      "display_name": "Singularity Ares",
+      "release_date": "2020-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/singularity-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e56c230f-447d-034f-fe57-ce935b3f8c55/fullrender.png"
+      }
+    },
+    {
+      "id": "singularity-phantom",
+      "display_name": "Singularity Phantom",
+      "release_date": "2020-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/singularity-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/36d14ec2-4376-a355-ad98-bdbc9b4b9e9a/fullrender.png"
+      }
+    },
+    {
+      "id": "singularity-sheriff",
+      "display_name": "Singularity Sheriff",
+      "release_date": "2020-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/singularity-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/00831706-4e60-d5f9-b600-e38be89828d0/fullrender.png"
+      }
+    },
+    {
+      "id": "singularity-spectre",
+      "display_name": "Singularity Spectre",
+      "release_date": "2020-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/singularity-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/da0d77b2-49b4-148d-e32e-d79aef1b3829/fullrender.png"
+      }
+    },
+    {
+      "id": "reaver-guardian",
+      "display_name": "Reaver Guardian",
+      "release_date": "2020-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/reaver-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bb9f9fb7-46ca-4ddf-1b83-b8b1fc0401d9/fullrender.png"
+      }
+    },
+    {
+      "id": "reaver-operator",
+      "display_name": "Reaver Operator",
+      "release_date": "2020-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/reaver-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/27865910-4dd4-845f-8671-92988cc1c996/fullrender.png"
+      }
+    },
+    {
+      "id": "reaver-sheriff",
+      "display_name": "Reaver Sheriff",
+      "release_date": "2020-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/reaver-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c092687f-4af4-f843-f68b-b989000e240d/fullrender.png"
+      }
+    },
+    {
+      "id": "reaver-vandal",
+      "display_name": "Reaver Vandal",
+      "release_date": "2020-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/reaver-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2bd28382-48c6-8579-83e8-e9b64b783de3/fullrender.png"
+      }
+    },
+    {
+      "id": "ion-bucky",
+      "display_name": "Ion Bucky",
+      "release_date": "2020-11-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ion-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/21693f40-42e4-01a7-b4b2-529fd774bfce/fullrender.png"
+      }
+    },
+    {
+      "id": "ion-operator",
+      "display_name": "Ion Operator",
+      "release_date": "2020-11-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ion-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/54ea8ba8-4bcb-eb63-70d2-4da7520fade2/fullrender.png"
+      }
+    },
+    {
+      "id": "ion-phantom",
+      "display_name": "Ion Phantom",
+      "release_date": "2020-11-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ion-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b9c9eb56-4cbd-04b7-06a8-329dc6f1e73a/fullrender.png"
+      }
+    },
+    {
+      "id": "ion-sheriff",
+      "display_name": "Ion Sheriff",
+      "release_date": "2020-11-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/ion-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d3f81911-44e7-f0c1-cc6c-34bda3bff6d3/fullrender.png"
+      }
+    },
+    {
+      "id": "wasteland-marshal",
+      "display_name": "Wasteland Marshal",
+      "release_date": "2020-11-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/wasteland-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6e4dceba-441b-2fc5-5992-80ab4d779922/fullrender.png"
+      }
+    },
+    {
+      "id": "wasteland-sheriff",
+      "display_name": "Wasteland Sheriff",
+      "release_date": "2020-11-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/wasteland-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e75d09b4-4c8b-d9bf-f190-f9a844f3c474/fullrender.png"
+      }
+    },
+    {
+      "id": "wasteland-shorty",
+      "display_name": "Wasteland Shorty",
+      "release_date": "2020-11-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/wasteland-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/701655f9-43d8-1c72-f567-acac565fd353/fullrender.png"
+      }
+    },
+    {
+      "id": "wasteland-spectre",
+      "display_name": "Wasteland Spectre",
+      "release_date": "2020-11-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/wasteland-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/967fc785-4b8e-0e3c-6232-07b20c01dc81/fullrender.png"
+      }
+    },
+    {
+      "id": "wasteland-vandal",
+      "display_name": "Wasteland Vandal",
+      "release_date": "2020-11-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/wasteland-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/849b5754-47c2-38f2-f912-a796b0644307/fullrender.png"
+      }
+    },
+    {
+      "id": "sensation-frenzy",
+      "display_name": "Sensation Frenzy",
+      "release_date": "2020-12-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/sensation-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b5c7c3d6-4242-c174-470c-7b9bc1d188c4/fullrender.png"
+      }
+    },
+    {
+      "id": "sensation-judge",
+      "display_name": "Sensation Judge",
+      "release_date": "2020-12-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/sensation-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/db80e068-4982-828e-6670-c59c91b692b8/fullrender.png"
+      }
+    },
+    {
+      "id": "sensation-odin",
+      "display_name": "Sensation Odin",
+      "release_date": "2020-12-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/sensation-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/53ce97ed-47e0-4856-0446-f7bc86e869e0/fullrender.png"
+      }
+    },
+    {
+      "id": "sensation-stinger",
+      "display_name": "Sensation Stinger",
+      "release_date": "2020-12-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/sensation-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/97c19875-4b44-bbc5-6578-d79c9d8b10f7/fullrender.png"
+      }
+    },
+    {
+      "id": "sensation-vandal",
+      "display_name": "Sensation Vandal",
+      "release_date": "2020-12-02",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/sensation-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e5ca1ad8-4548-43f8-13b3-a89cc50aa319/fullrender.png"
+      }
+    },
+    {
+      "id": "blastx-frenzy",
+      "display_name": "BlastX Frenzy",
+      "release_date": "2020-12-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blastx-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/93b4ed9c-4e1d-2cb1-709e-c98d8e9e9e9c/fullrender.png"
+      }
+    },
+    {
+      "id": "blastx-odin",
+      "display_name": "BlastX Odin",
+      "release_date": "2020-12-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blastx-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f55aac92-4420-7038-634a-8fb3fc9a936d/fullrender.png"
+      }
+    },
+    {
+      "id": "blastx-phantom",
+      "display_name": "BlastX Phantom",
+      "release_date": "2020-12-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blastx-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0c6f30f3-4ed4-b113-6aaa-139e218f9dc6/fullrender.png"
+      }
+    },
+    {
+      "id": "blastx-spectre",
+      "display_name": "BlastX Spectre",
+      "release_date": "2020-12-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blastx-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1b2e57e5-454a-53f2-d62b-fd8690ae86c6/fullrender.png"
+      }
+    },
+    {
+      "id": "winterwunderland-ghost",
+      "display_name": "Winterwunderland Ghost",
+      "release_date": "2020-12-09",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/winterwunderland-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c7a8c169-4ee3-fac8-0d03-e4a5b42308f1/fullrender.png"
+      }
+    },
+    {
+      "id": "winterwunderland-marshal",
+      "display_name": "Winterwunderland Marshal",
+      "release_date": "2020-12-09",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/winterwunderland-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ed72b5f0-4fa3-6998-88d8-209ba547ff1e/fullrender.png"
+      }
+    },
+    {
+      "id": "winterwunderland-phantom",
+      "display_name": "Winterwunderland Phantom",
+      "release_date": "2020-12-09",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/winterwunderland-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c90457f0-4342-9615-d012-96a68cbf4304/fullrender.png"
+      }
+    },
+    {
+      "id": "winterwunderland-vandal",
+      "display_name": "Winterwunderland Vandal",
+      "release_date": "2020-12-09",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/winterwunderland-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2f27fbff-452f-49c7-5370-129fb5548e44/fullrender.png"
+      }
+    },
+    {
+      "id": "horizon-bucky",
+      "display_name": "Horizon Bucky",
+      "release_date": "2021-01-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/horizon-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6e99ce94-4abd-4339-153c-ddb62112b10b/fullrender.png"
+      }
+    },
+    {
+      "id": "horizon-bulldog",
+      "display_name": "Horizon Bulldog",
+      "release_date": "2021-01-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/horizon-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/383ec3db-4a96-9cb3-473f-849185937687/fullrender.png"
+      }
+    },
+    {
+      "id": "horizon-frenzy",
+      "display_name": "Horizon Frenzy",
+      "release_date": "2021-01-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/horizon-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0e1f7bce-4358-9ffe-0549-a0b3582b8d75/fullrender.png"
+      }
+    },
+    {
+      "id": "horizon-spectre",
+      "display_name": "Horizon Spectre",
+      "release_date": "2021-01-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/horizon-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/64caaf1d-47ba-227f-6fd3-75b56947b288/fullrender.png"
+      }
+    },
+    {
+      "id": "horizon-vandal",
+      "display_name": "Horizon Vandal",
+      "release_date": "2021-01-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/horizon-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/689e54c0-4089-2d91-de26-61aa4286d6cf/fullrender.png"
+      }
+    },
+    {
+      "id": "celestial-ares",
+      "display_name": "Celestial Ares",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/celestial-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/be74e099-4391-a1f6-9296-f2a15eae3725/fullrender.png"
+      }
+    },
+    {
+      "id": "celestial-frenzy",
+      "display_name": "Celestial Frenzy",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/celestial-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b738edd8-4f28-348b-3066-29b184f7032f/fullrender.png"
+      }
+    },
+    {
+      "id": "celestial-judge",
+      "display_name": "Celestial Judge",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/celestial-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c8d3c3a4-49eb-6ee4-50cf-c1bf6cfd2a12/fullrender.png"
+      }
+    },
+    {
+      "id": "celestial-phantom",
+      "display_name": "Celestial Phantom",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/celestial-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f78791cf-4084-55c2-9205-9aa2533284a8/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-1-ghost",
+      "display_name": "VALORANT GO! Vol. 1 Ghost",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-1-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5e51e03e-4c60-3d76-83c0-6eb3d98405ec/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-1-guardian",
+      "display_name": "VALORANT GO! Vol. 1 Guardian",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-1-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3628cc8a-4153-9561-74a3-ea8f1ac7e0e4/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-1-phantom",
+      "display_name": "VALORANT GO! Vol. 1 Phantom",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-1-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5802270a-45f9-737e-c5d0-e7a16957a3ca/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-1-spectre",
+      "display_name": "VALORANT GO! Vol. 1 Spectre",
+      "release_date": "2021-02-17",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-1-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/09d52346-42ba-8832-5981-c98db65774b8/fullrender.png"
+      }
+    },
+    {
+      "id": "prime-2-0-phantom",
+      "display_name": "Prime//2.0 Phantom",
+      "release_date": "2021-03-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/prime-2-0-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/264eaaeb-4038-4bf4-3760-eb9f9c21edcb/fullrender.png"
+      }
+    },
+    {
+      "id": "infantry-ares",
+      "display_name": "Infantry Ares",
+      "release_date": "2021-03-17",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/infantry-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ae8e1d37-46b6-9b74-ffd9-1fa1b5bac490/fullrender.png"
+      }
+    },
+    {
+      "id": "infantry-ghost",
+      "display_name": "Infantry Ghost",
+      "release_date": "2021-03-17",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/infantry-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/962aaf76-4edf-21dd-93f7-b6b3a0d46d28/fullrender.png"
+      }
+    },
+    {
+      "id": "infantry-guardian",
+      "display_name": "Infantry Guardian",
+      "release_date": "2021-03-17",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/infantry-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3292c7e0-402f-70e2-f189-4ba34fcf7af4/fullrender.png"
+      }
+    },
+    {
+      "id": "infantry-operator",
+      "display_name": "Infantry Operator",
+      "release_date": "2021-03-17",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/infantry-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/37617d36-4092-c473-9573-c69168c1b254/fullrender.png"
+      }
+    },
+    {
+      "id": "infantry-spectre",
+      "display_name": "Infantry Spectre",
+      "release_date": "2021-03-17",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/infantry-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ae7f22d9-43cb-dd44-4509-b19b3d98c381/fullrender.png"
+      }
+    },
+    {
+      "id": "magepunk-bucky",
+      "display_name": "Magepunk Bucky",
+      "release_date": "2021-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/magepunk-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0c92fe47-43e7-4b9e-09b1-0889ac65fc9b/fullrender.png"
+      }
+    },
+    {
+      "id": "magepunk-ghost",
+      "display_name": "Magepunk Ghost",
+      "release_date": "2021-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/magepunk-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/74f79cb4-4c46-200d-0a4f-838908f1970a/fullrender.png"
+      }
+    },
+    {
+      "id": "magepunk-marshal",
+      "display_name": "Magepunk Marshal",
+      "release_date": "2021-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/magepunk-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c4174b76-49da-30f7-4d88-eea963267f8d/fullrender.png"
+      }
+    },
+    {
+      "id": "magepunk-spectre",
+      "display_name": "Magepunk Spectre",
+      "release_date": "2021-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/magepunk-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a6d22d7f-40a2-cc4a-3a37-f3ad4ae2e4e0/fullrender.png"
+      }
+    },
+    {
+      "id": "silvanus-operator",
+      "display_name": "Silvanus Operator",
+      "release_date": "2021-04-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silvanus-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bca7cfc5-4e73-0cb8-180c-af85c2376d9a/fullrender.png"
+      }
+    },
+    {
+      "id": "silvanus-phantom",
+      "display_name": "Silvanus Phantom",
+      "release_date": "2021-04-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silvanus-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/fb0aeda0-4d7a-85a8-5ae5-5faadd7529ce/fullrender.png"
+      }
+    },
+    {
+      "id": "silvanus-sheriff",
+      "display_name": "Silvanus Sheriff",
+      "release_date": "2021-04-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silvanus-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/38b2c658-45a5-e807-3be6-bbaebae3d5ce/fullrender.png"
+      }
+    },
+    {
+      "id": "silvanus-stinger",
+      "display_name": "Silvanus Stinger",
+      "release_date": "2021-04-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silvanus-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c754aa0d-4b6d-7d99-ea51-e49f902dd1a8/fullrender.png"
+      }
+    },
+    {
+      "id": "silvanus-vandal",
+      "display_name": "Silvanus Vandal",
+      "release_date": "2021-04-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silvanus-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d5327938-46fb-929c-e117-59888b3516df/fullrender.png"
+      }
+    },
+    {
+      "id": "forsaken-classic",
+      "display_name": "Forsaken Classic",
+      "release_date": "2021-04-27",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/forsaken-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8726b894-4aab-8a7d-00ab-f18c3f202deb/fullrender.png"
+      }
+    },
+    {
+      "id": "forsaken-operator",
+      "display_name": "Forsaken Operator",
+      "release_date": "2021-04-27",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/forsaken-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e20d7984-4797-8c42-a90d-65a6ea15e71d/fullrender.png"
+      }
+    },
+    {
+      "id": "forsaken-spectre",
+      "display_name": "Forsaken Spectre",
+      "release_date": "2021-04-27",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/forsaken-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b3e64067-4afc-05a6-85b7-b8a983ca6c29/fullrender.png"
+      }
+    },
+    {
+      "id": "forsaken-vandal",
+      "display_name": "Forsaken Vandal",
+      "release_date": "2021-04-27",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/forsaken-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6273d900-47de-65bb-29c9-ea934faadfef/fullrender.png"
+      }
+    },
+    {
+      "id": "minima-ares",
+      "display_name": "Minima Ares",
+      "release_date": "2021-05-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/minima-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0577d5b6-40a5-2edd-f4dc-9b88676b3667/fullrender.png"
+      }
+    },
+    {
+      "id": "minima-operator",
+      "display_name": "Minima Operator",
+      "release_date": "2021-05-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/minima-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b213131d-432a-2ebb-889e-99993fef2218/fullrender.png"
+      }
+    },
+    {
+      "id": "minima-phantom",
+      "display_name": "Minima Phantom",
+      "release_date": "2021-05-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/minima-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e43bb62e-4647-1548-47e7-9eb3da1a1d84/fullrender.png"
+      }
+    },
+    {
+      "id": "minima-sheriff",
+      "display_name": "Minima Sheriff",
+      "release_date": "2021-05-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/minima-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2eb7116a-4c34-ed9f-3b9d-d2bf89cfa04d/fullrender.png"
+      }
+    },
+    {
+      "id": "minima-spectre",
+      "display_name": "Minima Spectre",
+      "release_date": "2021-05-11",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/minima-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0d608736-4753-dff9-c62d-e9b43f038317/fullrender.png"
+      }
+    },
+    {
+      "id": "tethered-realms-ghost",
+      "display_name": "Tethered Realms Ghost",
+      "release_date": "2021-05-26",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/tethered-realms-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/702acc78-4bfe-805c-d4fb-5ba8815e8029/fullrender.png"
+      }
+    },
+    {
+      "id": "tethered-realms-guardian",
+      "display_name": "Tethered Realms Guardian",
+      "release_date": "2021-05-26",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/tethered-realms-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/549b4ed5-493f-23a2-4350-b095dfdd0deb/fullrender.png"
+      }
+    },
+    {
+      "id": "tethered-realms-operator",
+      "display_name": "Tethered Realms Operator",
+      "release_date": "2021-05-26",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/tethered-realms-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0b57244b-432b-daa8-f71c-09b200b7740e/fullrender.png"
+      }
+    },
+    {
+      "id": "tethered-realms-vandal",
+      "display_name": "Tethered Realms Vandal",
+      "release_date": "2021-05-26",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/tethered-realms-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bd02d15d-4b40-d70b-5877-caad6e786f84/fullrender.png"
+      }
+    },
+    {
+      "id": "origin-bucky",
+      "display_name": "Origin Bucky",
+      "release_date": "2021-06-09",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/origin-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4b659a6f-49a2-a97d-c207-4590e06ec3b5/fullrender.png"
+      }
+    },
+    {
+      "id": "origin-frenzy",
+      "display_name": "Origin Frenzy",
+      "release_date": "2021-06-09",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/origin-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c9f9d3b6-4d25-c6d4-c519-76a1a0292c84/fullrender.png"
+      }
+    },
+    {
+      "id": "origin-operator",
+      "display_name": "Origin Operator",
+      "release_date": "2021-06-09",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/origin-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e9a1f1d7-4651-c94c-4e9f-94a4bb93232b/fullrender.png"
+      }
+    },
+    {
+      "id": "origin-vandal",
+      "display_name": "Origin Vandal",
+      "release_date": "2021-06-09",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/origin-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/de2a2b29-4a65-459e-a822-ccacbff53d46/fullrender.png"
+      }
+    },
+    {
+      "id": "ruination-ghost",
+      "display_name": "Ruination Ghost",
+      "release_date": "2021-07-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ruination-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d3e54726-42c9-f5a1-6fa4-af9bce033eaf/fullrender.png"
+      }
+    },
+    {
+      "id": "ruination-guardian",
+      "display_name": "Ruination Guardian",
+      "release_date": "2021-07-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ruination-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3f621c8c-4fa8-b50c-969f-c5b4e8bdc3c9/fullrender.png"
+      }
+    },
+    {
+      "id": "ruination-phantom",
+      "display_name": "Ruination Phantom",
+      "release_date": "2021-07-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ruination-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0d6eac16-4f0f-1014-e6b2-65aa72f2edff/fullrender.png"
+      }
+    },
+    {
+      "id": "ruination-spectre",
+      "display_name": "Ruination Spectre",
+      "release_date": "2021-07-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ruination-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2b9bf65a-43df-25d7-71dc-c9a21491653b/fullrender.png"
+      }
+    },
+    {
+      "id": "sentinels-of-light-ares",
+      "display_name": "Sentinels of Light Ares",
+      "release_date": "2021-07-21",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/sentinels-of-light-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/53abc8af-4233-f1fe-7653-6ba26f9eaefa/fullrender.png"
+      }
+    },
+    {
+      "id": "sentinels-of-light-operator",
+      "display_name": "Sentinels of Light Operator",
+      "release_date": "2021-07-21",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/sentinels-of-light-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/01563242-4a63-2250-95ee-db995bb29c84/fullrender.png"
+      }
+    },
+    {
+      "id": "sentinels-of-light-sheriff",
+      "display_name": "Sentinels of Light Sheriff",
+      "release_date": "2021-07-21",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/sentinels-of-light-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/feab1ba7-4695-f052-7563-a380eb896784/fullrender.png"
+      }
+    },
+    {
+      "id": "sentinels-of-light-vandal",
+      "display_name": "Sentinels of Light Vandal",
+      "release_date": "2021-07-21",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/sentinels-of-light-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6f337971-40b7-c94d-0f24-36869af654c6/fullrender.png"
+      }
+    },
+    {
+      "id": "sakura-ares",
+      "display_name": "Sakura Ares",
+      "release_date": "2021-08-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sakura-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e6444ff5-4466-5468-be0a-aa997a688422/fullrender.png"
+      }
+    },
+    {
+      "id": "sakura-classic",
+      "display_name": "Sakura Classic",
+      "release_date": "2021-08-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sakura-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1bcfd66f-4eff-e119-387e-94868ad48a29/fullrender.png"
+      }
+    },
+    {
+      "id": "sakura-sheriff",
+      "display_name": "Sakura Sheriff",
+      "release_date": "2021-08-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sakura-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d6f9ae74-45f0-b72a-593f-9b9d9a8cc929/fullrender.png"
+      }
+    },
+    {
+      "id": "sakura-stinger",
+      "display_name": "Sakura Stinger",
+      "release_date": "2021-08-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sakura-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/62c17d02-4adc-c1b4-612c-f2867fd4955a/fullrender.png"
+      }
+    },
+    {
+      "id": "sakura-vandal",
+      "display_name": "Sakura Vandal",
+      "release_date": "2021-08-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sakura-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/40813a80-401b-5260-188a-0f9adf807ae4/fullrender.png"
+      }
+    },
+    {
+      "id": "recon-ghost",
+      "display_name": "Recon Ghost",
+      "release_date": "2021-08-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/recon-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d1cb1e03-4e7a-f965-7b34-52875787f832/fullrender.png"
+      }
+    },
+    {
+      "id": "recon-guardian",
+      "display_name": "Recon Guardian",
+      "release_date": "2021-08-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/recon-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/03148944-41ad-a622-2b81-6982b023c47c/fullrender.png"
+      }
+    },
+    {
+      "id": "recon-phantom",
+      "display_name": "Recon Phantom",
+      "release_date": "2021-08-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/recon-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/273edf84-45cf-0266-21d8-a4969bd31b6d/fullrender.png"
+      }
+    },
+    {
+      "id": "recon-spectre",
+      "display_name": "Recon Spectre",
+      "release_date": "2021-08-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/recon-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/cd3cec90-4ac5-c499-a29f-0dbc9e0b8004/fullrender.png"
+      }
+    },
+    {
+      "id": "spectrum-bulldog",
+      "display_name": "Spectrum Bulldog",
+      "release_date": "2021-09-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/spectrum-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8193b0d6-4f05-42f0-88fc-a9a8fca32f51/fullrender.png"
+      }
+    },
+    {
+      "id": "spectrum-classic",
+      "display_name": "Spectrum Classic",
+      "release_date": "2021-09-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/spectrum-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e6a6ea31-4a05-8889-b065-d09a536afffd/fullrender.png"
+      }
+    },
+    {
+      "id": "spectrum-guardian",
+      "display_name": "Spectrum Guardian",
+      "release_date": "2021-09-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/spectrum-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/52dd7feb-4e82-2fcb-c341-2aa308321064/fullrender.png"
+      }
+    },
+    {
+      "id": "spectrum-phantom",
+      "display_name": "Spectrum Phantom",
+      "release_date": "2021-09-08",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/spectrum-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e9014a77-4a74-4ea7-999c-44b0d0f84daa/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-2-ares",
+      "display_name": "VALORANT GO! Vol. 2 Ares",
+      "release_date": "2021-09-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-2-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/825648b2-4c6f-4bb7-6d47-43a9734a18ab/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-2-classic",
+      "display_name": "VALORANT GO! Vol. 2 Classic",
+      "release_date": "2021-09-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-2-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/21189635-4f65-c3a5-adb5-d1b7bb609c56/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-2-operator",
+      "display_name": "VALORANT GO! Vol. 2 Operator",
+      "release_date": "2021-09-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-2-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5220f477-4fbb-cfb6-60ce-ddb7bd215a66/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-2-vandal",
+      "display_name": "VALORANT GO! Vol. 2 Vandal",
+      "release_date": "2021-09-21",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-2-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/730adb1b-4e94-f597-9f21-60b758da1156/fullrender.png"
+      }
+    },
+    {
+      "id": "rgx-11z-pro-frenzy",
+      "display_name": "RGX 11z Pro Frenzy",
+      "release_date": "2021-10-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rgx-11z-pro-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1aaa2cf9-47eb-faf4-75ca-c383728ab1fc/fullrender.png"
+      }
+    },
+    {
+      "id": "rgx-11z-pro-guardian",
+      "display_name": "RGX 11z Pro Guardian",
+      "release_date": "2021-10-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rgx-11z-pro-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/04b12bb8-4ba5-6611-ec16-02862bcfb939/fullrender.png"
+      }
+    },
+    {
+      "id": "rgx-11z-pro-stinger",
+      "display_name": "RGX 11z Pro Stinger",
+      "release_date": "2021-10-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rgx-11z-pro-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1539cc4b-444d-b775-f17e-5a9a13f5ba81/fullrender.png"
+      }
+    },
+    {
+      "id": "rgx-11z-pro-vandal",
+      "display_name": "RGX 11z Pro Vandal",
+      "release_date": "2021-10-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rgx-11z-pro-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/742740d0-4e50-57e1-af32-f991c7c640f8/fullrender.png"
+      }
+    },
+    {
+      "id": "nunca-olvidados-ares",
+      "display_name": "Nunca Olvidados Ares",
+      "release_date": "2021-10-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nunca-olvidados-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f721e71c-4209-3c13-d0aa-59a1dd698933/fullrender.png"
+      }
+    },
+    {
+      "id": "nunca-olvidados-bulldog",
+      "display_name": "Nunca Olvidados Bulldog",
+      "release_date": "2021-10-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nunca-olvidados-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d84359a7-4f3d-d1f1-7809-54b12458f580/fullrender.png"
+      }
+    },
+    {
+      "id": "nunca-olvidados-frenzy",
+      "display_name": "Nunca Olvidados Frenzy",
+      "release_date": "2021-10-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nunca-olvidados-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/be6209b7-4946-3d5b-9cbe-73896a9a2821/fullrender.png"
+      }
+    },
+    {
+      "id": "nunca-olvidados-vandal",
+      "display_name": "Nunca Olvidados Vandal",
+      "release_date": "2021-10-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nunca-olvidados-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/fe846170-4e07-de82-0f4d-45adac6b166d/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-crisis-001-bucky",
+      "display_name": "Radiant Crisis 001 Bucky",
+      "release_date": "2021-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/radiant-crisis-001-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/af1b507f-4f44-5917-dce8-e8893944d73d/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-crisis-001-classic",
+      "display_name": "Radiant Crisis 001 Classic",
+      "release_date": "2021-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/radiant-crisis-001-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5830b4b7-4f7b-f63b-ff47-61aaa2736484/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-crisis-001-phantom",
+      "display_name": "Radiant Crisis 001 Phantom",
+      "release_date": "2021-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/radiant-crisis-001-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0bddb2dc-44c0-a476-ca06-629b1f110515/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-crisis-001-spectre",
+      "display_name": "Radiant Crisis 001 Spectre",
+      "release_date": "2021-11-02",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/radiant-crisis-001-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/750dda5b-4aac-6381-82f6-6b9c08dd783b/fullrender.png"
+      }
+    },
+    {
+      "id": "champions-2021-vandal",
+      "display_name": "Champions 2021 Vandal",
+      "release_date": "2021-11-16",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/champions-2021-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/140a48ad-4daf-a6f8-027c-a5b890eac738/fullrender.png"
+      }
+    },
+    {
+      "id": "snowfall-ares",
+      "display_name": "Snowfall Ares",
+      "release_date": "2021-12-07",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/snowfall-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/84410f60-427f-bdbf-713f-15a115d97a44/fullrender.png"
+      }
+    },
+    {
+      "id": "snowfall-classic",
+      "display_name": "Snowfall Classic",
+      "release_date": "2021-12-07",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/snowfall-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5bf9cf8c-40b7-26d1-a96d-04858dcf7972/fullrender.png"
+      }
+    },
+    {
+      "id": "snowfall-judge",
+      "display_name": "Snowfall Judge",
+      "release_date": "2021-12-07",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/snowfall-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2951094d-4204-5dba-9f70-04b514970532/fullrender.png"
+      }
+    },
+    {
+      "id": "snowfall-phantom",
+      "display_name": "Snowfall Phantom",
+      "release_date": "2021-12-07",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/snowfall-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2e170ea2-434d-5a0f-dc28-3aada990a266/fullrender.png"
+      }
+    },
+    {
+      "id": "protocol-781-a-bulldog",
+      "display_name": "Protocol 781-A Bulldog",
+      "release_date": "2022-01-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/protocol-781-a-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/77b09a8e-45c4-47e2-449f-44bd6f3a2f7a/fullrender.png"
+      }
+    },
+    {
+      "id": "protocol-781-a-phantom",
+      "display_name": "Protocol 781-A Phantom",
+      "release_date": "2022-01-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/protocol-781-a-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/89f9432f-4c8e-cefe-73bd-26966c875647/fullrender.png"
+      }
+    },
+    {
+      "id": "protocol-781-a-sheriff",
+      "display_name": "Protocol 781-A Sheriff",
+      "release_date": "2022-01-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/protocol-781-a-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/dd1d4ad8-4672-2d69-6530-03bf7b308d58/fullrender.png"
+      }
+    },
+    {
+      "id": "protocol-781-a-spectre",
+      "display_name": "Protocol 781-A Spectre",
+      "release_date": "2022-01-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/protocol-781-a-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/52c1070e-4635-44fc-d1d0-6da60c93bea1/fullrender.png"
+      }
+    },
+    {
+      "id": "tigris-operator",
+      "display_name": "Tigris Operator",
+      "release_date": "2022-02-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/tigris-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/82c279df-423e-f87c-f62e-93bd7604025c/fullrender.png"
+      }
+    },
+    {
+      "id": "tigris-phantom",
+      "display_name": "Tigris Phantom",
+      "release_date": "2022-02-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/tigris-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/23e3b121-4847-5546-d7f3-be8d82c47ddd/fullrender.png"
+      }
+    },
+    {
+      "id": "tigris-shorty",
+      "display_name": "Tigris Shorty",
+      "release_date": "2022-02-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/tigris-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a62fbde2-4a37-fd48-0f87-ec86cb66c5bf/fullrender.png"
+      }
+    },
+    {
+      "id": "tigris-spectre",
+      "display_name": "Tigris Spectre",
+      "release_date": "2022-02-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/tigris-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/976c0258-41df-b35c-e053-87b501278957/fullrender.png"
+      }
+    },
+    {
+      "id": "undercity-bulldog",
+      "display_name": "Undercity Bulldog",
+      "release_date": "2022-02-15",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/undercity-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a4621718-48a3-f8ce-d17c-d39ad4c085f0/fullrender.png"
+      }
+    },
+    {
+      "id": "undercity-classic",
+      "display_name": "Undercity Classic",
+      "release_date": "2022-02-15",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/undercity-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/747a6229-4f18-f170-af78-719439ba122a/fullrender.png"
+      }
+    },
+    {
+      "id": "undercity-judge",
+      "display_name": "Undercity Judge",
+      "release_date": "2022-02-15",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/undercity-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1d574770-4b5e-6bb0-6376-27b79c130f36/fullrender.png"
+      }
+    },
+    {
+      "id": "undercity-phantom",
+      "display_name": "Undercity Phantom",
+      "release_date": "2022-02-15",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/undercity-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/13c7d77d-4b4a-22bd-e886-ab8bda1fb1b5/fullrender.png"
+      }
+    },
+    {
+      "id": "gaias-vengeance-ghost",
+      "display_name": "Gaia's Vengeance Ghost",
+      "release_date": "2022-03-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gaias-vengeance-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/47424591-4a33-eb97-f90e-78998bfe2d41/fullrender.png"
+      }
+    },
+    {
+      "id": "gaias-vengeance-guardian",
+      "display_name": "Gaia's Vengeance Guardian",
+      "release_date": "2022-03-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gaias-vengeance-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/275dc4de-4b7c-9423-e64b-498b63693755/fullrender.png"
+      }
+    },
+    {
+      "id": "gaias-vengeance-marshal",
+      "display_name": "Gaia's Vengeance Marshal",
+      "release_date": "2022-03-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gaias-vengeance-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b2883421-4cb0-7488-1da4-d7b5e3c349e7/fullrender.png"
+      }
+    },
+    {
+      "id": "gaias-vengeance-vandal",
+      "display_name": "Gaia's Vengeance Vandal",
+      "release_date": "2022-03-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gaias-vengeance-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c9d93000-4133-3f68-20ea-81a307ef0540/fullrender.png"
+      }
+    },
+    {
+      "id": "team-ace-frenzy",
+      "display_name": "Team Ace Frenzy",
+      "release_date": "2022-03-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/team-ace-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3ef600b1-4737-3bd4-2dc7-5495631fd613/fullrender.png"
+      }
+    },
+    {
+      "id": "team-ace-judge",
+      "display_name": "Team Ace Judge",
+      "release_date": "2022-03-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/team-ace-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/294fc224-4b8b-9411-7ff4-e883f4ddba97/fullrender.png"
+      }
+    },
+    {
+      "id": "team-ace-operator",
+      "display_name": "Team Ace Operator",
+      "release_date": "2022-03-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/team-ace-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/728d6c82-478b-7924-2729-dca5a1473963/fullrender.png"
+      }
+    },
+    {
+      "id": "team-ace-phantom",
+      "display_name": "Team Ace Phantom",
+      "release_date": "2022-03-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/team-ace-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b0c00d90-4a09-5cdf-137c-67876b8f1671/fullrender.png"
+      }
+    },
+    {
+      "id": "team-ace-vandal",
+      "display_name": "Team Ace Vandal",
+      "release_date": "2022-03-01",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/team-ace-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/89efc97e-4fc4-3eb2-0c98-37b3f6429e91/fullrender.png"
+      }
+    },
+    {
+      "id": "endeavour-ares",
+      "display_name": "Endeavour Ares",
+      "release_date": "2022-03-22",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/endeavour-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2e38d5d2-4bbb-69c3-1a90-688164dcf2f6/fullrender.png"
+      }
+    },
+    {
+      "id": "endeavour-bulldog",
+      "display_name": "Endeavour Bulldog",
+      "release_date": "2022-03-22",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/endeavour-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2f2e67cb-4e55-2668-088c-6cbcf1009d7c/fullrender.png"
+      }
+    },
+    {
+      "id": "endeavour-ghost",
+      "display_name": "Endeavour Ghost",
+      "release_date": "2022-03-22",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/endeavour-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e536f594-4e59-53b7-adf2-928332f092d3/fullrender.png"
+      }
+    },
+    {
+      "id": "endeavour-operator",
+      "display_name": "Endeavour Operator",
+      "release_date": "2022-03-22",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/endeavour-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/cbc11972-4bb3-3d06-48c6-4d9e5b58b06e/fullrender.png"
+      }
+    },
+    {
+      "id": "endeavour-vandal",
+      "display_name": "Endeavour Vandal",
+      "release_date": "2022-03-22",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/endeavour-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/28fdbafd-4c12-be54-a3ab-5eaae7a1979a/fullrender.png"
+      }
+    },
+    {
+      "id": "doodle-buds-ares",
+      "display_name": "Doodle Buds Ares",
+      "release_date": "2022-04-12",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/doodle-buds-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d16d060c-4a96-077a-4d6f-e399e57125f3/fullrender.png"
+      }
+    },
+    {
+      "id": "doodle-buds-marshal",
+      "display_name": "Doodle Buds Marshal",
+      "release_date": "2022-04-12",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/doodle-buds-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a0ed65cb-4c78-a8f8-8c50-098a7ac44bf6/fullrender.png"
+      }
+    },
+    {
+      "id": "doodle-buds-phantom",
+      "display_name": "Doodle Buds Phantom",
+      "release_date": "2022-04-12",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/doodle-buds-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/04b49ef4-40a2-f6e9-c0ba-0995ca536f91/fullrender.png"
+      }
+    },
+    {
+      "id": "doodle-buds-shorty",
+      "display_name": "Doodle Buds Shorty",
+      "release_date": "2022-04-12",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/doodle-buds-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8341e29e-4faa-e5c6-b6db-c2bcfbdfbc55/fullrender.png"
+      }
+    },
+    {
+      "id": "doodle-buds-stinger",
+      "display_name": "Doodle Buds Stinger",
+      "release_date": "2022-04-12",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/doodle-buds-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/73d27de9-45f2-3739-5fee-ce8b18acd136/fullrender.png"
+      }
+    },
+    {
+      "id": "titanmail-ares",
+      "display_name": "Titanmail Ares",
+      "release_date": "2022-05-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/titanmail-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3288078d-415c-8611-3ac6-eebdc4f579d3/fullrender.png"
+      }
+    },
+    {
+      "id": "titanmail-bucky",
+      "display_name": "Titanmail Bucky",
+      "release_date": "2022-05-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/titanmail-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1b8f0afc-4307-02a1-10d8-319d878f44cc/fullrender.png"
+      }
+    },
+    {
+      "id": "titanmail-frenzy",
+      "display_name": "Titanmail Frenzy",
+      "release_date": "2022-05-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/titanmail-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/066caa0b-48ae-8d2c-f526-6081f2491cf0/fullrender.png"
+      }
+    },
+    {
+      "id": "titanmail-vandal",
+      "display_name": "Titanmail Vandal",
+      "release_date": "2022-05-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/titanmail-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/10b39a6f-494c-ca3c-497f-24877ab43a47/fullrender.png"
+      }
+    },
+    {
+      "id": "neptune-guardian",
+      "display_name": "Neptune Guardian",
+      "release_date": "2022-05-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/neptune-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/81edf2ce-4919-03e6-5c49-c8a48648eea0/fullrender.png"
+      }
+    },
+    {
+      "id": "neptune-shorty",
+      "display_name": "Neptune Shorty",
+      "release_date": "2022-05-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/neptune-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/90e6f275-4d58-7a80-cdaa-bdbeca6712a3/fullrender.png"
+      }
+    },
+    {
+      "id": "neptune-spectre",
+      "display_name": "Neptune Spectre",
+      "release_date": "2022-05-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/neptune-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b237dd0e-485e-c438-03f0-9ea6b12dc13d/fullrender.png"
+      }
+    },
+    {
+      "id": "neptune-vandal",
+      "display_name": "Neptune Vandal",
+      "release_date": "2022-05-24",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/neptune-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9a2125b3-4e53-4757-fe1c-4e9b31ae0c28/fullrender.png"
+      }
+    },
+    {
+      "id": "xenohunter-bucky",
+      "display_name": "Xenohunter Bucky",
+      "release_date": "2022-06-07",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/xenohunter-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d956ffba-4d51-9f09-bfe4-f8bc171ea164/fullrender.png"
+      }
+    },
+    {
+      "id": "xenohunter-frenzy",
+      "display_name": "Xenohunter Frenzy",
+      "release_date": "2022-06-07",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/xenohunter-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c1d82e3b-466f-abc2-e823-fbbff702a8f2/fullrender.png"
+      }
+    },
+    {
+      "id": "xenohunter-odin",
+      "display_name": "Xenohunter Odin",
+      "release_date": "2022-06-07",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/xenohunter-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3cc39f94-443e-e0e1-39be-21a9c9f3b0aa/fullrender.png"
+      }
+    },
+    {
+      "id": "xenohunter-phantom",
+      "display_name": "Xenohunter Phantom",
+      "release_date": "2022-06-07",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/xenohunter-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/12ff6d65-4b3a-5789-c045-27b8129069a7/fullrender.png"
+      }
+    },
+    {
+      "id": "prelude-to-chaos-operator",
+      "display_name": "Prelude to Chaos Operator",
+      "release_date": "2022-06-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/prelude-to-chaos-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/083504c5-42ad-216d-331f-4eb9c95514e9/fullrender.png"
+      }
+    },
+    {
+      "id": "prelude-to-chaos-shorty",
+      "display_name": "Prelude to Chaos Shorty",
+      "release_date": "2022-06-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/prelude-to-chaos-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/737ba496-4e0a-2e8a-ad46-27a8c58fb3ed/fullrender.png"
+      }
+    },
+    {
+      "id": "prelude-to-chaos-stinger",
+      "display_name": "Prelude to Chaos Stinger",
+      "release_date": "2022-06-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/prelude-to-chaos-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0d84fb3c-4eda-c7f0-6c1d-8eb9ef0ba5ee/fullrender.png"
+      }
+    },
+    {
+      "id": "prelude-to-chaos-vandal",
+      "display_name": "Prelude to Chaos Vandal",
+      "release_date": "2022-06-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/prelude-to-chaos-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/10ff3757-4099-f828-d391-e28d2e634924/fullrender.png"
+      }
+    },
+    {
+      "id": "magepunk-operator",
+      "display_name": "Magepunk Operator",
+      "release_date": "2022-07-12",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/magepunk-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4159d7ee-4d4b-2658-df0a-7ca475f03673/fullrender.png"
+      }
+    },
+    {
+      "id": "sarmad-frenzy",
+      "display_name": "Sarmad Frenzy",
+      "release_date": "2022-07-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sarmad-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e1974304-4c95-3cd7-a463-d3827bf41f20/fullrender.png"
+      }
+    },
+    {
+      "id": "sarmad-phantom",
+      "display_name": "Sarmad Phantom",
+      "release_date": "2022-07-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sarmad-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a6798c54-438d-c398-a8ff-4f9558a9c782/fullrender.png"
+      }
+    },
+    {
+      "id": "sarmad-spectre",
+      "display_name": "Sarmad Spectre",
+      "release_date": "2022-07-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sarmad-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/92fa6a1d-44aa-fae7-a478-3d9233be5063/fullrender.png"
+      }
+    },
+    {
+      "id": "sarmad-vandal",
+      "display_name": "Sarmad Vandal",
+      "release_date": "2022-07-12",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/sarmad-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8b1098f4-41d0-043d-382a-19a2dff966bb/fullrender.png"
+      }
+    },
+    {
+      "id": "champions-2022-phantom",
+      "display_name": "Champions 2022 Phantom",
+      "release_date": "2022-08-23",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/champions-2022-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0d81cec6-46a2-300f-c3c6-7aa67c2b8547/fullrender.png"
+      }
+    },
+    {
+      "id": "chronovoid-judge",
+      "display_name": "ChronoVoid Judge",
+      "release_date": "2022-09-20",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/chronovoid-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/663d71a6-4bbb-19e7-5985-8394c4bd434c/fullrender.png"
+      }
+    },
+    {
+      "id": "chronovoid-phantom",
+      "display_name": "ChronoVoid Phantom",
+      "release_date": "2022-09-20",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/chronovoid-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6a203339-4efb-55fd-3473-b59503c224b2/fullrender.png"
+      }
+    },
+    {
+      "id": "chronovoid-sheriff",
+      "display_name": "ChronoVoid Sheriff",
+      "release_date": "2022-09-20",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/chronovoid-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/30d62003-49f2-9ef8-8393-6aa94893c18d/fullrender.png"
+      }
+    },
+    {
+      "id": "chronovoid-vandal",
+      "display_name": "ChronoVoid Vandal",
+      "release_date": "2022-09-20",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/chronovoid-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d6be385b-44f7-271a-6b1b-34be3251b6c7/fullrender.png"
+      }
+    },
+    {
+      "id": "crimsonbeast-judge",
+      "display_name": "Crimsonbeast Judge",
+      "release_date": "2022-10-04",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/crimsonbeast-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/03203254-4310-9150-ed4f-6a8c58454ab6/fullrender.png"
+      }
+    },
+    {
+      "id": "crimsonbeast-marshal",
+      "display_name": "Crimsonbeast Marshal",
+      "release_date": "2022-10-04",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/crimsonbeast-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d7ac88cd-4d2d-f6b3-e7fe-f291b6c7f751/fullrender.png"
+      }
+    },
+    {
+      "id": "crimsonbeast-sheriff",
+      "display_name": "Crimsonbeast Sheriff",
+      "release_date": "2022-10-04",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/crimsonbeast-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6c78d9d4-4955-1044-f7e9-b4bd2c7b4dbd/fullrender.png"
+      }
+    },
+    {
+      "id": "crimsonbeast-vandal",
+      "display_name": "Crimsonbeast Vandal",
+      "release_date": "2022-10-04",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/crimsonbeast-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c6cba7e7-4a2d-546f-9994-bb9e943cec14/fullrender.png"
+      }
+    },
+    {
+      "id": "soulstrife-ghost",
+      "display_name": "Soulstrife Ghost",
+      "release_date": "2022-11-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/soulstrife-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5cd91f20-4328-aee3-a360-e39e5096915d/fullrender.png"
+      }
+    },
+    {
+      "id": "soulstrife-guardian",
+      "display_name": "Soulstrife Guardian",
+      "release_date": "2022-11-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/soulstrife-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e63d9171-42b5-908d-1ae6-17a02cd60e55/fullrender.png"
+      }
+    },
+    {
+      "id": "soulstrife-phantom",
+      "display_name": "Soulstrife Phantom",
+      "release_date": "2022-11-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/soulstrife-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bb276fa6-4eed-ea24-efca-c3984986cf2d/fullrender.png"
+      }
+    },
+    {
+      "id": "soulstrife-spectre",
+      "display_name": "Soulstrife Spectre",
+      "release_date": "2022-11-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/soulstrife-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/fc7005c4-4455-7298-b5fb-b182031d882b/fullrender.png"
+      }
+    },
+    {
+      "id": "abyssal-guardian",
+      "display_name": "Abyssal Guardian",
+      "release_date": "2022-11-15",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/abyssal-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c2c15a3b-4883-362d-c155-d0a4b007804c/fullrender.png"
+      }
+    },
+    {
+      "id": "abyssal-phantom",
+      "display_name": "Abyssal Phantom",
+      "release_date": "2022-11-15",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/abyssal-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8be317ca-466a-cd33-3e17-799b4be479fa/fullrender.png"
+      }
+    },
+    {
+      "id": "abyssal-sheriff",
+      "display_name": "Abyssal Sheriff",
+      "release_date": "2022-11-15",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/abyssal-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/87c3afad-40e7-c6bb-7124-6088f961ffc2/fullrender.png"
+      }
+    },
+    {
+      "id": "abyssal-spectre",
+      "display_name": "Abyssal Spectre",
+      "release_date": "2022-11-15",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/abyssal-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/45bfac23-4e59-1f99-2e4c-9fa9c9ead038/fullrender.png"
+      }
+    },
+    {
+      "id": "cryostasis-bulldog",
+      "display_name": "Cryostasis Bulldog",
+      "release_date": "2022-12-06",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/cryostasis-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b4b15d7b-42d2-c6f5-d52d-a794df03b882/fullrender.png"
+      }
+    },
+    {
+      "id": "cryostasis-classic",
+      "display_name": "Cryostasis Classic",
+      "release_date": "2022-12-06",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/cryostasis-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ba903a6d-41ce-494a-38b6-7188c10f9231/fullrender.png"
+      }
+    },
+    {
+      "id": "cryostasis-operator",
+      "display_name": "Cryostasis Operator",
+      "release_date": "2022-12-06",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/cryostasis-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b62c9833-4172-0e82-7ed2-f2bed55343dd/fullrender.png"
+      }
+    },
+    {
+      "id": "cryostasis-vandal",
+      "display_name": "Cryostasis Vandal",
+      "release_date": "2022-12-06",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/cryostasis-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/886d24da-42ba-62cd-9d25-a7813ee686cc/fullrender.png"
+      }
+    },
+    {
+      "id": "araxys-bulldog",
+      "display_name": "Araxys Bulldog",
+      "release_date": "2023-01-10",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/araxys-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ea8c7f51-4e3e-2593-2d37-eaa0119b9829/fullrender.png"
+      }
+    },
+    {
+      "id": "araxys-operator",
+      "display_name": "Araxys Operator",
+      "release_date": "2023-01-10",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/araxys-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9201a3fa-4954-46c0-a61a-ac845a6a34c4/fullrender.png"
+      }
+    },
+    {
+      "id": "araxys-shorty",
+      "display_name": "Araxys Shorty",
+      "release_date": "2023-01-10",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/araxys-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6ffa2b8b-4f19-4352-50fc-1fae04534611/fullrender.png"
+      }
+    },
+    {
+      "id": "araxys-vandal",
+      "display_name": "Araxys Vandal",
+      "release_date": "2023-01-10",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/araxys-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a09f9850-4cb9-d0aa-63c7-6dbb5a64f27e/fullrender.png"
+      }
+    },
+    {
+      "id": "luna-ghost",
+      "display_name": "Luna Ghost",
+      "release_date": "2023-01-18",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/luna-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f78f05bd-46cc-cadc-82d8-66b3c0e43eac/fullrender.png"
+      }
+    },
+    {
+      "id": "luna-marshal",
+      "display_name": "Luna Marshal",
+      "release_date": "2023-01-18",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/luna-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8ddcf7eb-46ad-960f-1f18-17b181d7fdf4/fullrender.png"
+      }
+    },
+    {
+      "id": "luna-spectre",
+      "display_name": "Luna Spectre",
+      "release_date": "2023-01-18",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/luna-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d2ac3268-40b9-a72c-1e2c-4fa557dfd546/fullrender.png"
+      }
+    },
+    {
+      "id": "luna-vandal",
+      "display_name": "Luna Vandal",
+      "release_date": "2023-01-18",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/luna-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6b30f955-463f-e96c-57fc-ef92dbc92b4b/fullrender.png"
+      }
+    },
+    {
+      "id": "reverie-classic",
+      "display_name": "Reverie Classic",
+      "release_date": "2023-02-14",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/reverie-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/71609b67-426f-3814-9507-939165d3ad5a/fullrender.png"
+      }
+    },
+    {
+      "id": "reverie-guardian",
+      "display_name": "Reverie Guardian",
+      "release_date": "2023-02-14",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/reverie-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ac12901e-4a8d-6d50-663a-d18efdae2ef8/fullrender.png"
+      }
+    },
+    {
+      "id": "reverie-marshal",
+      "display_name": "Reverie Marshal",
+      "release_date": "2023-02-14",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/reverie-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/401ca81b-4e36-fbbc-30ac-929bf1159883/fullrender.png"
+      }
+    },
+    {
+      "id": "reverie-phantom",
+      "display_name": "Reverie Phantom",
+      "release_date": "2023-02-14",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/reverie-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/470b319d-4ec7-5e32-7711-8f9d0f398911/fullrender.png"
+      }
+    },
+    {
+      "id": "altitude-bucky",
+      "display_name": "Altitude Bucky",
+      "release_date": "2023-03-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/altitude-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6f3dff5c-4c09-addc-6b66-ee87d28247e3/fullrender.png"
+      }
+    },
+    {
+      "id": "altitude-odin",
+      "display_name": "Altitude Odin",
+      "release_date": "2023-03-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/altitude-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/092a25a4-422f-f577-37ac-26a5d489c155/fullrender.png"
+      }
+    },
+    {
+      "id": "altitude-sheriff",
+      "display_name": "Altitude Sheriff",
+      "release_date": "2023-03-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/altitude-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f4f15eb8-415f-f395-4a83-4fa81f9c93fc/fullrender.png"
+      }
+    },
+    {
+      "id": "altitude-vandal",
+      "display_name": "Altitude Vandal",
+      "release_date": "2023-03-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/altitude-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/97873b03-4586-fe14-5790-daa15d064da0/fullrender.png"
+      }
+    },
+    {
+      "id": "black-market-bulldog",
+      "display_name": "Black.Market Bulldog",
+      "release_date": "2023-04-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/black-market-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/12ae9457-43c9-ec30-c37d-f8a52f4ae3d1/fullrender.png"
+      }
+    },
+    {
+      "id": "black-market-classic",
+      "display_name": "Black.Market Classic",
+      "release_date": "2023-04-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/black-market-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/be7b4527-4270-224c-e571-cb9132f84b75/fullrender.png"
+      }
+    },
+    {
+      "id": "black-market-marshal",
+      "display_name": "Black.Market Marshal",
+      "release_date": "2023-04-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/black-market-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e574afe9-412e-51d0-98dc-429b35912711/fullrender.png"
+      }
+    },
+    {
+      "id": "black-market-vandal",
+      "display_name": "Black.Market Vandal",
+      "release_date": "2023-04-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/black-market-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/99d3410a-4921-3af2-b57d-269ef3c0343c/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-entertainment-system-bulldog",
+      "display_name": "Radiant Entertainment System Bulldog",
+      "release_date": "2023-04-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/radiant-entertainment-system-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/09787460-4968-bfe4-8aea-1fb276a2f628/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-entertainment-system-ghost",
+      "display_name": "Radiant Entertainment System Ghost",
+      "release_date": "2023-04-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/radiant-entertainment-system-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/04c7e366-4563-be98-e870-66889e4f5dc4/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-entertainment-system-operator",
+      "display_name": "Radiant Entertainment System Operator",
+      "release_date": "2023-04-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/radiant-entertainment-system-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f84add77-4db2-4617-7575-5fbabd619b1a/fullrender.png"
+      }
+    },
+    {
+      "id": "radiant-entertainment-system-phantom",
+      "display_name": "Radiant Entertainment System Phantom",
+      "release_date": "2023-04-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/radiant-entertainment-system-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4f04a759-4406-9ab7-18b4-0a9044ecdd60/fullrender.png"
+      }
+    },
+    {
+      "id": "reaver-phantom",
+      "display_name": "Reaver Phantom",
+      "release_date": "2023-04-25",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/reaver-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/444ee547-4a4a-8202-685f-50b15113a77f/fullrender.png"
+      }
+    },
+    {
+      "id": "no-limits-bulldog",
+      "display_name": "NO LIMITS Bulldog",
+      "release_date": "2023-06-06",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/no-limits-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5b1afe39-404b-3d9a-2375-09a45096eb60/fullrender.png"
+      }
+    },
+    {
+      "id": "no-limits-ghost",
+      "display_name": "NO LIMITS Ghost",
+      "release_date": "2023-06-06",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/no-limits-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9e1d4dcf-43f9-4f6a-9374-06b9071be48f/fullrender.png"
+      }
+    },
+    {
+      "id": "no-limits-spectre",
+      "display_name": "NO LIMITS Spectre",
+      "release_date": "2023-06-06",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/no-limits-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/cba0b54e-4a6c-9cb4-66c9-3ca967e88d0c/fullrender.png"
+      }
+    },
+    {
+      "id": "no-limits-vandal",
+      "display_name": "NO LIMITS Vandal",
+      "release_date": "2023-06-06",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/no-limits-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d774ce6b-4749-ae3b-9111-a2b5e36799ab/fullrender.png"
+      }
+    },
+    {
+      "id": "neo-frontier-marshal",
+      "display_name": "Neo Frontier Marshal",
+      "release_date": "2023-06-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/neo-frontier-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/71d1a8d4-4345-dcab-e5d1-ac9f78ca7c4f/fullrender.png"
+      }
+    },
+    {
+      "id": "neo-frontier-odin",
+      "display_name": "Neo Frontier Odin",
+      "release_date": "2023-06-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/neo-frontier-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e20c028f-4e3e-0df7-551d-8c9eb51d08e7/fullrender.png"
+      }
+    },
+    {
+      "id": "neo-frontier-phantom",
+      "display_name": "Neo Frontier Phantom",
+      "release_date": "2023-06-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/neo-frontier-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9663ea87-4ff9-2934-0919-1fb72ee59a9b/fullrender.png"
+      }
+    },
+    {
+      "id": "neo-frontier-sheriff",
+      "display_name": "Neo Frontier Sheriff",
+      "release_date": "2023-06-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/neo-frontier-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6c75e3ae-4500-a127-b0ab-349cd9583539/fullrender.png"
+      }
+    },
+    {
+      "id": "magepunk-sheriff",
+      "display_name": "Magepunk Sheriff",
+      "release_date": "2023-07-19",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/magepunk-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2f82f035-47c9-e040-fb43-77a67ee408d9/fullrender.png"
+      }
+    },
+    {
+      "id": "daydreams-classic",
+      "display_name": "Daydreams Classic",
+      "release_date": "2023-08-08",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/daydreams-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/241d4e4c-4786-a795-4a1d-24a59109a71c/fullrender.png"
+      }
+    },
+    {
+      "id": "daydreams-judge",
+      "display_name": "Daydreams Judge",
+      "release_date": "2023-08-08",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/daydreams-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ae7e76a0-43f8-91da-6cf9-1ca58d3f5c4e/fullrender.png"
+      }
+    },
+    {
+      "id": "daydreams-operator",
+      "display_name": "Daydreams Operator",
+      "release_date": "2023-08-08",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/daydreams-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/98a855cb-40bf-0ee3-cec9-1ba52e0ce38e/fullrender.png"
+      }
+    },
+    {
+      "id": "daydreams-phantom",
+      "display_name": "Daydreams Phantom",
+      "release_date": "2023-08-08",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/daydreams-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/acc7cfc9-43b7-900c-263b-adafd69635e5/fullrender.png"
+      }
+    },
+    {
+      "id": "imperium-judge",
+      "display_name": "Imperium Judge",
+      "release_date": "2023-08-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/imperium-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ae25b648-4886-86ba-edd2-8b94f4f74e12/fullrender.png"
+      }
+    },
+    {
+      "id": "imperium-operator",
+      "display_name": "Imperium Operator",
+      "release_date": "2023-08-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/imperium-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4ab4116b-4fec-351b-3984-1d99bcd997dd/fullrender.png"
+      }
+    },
+    {
+      "id": "imperium-sheriff",
+      "display_name": "Imperium Sheriff",
+      "release_date": "2023-08-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/imperium-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/78793f1f-4ac6-2441-e46c-58a56366de58/fullrender.png"
+      }
+    },
+    {
+      "id": "imperium-vandal",
+      "display_name": "Imperium Vandal",
+      "release_date": "2023-08-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/imperium-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/45ae6708-4dd0-4d01-3a5c-eab3764a5807/fullrender.png"
+      }
+    },
+    {
+      "id": "intergrade-classic",
+      "display_name": "Intergrade Classic",
+      "release_date": "2023-09-19",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/intergrade-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c1c90d77-4bf4-89af-8675-69971b388086/fullrender.png"
+      }
+    },
+    {
+      "id": "intergrade-guardian",
+      "display_name": "Intergrade Guardian",
+      "release_date": "2023-09-19",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/intergrade-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a72a6c05-42f2-76d3-2c45-37869ac2e891/fullrender.png"
+      }
+    },
+    {
+      "id": "intergrade-operator",
+      "display_name": "Intergrade Operator",
+      "release_date": "2023-09-19",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/intergrade-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/04ef7313-44fd-889d-d2de-b988da9b4681/fullrender.png"
+      }
+    },
+    {
+      "id": "intergrade-spectre",
+      "display_name": "Intergrade Spectre",
+      "release_date": "2023-09-19",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/intergrade-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d9c82538-4a18-419f-f71f-8aa5d0c46214/fullrender.png"
+      }
+    },
+    {
+      "id": "orion-frenzy",
+      "display_name": "Orion Frenzy",
+      "release_date": "2023-10-17",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/orion-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d6b1f479-480a-a606-20ec-2f9b239549ce/fullrender.png"
+      }
+    },
+    {
+      "id": "orion-odin",
+      "display_name": "Orion Odin",
+      "release_date": "2023-10-17",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/orion-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2e9873e7-4fe8-e38f-76c8-2f8e30f626d6/fullrender.png"
+      }
+    },
+    {
+      "id": "orion-phantom",
+      "display_name": "Orion Phantom",
+      "release_date": "2023-10-17",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/orion-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/20252a18-4c4a-4ffd-ad4d-33a329b1955c/fullrender.png"
+      }
+    },
+    {
+      "id": "orion-vandal",
+      "display_name": "Orion Vandal",
+      "release_date": "2023-10-17",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/orion-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4bcbe4b3-4009-8408-5345-ea8f926625a7/fullrender.png"
+      }
+    },
+    {
+      "id": "valiant-hero-ares",
+      "display_name": "Valiant Hero Ares",
+      "release_date": "2023-10-31",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valiant-hero-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5f60fee1-4be2-a820-fde3-a299b44d0e92/fullrender.png"
+      }
+    },
+    {
+      "id": "valiant-hero-ghost",
+      "display_name": "Valiant Hero Ghost",
+      "release_date": "2023-10-31",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valiant-hero-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/564f2896-445a-c47d-a128-69862e679e8f/fullrender.png"
+      }
+    },
+    {
+      "id": "valiant-hero-operator",
+      "display_name": "Valiant Hero Operator",
+      "release_date": "2023-10-31",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valiant-hero-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f3fadf44-4078-844d-530d-158a98511e82/fullrender.png"
+      }
+    },
+    {
+      "id": "valiant-hero-vandal",
+      "display_name": "Valiant Hero Vandal",
+      "release_date": "2023-10-31",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/valiant-hero-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a833b92c-4981-6d12-191d-25b85f5d8bd5/fullrender.png"
+      }
+    },
+    {
+      "id": "chromedek-bulldog",
+      "display_name": "Chromedek Bulldog",
+      "release_date": "2023-11-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/chromedek-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f396b220-4a4e-b81b-663d-aaac2cf0c2dd/fullrender.png"
+      }
+    },
+    {
+      "id": "chromedek-marshal",
+      "display_name": "Chromedek Marshal",
+      "release_date": "2023-11-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/chromedek-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/01187f24-41a0-0f97-7fd9-749953668cf3/fullrender.png"
+      }
+    },
+    {
+      "id": "chromedek-phantom",
+      "display_name": "Chromedek Phantom",
+      "release_date": "2023-11-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/chromedek-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/41563a1b-445a-ea50-814b-98a4793412d1/fullrender.png"
+      }
+    },
+    {
+      "id": "chromedek-shorty",
+      "display_name": "Chromedek Shorty",
+      "release_date": "2023-11-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/chromedek-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d48011de-4ccc-18e8-6352-e18cd9d02b6c/fullrender.png"
+      }
+    },
+    {
+      "id": "gaias-vengeance-shorty",
+      "display_name": "Gaia's Vengeance Shorty",
+      "release_date": "2023-12-05",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/gaias-vengeance-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/17448e46-4be1-6f91-ba25-1a9f74a988c6/fullrender.png"
+      }
+    },
+    {
+      "id": "magepunk-phantom",
+      "display_name": "Magepunk Phantom",
+      "release_date": "2023-12-05",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/magepunk-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0f3ac4e7-4723-6069-4875-f89c32db7894/fullrender.png"
+      }
+    },
+    {
+      "id": "oni-vandal",
+      "display_name": "Oni Vandal",
+      "release_date": "2023-12-05",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/oni-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/7bd85530-4a2a-a463-733c-47a4daac3e91/fullrender.png"
+      }
+    },
+    {
+      "id": "overdrive-bucky",
+      "display_name": "Overdrive Bucky",
+      "release_date": "2023-12-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/overdrive-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8caa76fa-45af-3893-fbd3-a588fe33104f/fullrender.png"
+      }
+    },
+    {
+      "id": "overdrive-sheriff",
+      "display_name": "Overdrive Sheriff",
+      "release_date": "2023-12-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/overdrive-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2dfe5557-411f-a182-68b8-5a98d2d42c27/fullrender.png"
+      }
+    },
+    {
+      "id": "overdrive-stinger",
+      "display_name": "Overdrive Stinger",
+      "release_date": "2023-12-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/overdrive-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/405e2a39-41fe-c59a-541c-de85b348f1e1/fullrender.png"
+      }
+    },
+    {
+      "id": "overdrive-vandal",
+      "display_name": "Overdrive Vandal",
+      "release_date": "2023-12-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/overdrive-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/048ab630-4117-a932-d26d-208aad284072/fullrender.png"
+      }
+    },
+    {
+      "id": "kuronami-marshal",
+      "display_name": "Kuronami Marshal",
+      "release_date": "2024-01-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/kuronami-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ace6ba33-47b6-8d06-df03-2ca380d78f70/fullrender.png"
+      }
+    },
+    {
+      "id": "kuronami-sheriff",
+      "display_name": "Kuronami Sheriff",
+      "release_date": "2024-01-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/kuronami-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8ee58b76-435a-8dcc-216a-059f1b7f828c/fullrender.png"
+      }
+    },
+    {
+      "id": "kuronami-spectre",
+      "display_name": "Kuronami Spectre",
+      "release_date": "2024-01-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/kuronami-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d5c3eb89-4674-7758-ea58-f99cdcee4cdf/fullrender.png"
+      }
+    },
+    {
+      "id": "kuronami-vandal",
+      "display_name": "Kuronami Vandal",
+      "release_date": "2024-01-09",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/kuronami-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3637a0be-4785-8841-9893-1198325185f2/fullrender.png"
+      }
+    },
+    {
+      "id": "emberclad-bulldog",
+      "display_name": "Emberclad Bulldog",
+      "release_date": "2024-01-23",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/emberclad-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a5211ecf-4bac-2dc7-c70f-339039c973e9/fullrender.png"
+      }
+    },
+    {
+      "id": "emberclad-frenzy",
+      "display_name": "Emberclad Frenzy",
+      "release_date": "2024-01-23",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/emberclad-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3f76b033-436b-c277-15a2-8db7b7113df8/fullrender.png"
+      }
+    },
+    {
+      "id": "emberclad-phantom",
+      "display_name": "Emberclad Phantom",
+      "release_date": "2024-01-23",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/emberclad-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e7816472-414c-651f-3cd6-66a7d8c39859/fullrender.png"
+      }
+    },
+    {
+      "id": "emberclad-spectre",
+      "display_name": "Emberclad Spectre",
+      "release_date": "2024-01-23",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/emberclad-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/60282271-4086-c2ca-9df1-ca8bac664b3b/fullrender.png"
+      }
+    },
+    {
+      "id": "xerofang-ghost",
+      "display_name": "XERØFANG Ghost",
+      "release_date": "2024-02-06",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/xerofang-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/210b969e-496c-29fc-d2f3-7da9bfeb618f/fullrender.png"
+      }
+    },
+    {
+      "id": "xerofang-vandal",
+      "display_name": "XERØFANG Vandal",
+      "release_date": "2024-02-06",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/xerofang-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/301fef53-4091-7bf8-07b9-bc8701b217a5/fullrender.png"
+      }
+    },
+    {
+      "id": "fortunes-hand-ghost",
+      "display_name": "Fortune's Hand Ghost",
+      "release_date": "2024-03-05",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/fortunes-hand-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3629f26f-43de-d7a0-7332-5a8b4359efea/fullrender.png"
+      }
+    },
+    {
+      "id": "fortunes-hand-guardian",
+      "display_name": "Fortune's Hand Guardian",
+      "release_date": "2024-03-05",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/fortunes-hand-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8a7b171e-4bdc-730d-5ec4-f08be6531186/fullrender.png"
+      }
+    },
+    {
+      "id": "fortunes-hand-odin",
+      "display_name": "Fortune's Hand Odin",
+      "release_date": "2024-03-05",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/fortunes-hand-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/60118ac3-429b-7186-5e5d-07af412b2e9a/fullrender.png"
+      }
+    },
+    {
+      "id": "fortunes-hand-phantom",
+      "display_name": "Fortune's Hand Phantom",
+      "release_date": "2024-03-05",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/fortunes-hand-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/652d968b-4fca-2788-ecf3-a9b629ee85c0/fullrender.png"
+      }
+    },
+    {
+      "id": "primordium-phantom",
+      "display_name": "Primordium Phantom",
+      "release_date": "2024-03-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/primordium-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/dcaa8ecd-489d-27e3-4953-19b7e9d00622/fullrender.png"
+      }
+    },
+    {
+      "id": "primordium-shorty",
+      "display_name": "Primordium Shorty",
+      "release_date": "2024-03-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/primordium-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e08406ae-45bb-9065-9ef0-f4b08acc4cdc/fullrender.png"
+      }
+    },
+    {
+      "id": "primordium-spectre",
+      "display_name": "Primordium Spectre",
+      "release_date": "2024-03-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/primordium-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/7ae0be16-4581-4b01-7586-5d91cec24ac9/fullrender.png"
+      }
+    },
+    {
+      "id": "primordium-vandal",
+      "display_name": "Primordium Vandal",
+      "release_date": "2024-03-05",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/primordium-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/12702ab7-4194-2ec1-ff26-6084b0c640fc/fullrender.png"
+      }
+    },
+    {
+      "id": "switchback-classic",
+      "display_name": "Switchback Classic",
+      "release_date": "2024-04-16",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/switchback-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bcefcb4d-4cbc-c2bb-bd2c-dcb16a4b1c50/fullrender.png"
+      }
+    },
+    {
+      "id": "switchback-marshal",
+      "display_name": "Switchback Marshal",
+      "release_date": "2024-04-16",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/switchback-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e6ba2dee-4fb2-d506-c93f-cda1c192afa7/fullrender.png"
+      }
+    },
+    {
+      "id": "switchback-phantom",
+      "display_name": "Switchback Phantom",
+      "release_date": "2024-04-16",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/switchback-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/227ad132-4d16-1090-50fd-ec8fd88915b3/fullrender.png"
+      }
+    },
+    {
+      "id": "switchback-stinger",
+      "display_name": "Switchback Stinger",
+      "release_date": "2024-04-16",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/switchback-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/76879f5c-4b40-055a-4d89-ba85c346e81e/fullrender.png"
+      }
+    },
+    {
+      "id": "mystbloom-judge",
+      "display_name": "Mystbloom Judge",
+      "release_date": "2024-04-30",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/mystbloom-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9ca62066-4559-b983-4bbb-1fbaaf13977e/fullrender.png"
+      }
+    },
+    {
+      "id": "mystbloom-operator",
+      "display_name": "Mystbloom Operator",
+      "release_date": "2024-04-30",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/mystbloom-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/16bda524-432d-2927-6ca1-719d2e696ba9/fullrender.png"
+      }
+    },
+    {
+      "id": "mystbloom-phantom",
+      "display_name": "Mystbloom Phantom",
+      "release_date": "2024-04-30",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/mystbloom-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4cd0c608-4ce4-d8fa-bc3d-0db56ec1c897/fullrender.png"
+      }
+    },
+    {
+      "id": "mystbloom-sheriff",
+      "display_name": "Mystbloom Sheriff",
+      "release_date": "2024-04-30",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/mystbloom-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d5f4a19d-4383-117c-9756-b39a8383bad2/fullrender.png"
+      }
+    },
+    {
+      "id": "holomoku-bulldog",
+      "display_name": "Holomoku Bulldog",
+      "release_date": "2024-05-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/holomoku-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e1f3e4c8-4290-ee41-26f0-14a994b20d1f/fullrender.png"
+      }
+    },
+    {
+      "id": "holomoku-frenzy",
+      "display_name": "Holomoku Frenzy",
+      "release_date": "2024-05-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/holomoku-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/69ecd5fe-4eae-f015-7e87-d2817665f0f8/fullrender.png"
+      }
+    },
+    {
+      "id": "holomoku-outlaw",
+      "display_name": "Holomoku Outlaw",
+      "release_date": "2024-05-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/holomoku-outlaw.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/718571ae-4015-bd40-6442-cfae5748d8f2/fullrender.png"
+      }
+    },
+    {
+      "id": "holomoku-vandal",
+      "display_name": "Holomoku Vandal",
+      "release_date": "2024-05-14",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/holomoku-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a5d7f657-48a6-ce48-ed5e-bda95ad97b2e/fullrender.png"
+      }
+    },
+    {
+      "id": "reaver-spectre",
+      "display_name": "Reaver Spectre",
+      "release_date": "2024-05-29",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/reaver-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1cb0fe08-40f8-431c-0cde-129fcd217cc4/fullrender.png"
+      }
+    },
+    {
+      "id": "aemondir-bucky",
+      "display_name": "Aemondir Bucky",
+      "release_date": "2024-06-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/aemondir-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5f6f3f2a-4d9e-acef-78b6-878a583e3011/fullrender.png"
+      }
+    },
+    {
+      "id": "aemondir-bulldog",
+      "display_name": "Aemondir Bulldog",
+      "release_date": "2024-06-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/aemondir-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/35f3737d-4c51-fe03-ac94-78aaa738cb7a/fullrender.png"
+      }
+    },
+    {
+      "id": "aemondir-sheriff",
+      "display_name": "Aemondir Sheriff",
+      "release_date": "2024-06-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/aemondir-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/354d1f47-4244-3f3a-fb96-afbe54cd08c1/fullrender.png"
+      }
+    },
+    {
+      "id": "aemondir-vandal",
+      "display_name": "Aemondir Vandal",
+      "release_date": "2024-06-11",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/aemondir-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c3b9eeee-4528-5f40-db92-5281f66ce397/fullrender.png"
+      }
+    },
+    {
+      "id": "evori-dreamwings-ghost",
+      "display_name": "Evori Dreamwings Ghost",
+      "release_date": "2024-06-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/evori-dreamwings-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3785dd7b-4c1e-7c69-9837-bca7c9756376/fullrender.png"
+      }
+    },
+    {
+      "id": "evori-dreamwings-odin",
+      "display_name": "Evori Dreamwings Odin",
+      "release_date": "2024-06-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/evori-dreamwings-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6e1ef3fb-4197-87f8-ecfd-98809b0575ec/fullrender.png"
+      }
+    },
+    {
+      "id": "evori-dreamwings-spectre",
+      "display_name": "Evori Dreamwings Spectre",
+      "release_date": "2024-06-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/evori-dreamwings-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/af0fdfeb-464e-c286-ed47-73af602674fb/fullrender.png"
+      }
+    },
+    {
+      "id": "evori-dreamwings-vandal",
+      "display_name": "Evori Dreamwings Vandal",
+      "release_date": "2024-06-25",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/evori-dreamwings-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1bf0d77f-4e94-9dc0-7a7a-fb8430b569d3/fullrender.png"
+      }
+    },
+    {
+      "id": "wonderstallion-frenzy",
+      "display_name": "Wonderstallion Frenzy",
+      "release_date": "2024-08-13",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/wonderstallion-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d12a841d-49ec-b0d1-44d8-f381fa1523c4/fullrender.png"
+      }
+    },
+    {
+      "id": "wonderstallion-guardian",
+      "display_name": "Wonderstallion Guardian",
+      "release_date": "2024-08-13",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/wonderstallion-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ca2a999f-4762-7a69-8c28-429b325746d6/fullrender.png"
+      }
+    },
+    {
+      "id": "wonderstallion-spectre",
+      "display_name": "Wonderstallion Spectre",
+      "release_date": "2024-08-13",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/wonderstallion-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b96de64e-49e9-95ac-91e3-a2ba22728488/fullrender.png"
+      }
+    },
+    {
+      "id": "wonderstallion-vandal",
+      "display_name": "Wonderstallion Vandal",
+      "release_date": "2024-08-13",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/wonderstallion-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c288e8ab-4904-1f8d-c021-359a487a6bdc/fullrender.png"
+      }
+    },
+    {
+      "id": "nocturnum-bulldog",
+      "display_name": "Nocturnum Bulldog",
+      "release_date": "2024-08-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/nocturnum-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/75f1f419-44d7-e378-9db0-d496066fd7bb/fullrender.png"
+      }
+    },
+    {
+      "id": "nocturnum-classic",
+      "display_name": "Nocturnum Classic",
+      "release_date": "2024-08-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/nocturnum-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ab5245a7-4abd-131b-2226-c3ad68b4e503/fullrender.png"
+      }
+    },
+    {
+      "id": "nocturnum-marshal",
+      "display_name": "Nocturnum Marshal",
+      "release_date": "2024-08-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/nocturnum-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c59df123-4851-6143-ac76-cf972a81f7df/fullrender.png"
+      }
+    },
+    {
+      "id": "nocturnum-phantom",
+      "display_name": "Nocturnum Phantom",
+      "release_date": "2024-08-27",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/nocturnum-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/15470687-4c9b-62c5-6a74-7f9f34e4e8a0/fullrender.png"
+      }
+    },
+    {
+      "id": "aperture-bulldog",
+      "display_name": "Aperture Bulldog",
+      "release_date": "2024-09-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aperture-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a171abef-4fec-8406-84e2-e79efe306d68/fullrender.png"
+      }
+    },
+    {
+      "id": "aperture-ghost",
+      "display_name": "Aperture Ghost",
+      "release_date": "2024-09-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aperture-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4e66006a-4860-092a-691a-889b7bbb1d7c/fullrender.png"
+      }
+    },
+    {
+      "id": "aperture-outlaw",
+      "display_name": "Aperture Outlaw",
+      "release_date": "2024-09-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aperture-outlaw.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c2c2cd39-425e-4eb0-2e5a-beb2c5f063c9/fullrender.png"
+      }
+    },
+    {
+      "id": "aperture-phantom",
+      "display_name": "Aperture Phantom",
+      "release_date": "2024-09-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/aperture-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/be72e31e-494c-88c1-88cf-aaa34f1fc6ef/fullrender.png"
+      }
+    },
+    {
+      "id": "doombringer-judge",
+      "display_name": "Doombringer Judge",
+      "release_date": "2024-10-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/doombringer-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ac48ed68-4e37-314d-6a02-72ba1de027f3/fullrender.png"
+      }
+    },
+    {
+      "id": "doombringer-odin",
+      "display_name": "Doombringer Odin",
+      "release_date": "2024-10-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/doombringer-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6d785ae8-4332-9946-e491-368a5fab442d/fullrender.png"
+      }
+    },
+    {
+      "id": "doombringer-phantom",
+      "display_name": "Doombringer Phantom",
+      "release_date": "2024-10-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/doombringer-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/70f7c098-476b-8867-743f-04996427e51a/fullrender.png"
+      }
+    },
+    {
+      "id": "doombringer-sheriff",
+      "display_name": "Doombringer Sheriff",
+      "release_date": "2024-10-22",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/doombringer-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1c4aaf2c-4e6e-fc7e-a696-0f89a92202f4/fullrender.png"
+      }
+    },
+    {
+      "id": "combat-crafts-bulldog",
+      "display_name": "Combat Crafts Bulldog",
+      "release_date": "2024-11-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/combat-crafts-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bc5eb087-456d-61b4-82ff-24982d9bc5de/fullrender.png"
+      }
+    },
+    {
+      "id": "combat-crafts-frenzy",
+      "display_name": "Combat Crafts Frenzy",
+      "release_date": "2024-11-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/combat-crafts-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c8057f32-42a4-7fdb-f9e7-74978c0b9727/fullrender.png"
+      }
+    },
+    {
+      "id": "combat-crafts-judge",
+      "display_name": "Combat Crafts Judge",
+      "release_date": "2024-11-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/combat-crafts-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8795fc09-4174-9d66-0f42-51b395ae378a/fullrender.png"
+      }
+    },
+    {
+      "id": "combat-crafts-phantom",
+      "display_name": "Combat Crafts Phantom",
+      "release_date": "2024-11-19",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/combat-crafts-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/50d3f1df-4d8e-af94-b33b-38b52300d351/fullrender.png"
+      }
+    },
+    {
+      "id": "ex-o-outlaw",
+      "display_name": "EX.O Outlaw",
+      "release_date": "2025-01-07",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ex-o-outlaw.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1822d9d9-4319-61c8-581d-7dbb27dbf3d0/fullrender.png"
+      }
+    },
+    {
+      "id": "ex-o-sheriff",
+      "display_name": "EX.O Sheriff",
+      "release_date": "2025-01-07",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ex-o-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a9489e1e-41e6-df6d-897f-fc8943a556e7/fullrender.png"
+      }
+    },
+    {
+      "id": "ex-o-spectre",
+      "display_name": "EX.O Spectre",
+      "release_date": "2025-01-07",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ex-o-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/91bc9875-4141-f1eb-1460-51a0941a31c4/fullrender.png"
+      }
+    },
+    {
+      "id": "ex-o-vandal",
+      "display_name": "EX.O Vandal",
+      "release_date": "2025-01-07",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ex-o-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/77216b46-4fa8-b84c-e580-7c8ee9b37525/fullrender.png"
+      }
+    },
+    {
+      "id": "helix-phantom",
+      "display_name": "Helix Phantom",
+      "release_date": "2025-01-22",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/helix-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/08fdca4f-44a3-ffe9-63ef-e0ab6e98dcfb/fullrender.png"
+      }
+    },
+    {
+      "id": "helix-spectre",
+      "display_name": "Helix Spectre",
+      "release_date": "2025-01-22",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/helix-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8210ce65-4f4e-f1b6-543d-32b95eb4c98e/fullrender.png"
+      }
+    },
+    {
+      "id": "storm-maw-classic",
+      "display_name": "Storm Maw Classic",
+      "release_date": "2025-03-18",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/storm-maw-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b7c235a8-4f3f-381d-931f-9a983d4a1fd7/fullrender.png"
+      }
+    },
+    {
+      "id": "storm-maw-judge",
+      "display_name": "Storm Maw Judge",
+      "release_date": "2025-03-18",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/storm-maw-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/85bbe9db-40e1-b180-1fee-d6b2734aae98/fullrender.png"
+      }
+    },
+    {
+      "id": "storm-maw-stinger",
+      "display_name": "Storm Maw Stinger",
+      "release_date": "2025-03-18",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/storm-maw-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8d9b32b1-4dcc-da53-537d-f6af08491bbd/fullrender.png"
+      }
+    },
+    {
+      "id": "storm-maw-vandal",
+      "display_name": "Storm Maw Vandal",
+      "release_date": "2025-03-18",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/storm-maw-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c49921da-465e-7368-3a08-4080f225fcb5/fullrender.png"
+      }
+    },
+    {
+      "id": "bolt-frenzy",
+      "display_name": "Bolt Frenzy",
+      "release_date": "2025-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/bolt-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/61736c8e-4099-302a-d8a6-13a076b765f4/fullrender.png"
+      }
+    },
+    {
+      "id": "bolt-outlaw",
+      "display_name": "Bolt Outlaw",
+      "release_date": "2025-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/bolt-outlaw.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/3d67c5cf-4e49-6262-c39f-2f8526f7cfd0/fullrender.png"
+      }
+    },
+    {
+      "id": "bolt-phantom",
+      "display_name": "Bolt Phantom",
+      "release_date": "2025-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/bolt-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/561f89c8-4478-5212-1dc4-d793b5de62ce/fullrender.png"
+      }
+    },
+    {
+      "id": "bolt-spectre",
+      "display_name": "Bolt Spectre",
+      "release_date": "2025-04-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/bolt-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/98e90115-4cdf-3afa-8b0c-a5b5bfe2b9f2/fullrender.png"
+      }
+    },
+    {
+      "id": "divergence-classic",
+      "display_name": "Divergence Classic",
+      "release_date": "2025-04-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/divergence-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c3fecd19-4484-6c32-7255-9c89fdcde00d/fullrender.png"
+      }
+    },
+    {
+      "id": "divergence-judge",
+      "display_name": "Divergence Judge",
+      "release_date": "2025-04-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/divergence-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/da7801c2-4655-9261-b6ca-1fbc3af570d3/fullrender.png"
+      }
+    },
+    {
+      "id": "divergence-operator",
+      "display_name": "Divergence Operator",
+      "release_date": "2025-04-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/divergence-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2332cd93-4833-b942-381c-8085e0d8c0a3/fullrender.png"
+      }
+    },
+    {
+      "id": "divergence-vandal",
+      "display_name": "Divergence Vandal",
+      "release_date": "2025-04-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/divergence-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/eeace112-4611-db5c-d784-d9bd0797ff3c/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-3-ghost",
+      "display_name": "VALORANT GO! Vol. 3 Ghost",
+      "release_date": "2025-06-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-3-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0b9de2ed-401f-73b2-f205-e59c16de8e62/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-3-marshal",
+      "display_name": "VALORANT GO! Vol. 3 Marshal",
+      "release_date": "2025-06-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-3-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/10c4c426-4f10-33d7-c7ec-489899939b08/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-3-phantom",
+      "display_name": "VALORANT GO! Vol. 3 Phantom",
+      "release_date": "2025-06-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-3-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d09406f8-4d49-8e12-1ddc-62967d3929ac/fullrender.png"
+      }
+    },
+    {
+      "id": "valorant-go-vol-3-spectre",
+      "display_name": "VALORANT GO! Vol. 3 Spectre",
+      "release_date": "2025-06-10",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/valorant-go-vol-3-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/7a01db88-40f5-e122-7391-1bbf3595f284/fullrender.png"
+      }
+    },
+    {
+      "id": "phaseguard-bulldog",
+      "display_name": "Phaseguard Bulldog",
+      "release_date": "2025-06-24",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/phaseguard-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d65d4b80-451a-403b-7f81-4882a79b4663/fullrender.png"
+      }
+    },
+    {
+      "id": "phaseguard-ghost",
+      "display_name": "Phaseguard Ghost",
+      "release_date": "2025-06-24",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/phaseguard-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/8e962a20-4b7e-1bce-272d-57b76db8624e/fullrender.png"
+      }
+    },
+    {
+      "id": "phaseguard-outlaw",
+      "display_name": "Phaseguard Outlaw",
+      "release_date": "2025-06-24",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/phaseguard-outlaw.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/12335c7b-40c6-1b4f-379d-db92e7aec2fb/fullrender.png"
+      }
+    },
+    {
+      "id": "phaseguard-vandal",
+      "display_name": "Phaseguard Vandal",
+      "release_date": "2025-06-24",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/phaseguard-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1f8aaf7a-4f41-c8c2-9d7d-1ba3cf469e70/fullrender.png"
+      }
+    },
+    {
+      "id": "rupture-bulldog",
+      "display_name": "Rupture Bulldog",
+      "release_date": "2025-06-24",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rupture-bulldog.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e5b853eb-44ae-d275-c48c-2794d40cbcdb/fullrender.png"
+      }
+    },
+    {
+      "id": "rupture-ghost",
+      "display_name": "Rupture Ghost",
+      "release_date": "2025-06-24",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rupture-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/027ee5b7-4426-098f-fbbe-f78dc2774fc0/fullrender.png"
+      }
+    },
+    {
+      "id": "rupture-judge",
+      "display_name": "Rupture Judge",
+      "release_date": "2025-06-24",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rupture-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9348db87-4a50-2a76-64a4-128aa1f17bea/fullrender.png"
+      }
+    },
+    {
+      "id": "rupture-marshal",
+      "display_name": "Rupture Marshal",
+      "release_date": "2025-06-24",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rupture-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/18347b38-421e-bf41-158e-f2968efebf89/fullrender.png"
+      }
+    },
+    {
+      "id": "rupture-spectre",
+      "display_name": "Rupture Spectre",
+      "release_date": "2025-06-24",
+      "edition": "Select",
+      "image": {
+        "file": "assets/skins/rupture-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/44973f8e-4df9-080e-2ea8-a6a0543b88f7/fullrender.png"
+      }
+    },
+    {
+      "id": "splashx-operator",
+      "display_name": "SplashX Operator",
+      "release_date": "2025-07-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/splashx-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5afc7d90-4d07-9da8-7350-6b91bfcf754e/fullrender.png"
+      }
+    },
+    {
+      "id": "splashx-vandal",
+      "display_name": "SplashX Vandal",
+      "release_date": "2025-07-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/splashx-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/fb9b07eb-4591-d22c-a611-bb821664fbf6/fullrender.png"
+      }
+    },
+    {
+      "id": "bubblegum-deathwish-operator",
+      "display_name": "Bubblegum Deathwish Operator",
+      "release_date": "2025-08-19",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/bubblegum-deathwish-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0316be06-4adb-4083-4816-0fb4d47beabc/fullrender.png"
+      }
+    },
+    {
+      "id": "bubblegum-deathwish-phantom",
+      "display_name": "Bubblegum Deathwish Phantom",
+      "release_date": "2025-08-19",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/bubblegum-deathwish-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c948bb3b-4253-6597-d39e-e6bedf0a988a/fullrender.png"
+      }
+    },
+    {
+      "id": "bubblegum-deathwish-sheriff",
+      "display_name": "Bubblegum Deathwish Sheriff",
+      "release_date": "2025-08-19",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/bubblegum-deathwish-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/be746028-4281-14a7-f58f-abb439ea225d/fullrender.png"
+      }
+    },
+    {
+      "id": "bubblegum-deathwish-stinger",
+      "display_name": "Bubblegum Deathwish Stinger",
+      "release_date": "2025-08-19",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/bubblegum-deathwish-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/efb46b4f-4dbb-1ee5-a540-448932097485/fullrender.png"
+      }
+    },
+    {
+      "id": "dolmirs-revenge-classic",
+      "display_name": "Dolmir's Revenge Classic",
+      "release_date": "2025-10-14",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/dolmirs-revenge-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/ff89d8db-408f-0ba8-152e-17b42d55f469/fullrender.png"
+      }
+    },
+    {
+      "id": "dolmirs-revenge-guardian",
+      "display_name": "Dolmir's Revenge Guardian",
+      "release_date": "2025-10-14",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/dolmirs-revenge-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/46c6b89b-4f4a-a70e-7793-88b8072f4d82/fullrender.png"
+      }
+    },
+    {
+      "id": "dolmirs-revenge-odin",
+      "display_name": "Dolmir's Revenge Odin",
+      "release_date": "2025-10-14",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/dolmirs-revenge-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/38ed4817-4d86-09e8-8865-1e9c4edc40f2/fullrender.png"
+      }
+    },
+    {
+      "id": "dolmirs-revenge-vandal",
+      "display_name": "Dolmir's Revenge Vandal",
+      "release_date": "2025-10-14",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/dolmirs-revenge-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f3a01eb6-405b-70de-4f5e-5eb2ced246a9/fullrender.png"
+      }
+    },
+    {
+      "id": "nanomight-frenzy",
+      "display_name": "Nanomight Frenzy",
+      "release_date": "2025-10-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nanomight-frenzy.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/99e0735a-42f5-f234-322a-b5b94c749a07/fullrender.png"
+      }
+    },
+    {
+      "id": "nanomight-guardian",
+      "display_name": "Nanomight Guardian",
+      "release_date": "2025-10-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nanomight-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/18252494-4654-9c9f-6086-a3b623fc0a9f/fullrender.png"
+      }
+    },
+    {
+      "id": "nanomight-phantom",
+      "display_name": "Nanomight Phantom",
+      "release_date": "2025-10-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nanomight-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/7f75a90c-414d-fbc6-9bbc-8cb310943b3d/fullrender.png"
+      }
+    },
+    {
+      "id": "nanomight-stinger",
+      "display_name": "Nanomight Stinger",
+      "release_date": "2025-10-28",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/nanomight-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/0df1e30e-4e75-929d-fb95-f1ad28daf985/fullrender.png"
+      }
+    },
+    {
+      "id": "ora-by-onetap-operator",
+      "display_name": "ORA by OneTap Operator",
+      "release_date": "2025-11-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/ora-by-onetap-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5dfc59c5-4faf-d120-b7cf-4da129e4f8af/fullrender.png"
+      }
+    },
+    {
+      "id": "ora-by-onetap-phantom",
+      "display_name": "ORA by OneTap Phantom",
+      "release_date": "2025-11-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/ora-by-onetap-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/75ab3a8e-471c-00c7-5e38-37ad5e1bff6a/fullrender.png"
+      }
+    },
+    {
+      "id": "ora-by-onetap-sheriff",
+      "display_name": "ORA by OneTap Sheriff",
+      "release_date": "2025-11-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/ora-by-onetap-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/5b9779b4-48cc-e53c-4043-3681c7067ddb/fullrender.png"
+      }
+    },
+    {
+      "id": "ora-by-onetap-vandal",
+      "display_name": "ORA by OneTap Vandal",
+      "release_date": "2025-11-11",
+      "edition": "Ultra",
+      "image": {
+        "file": "assets/skins/ora-by-onetap-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/296d373f-4838-5712-d8d4-eaaf5cfabe79/fullrender.png"
+      }
+    },
+    {
+      "id": "ayakashi-ghost",
+      "display_name": "Ayakashi Ghost",
+      "release_date": "2026-01-06",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ayakashi-ghost.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/7486c55a-4f30-9228-96a7-53844b0d7a33/fullrender.png"
+      }
+    },
+    {
+      "id": "ayakashi-phantom",
+      "display_name": "Ayakashi Phantom",
+      "release_date": "2026-01-06",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/ayakashi-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/58b05ae6-4126-2be4-84c1-1e9d63409091/fullrender.png"
+      }
+    },
+    {
+      "id": "solarstride-guardian",
+      "display_name": "Solarstride Guardian",
+      "release_date": "2026-02-03",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/solarstride-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b20ed144-49e4-d0d6-5e80-2f81451c70e2/fullrender.png"
+      }
+    },
+    {
+      "id": "solarstride-vandal",
+      "display_name": "Solarstride Vandal",
+      "release_date": "2026-02-03",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/solarstride-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/7aa05464-4cd1-8143-58a7-df8d354793a5/fullrender.png"
+      }
+    },
+    {
+      "id": "silkleaf-bandit",
+      "display_name": "SilkLeaf Bandit",
+      "release_date": "2026-03-05",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silkleaf-bandit.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6e96c515-415a-d7c6-270e-8c85231e8363/fullrender.png"
+      }
+    },
+    {
+      "id": "silkleaf-marshal",
+      "display_name": "SilkLeaf Marshal",
+      "release_date": "2026-03-05",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silkleaf-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b4f6d49b-416d-2ae8-647d-9b88a52c5089/fullrender.png"
+      }
+    },
+    {
+      "id": "silkleaf-stinger",
+      "display_name": "SilkLeaf Stinger",
+      "release_date": "2026-03-05",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silkleaf-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/cd02a6de-430c-2ce0-375d-69965d74a445/fullrender.png"
+      }
+    },
+    {
+      "id": "silkleaf-vandal",
+      "display_name": "SilkLeaf Vandal",
+      "release_date": "2026-03-05",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/silkleaf-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/e0b870a4-40f3-d2a5-6f41-a89518a895be/fullrender.png"
+      }
+    },
+    {
+      "id": "blackthorn-classic",
+      "display_name": "Blackthorn Classic",
+      "release_date": "2026-03-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackthorn-classic.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/905df5bb-4f1c-4768-ab36-e692f05212a5/fullrender.png"
+      }
+    },
+    {
+      "id": "blackthorn-guardian",
+      "display_name": "Blackthorn Guardian",
+      "release_date": "2026-03-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackthorn-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1603c2f9-4ca9-8746-ac7a-78a074aaed4c/fullrender.png"
+      }
+    },
+    {
+      "id": "blackthorn-marshal",
+      "display_name": "Blackthorn Marshal",
+      "release_date": "2026-03-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackthorn-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/da4134fb-498e-3012-0297-d0a4aeed76f0/fullrender.png"
+      }
+    },
+    {
+      "id": "blackthorn-vandal",
+      "display_name": "Blackthorn Vandal",
+      "release_date": "2026-03-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackthorn-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/75ea21d8-453d-ef05-47d4-948bf221bdae/fullrender.png"
+      }
+    },
+    {
+      "id": "jellybeam-judge",
+      "display_name": "Jellybeam Judge",
+      "release_date": "2026-04-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/jellybeam-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/09bbb8af-49f1-ae8f-6704-6cb554050d22/fullrender.png"
+      }
+    },
+    {
+      "id": "jellybeam-phantom",
+      "display_name": "Jellybeam Phantom",
+      "release_date": "2026-04-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/jellybeam-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c0dbeca3-4afc-7acb-8b39-108424e53aba/fullrender.png"
+      }
+    },
+    {
+      "id": "jellybeam-shorty",
+      "display_name": "Jellybeam Shorty",
+      "release_date": "2026-04-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/jellybeam-shorty.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4ef6bdeb-4626-7c77-f87d-f4bd7eae6b2d/fullrender.png"
+      }
+    },
+    {
+      "id": "jellybeam-spectre",
+      "display_name": "Jellybeam Spectre",
+      "release_date": "2026-04-02",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/jellybeam-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d6c59bf2-42f6-1403-646b-c8af6be2bdf5/fullrender.png"
+      }
+    },
+    {
+      "id": "holo-meridian-judge",
+      "display_name": "Holo Meridian Judge",
+      "release_date": "2026-04-16",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/holo-meridian-judge.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/a797a1fc-4150-36fc-68e2-1a87a2a4e088/fullrender.png"
+      }
+    },
+    {
+      "id": "holo-meridian-operator",
+      "display_name": "Holo Meridian Operator",
+      "release_date": "2026-04-16",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/holo-meridian-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/9583f06e-4fee-bd0e-563d-eda4ea754636/fullrender.png"
+      }
+    },
+    {
+      "id": "holo-meridian-sheriff",
+      "display_name": "Holo Meridian Sheriff",
+      "release_date": "2026-04-16",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/holo-meridian-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/15cfe9f1-4eb1-8b21-9cf0-67bd31062802/fullrender.png"
+      }
+    },
+    {
+      "id": "holo-meridian-vandal",
+      "display_name": "Holo Meridian Vandal",
+      "release_date": "2026-04-16",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/holo-meridian-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/aa6c599d-42a6-326d-5c4a-3895308ddfb6/fullrender.png"
+      }
+    },
+    {
+      "id": "hi-dr0-ares",
+      "display_name": "Hi-DR0 Ares",
+      "release_date": "2026-05-29",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/hi-dr0-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/09e2918b-4e63-8c70-0691-24ad015c8ea0/fullrender.png"
+      }
+    },
+    {
+      "id": "hi-dr0-operator",
+      "display_name": "Hi-DR0 Operator",
+      "release_date": "2026-05-29",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/hi-dr0-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/03e360d4-4376-64d4-211d-edb3c5b86003/fullrender.png"
+      }
+    },
+    {
+      "id": "hi-dr0-phantom",
+      "display_name": "Hi-DR0 Phantom",
+      "release_date": "2026-05-29",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/hi-dr0-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b317bdf8-4609-e270-8cbb-83ada59ca94f/fullrender.png"
+      }
+    },
+    {
+      "id": "hi-dr0-sheriff",
+      "display_name": "Hi-DR0 Sheriff",
+      "release_date": "2026-05-29",
+      "edition": "Deluxe",
+      "image": {
+        "file": "assets/skins/hi-dr0-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/2e7c7875-4f4e-6797-6bd9-4a94e267b82e/fullrender.png"
+      }
+    },
+    {
+      "id": "rogue-bandit",
+      "display_name": "Rogue Bandit",
+      "release_date": "2026-05-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rogue-bandit.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f8cd2463-4de6-2f96-561b-c0ab717995f9/fullrender.png"
+      }
+    },
+    {
+      "id": "rogue-bucky",
+      "display_name": "Rogue Bucky",
+      "release_date": "2026-05-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rogue-bucky.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/831500b0-4d3e-c635-883d-6eafe85a0acc/fullrender.png"
+      }
+    },
+    {
+      "id": "rogue-operator",
+      "display_name": "Rogue Operator",
+      "release_date": "2026-05-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rogue-operator.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/1e92f9b1-4195-0bf9-f203-a1a510194079/fullrender.png"
+      }
+    },
+    {
+      "id": "rogue-vandal",
+      "display_name": "Rogue Vandal",
+      "release_date": "2026-05-29",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/rogue-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/b2a27b8b-41d2-af46-50a2-b1a3abb42c76/fullrender.png"
+      }
+    },
+    {
+      "id": "blackspyre-ares",
+      "display_name": "Blackspyre Ares",
+      "release_date": "2026-06-24",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackspyre-ares.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c1b58212-4352-d213-3a3c-7ba98d5789af/fullrender.png"
+      }
+    },
+    {
+      "id": "blackspyre-phantom",
+      "display_name": "Blackspyre Phantom",
+      "release_date": "2026-06-24",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackspyre-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/566c1ead-4185-05ac-62be-02ad8b42ce8c/fullrender.png"
+      }
+    },
+    {
+      "id": "blackspyre-sheriff",
+      "display_name": "Blackspyre Sheriff",
+      "release_date": "2026-06-24",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackspyre-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/869d9325-4712-5e62-afc4-15843ad56b76/fullrender.png"
+      }
+    },
+    {
+      "id": "blackspyre-spectre",
+      "display_name": "Blackspyre Spectre",
+      "release_date": "2026-06-24",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/blackspyre-spectre.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/4e3eb54c-401e-ebd2-0a19-a9b83db52883/fullrender.png"
+      }
+    },
+    {
+      "id": "aeris-bandit",
+      "display_name": "Aeris Bandit",
+      "release_date": "2026-08-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/aeris-bandit.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f3630728-4219-5c04-5d0e-29895c83f1ce/fullrender.png"
+      }
+    },
+    {
+      "id": "aeris-guardian",
+      "display_name": "Aeris Guardian",
+      "release_date": "2026-08-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/aeris-guardian.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/6516c969-4d41-0b48-f1df-fc8094b8e46d/fullrender.png"
+      }
+    },
+    {
+      "id": "aeris-marshal",
+      "display_name": "Aeris Marshal",
+      "release_date": "2026-08-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/aeris-marshal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/35927f01-4500-9f9c-82d2-61b8d474ec41/fullrender.png"
+      }
+    },
+    {
+      "id": "aeris-vandal",
+      "display_name": "Aeris Vandal",
+      "release_date": "2026-08-18",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/aeris-vandal.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/aff9bc95-4c4f-8e5f-2325-1cbff7aa7bfd/fullrender.png"
+      }
+    },
+    {
+      "id": "popmonz-odin",
+      "display_name": "Popmonz Odin",
+      "release_date": "2026-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/popmonz-odin.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/02f02450-4e8c-378f-4026-4898de4d1097/fullrender.png"
+      }
+    },
+    {
+      "id": "popmonz-phantom",
+      "display_name": "Popmonz Phantom",
+      "release_date": "2026-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/popmonz-phantom.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/c4597f7b-4226-f2c8-d3c5-23b9f61f5efb/fullrender.png"
+      }
+    },
+    {
+      "id": "popmonz-sheriff",
+      "display_name": "Popmonz Sheriff",
+      "release_date": "2026-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/popmonz-sheriff.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/bf602275-4501-9601-ac70-18bc1520e777/fullrender.png"
+      }
+    },
+    {
+      "id": "popmonz-stinger",
+      "display_name": "Popmonz Stinger",
+      "release_date": "2026-10-13",
+      "edition": "Exclusive",
+      "image": {
+        "file": "assets/skins/popmonz-stinger.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/f29173b3-4d55-7c92-840a-f491b5d950a5/fullrender.png"
+      }
+    },
+    {
+      "id": "prime-warden",
+      "display_name": "Prime Warden",
+      "release_date": "2026-12-01",
+      "edition": "Premium",
+      "image": {
+        "file": "assets/skins/prime-warden.png",
+        "source_url": "https://media.valorant-api.com/weaponskinchromas/d741a0ca-417a-2665-8b38-6fa72f892c90/fullrender.png"
+      }
+    }
+  ]
+}

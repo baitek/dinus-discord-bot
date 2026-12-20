@@ -5,26 +5,38 @@ from pathlib import Path
 
 import pytest
 
-from dinus_bot.daily import DAILY_FILENAME, DailyClaimError, DailyClaims
+from dinus_bot.dinosaurs.daily import DAILY_FILENAME, DailyClaimError, DailyClaims
 
 
 def test_record_and_reload_current_date(tmp_path: Path) -> None:
     claims = DailyClaims.load(tmp_path)
-    assert claims.claimed_fact("2026-12-19", 111) is None
+    assert claims.claimed_facts("2026-12-19", 111) == ()
 
     claims.record("2026-12-19", 111, "testosaurus")
-    assert claims.claimed_fact("2026-12-19", 111) == "testosaurus"
-    assert claims.claimed_fact("2026-12-19", 222) is None
-    assert claims.claimed_fact("2026-12-20", 111) is None
+    assert claims.claimed_facts("2026-12-19", 111) == ("testosaurus",)
+    assert claims.claimed_facts("2026-12-19", 222) == ()
+    assert claims.claimed_facts("2026-12-20", 111) == ()
 
     reloaded = DailyClaims.load(tmp_path)
-    assert reloaded.claimed_fact("2026-12-19", 111) == "testosaurus"
+    assert reloaded.claimed_facts("2026-12-19", 111) == ("testosaurus",)
     state = json.loads((tmp_path / DAILY_FILENAME).read_text(encoding="utf-8"))
     assert state == {
-        "schema_version": 1,
+        "schema_version": 2,
         "date": "2026-12-19",
-        "claims": {"111": "testosaurus"},
+        "claims": {"111": ["testosaurus"]},
     }
+
+
+def test_multiple_claims_per_user_are_kept_in_order(tmp_path: Path) -> None:
+    claims = DailyClaims.load(tmp_path)
+    claims.record("2026-12-19", 111, "alpha")
+    claims.record("2026-12-19", 111, "beta")
+
+    assert claims.claimed_facts("2026-12-19", 111) == ("alpha", "beta")
+    reloaded = DailyClaims.load(tmp_path)
+    assert reloaded.claimed_facts("2026-12-19", 111) == ("alpha", "beta")
+    state = json.loads((tmp_path / DAILY_FILENAME).read_text(encoding="utf-8"))
+    assert state["claims"] == {"111": ["alpha", "beta"]}
 
 
 def test_new_date_clears_previous_claims(tmp_path: Path) -> None:
@@ -32,18 +44,30 @@ def test_new_date_clears_previous_claims(tmp_path: Path) -> None:
     claims.record("2026-12-19", 111, "alpha")
 
     claims.record("2026-12-20", 111, "beta")
-    assert claims.claimed_fact("2026-12-19", 111) is None
-    assert claims.claimed_fact("2026-12-20", 111) == "beta"
+    assert claims.claimed_facts("2026-12-19", 111) == ()
+    assert claims.claimed_facts("2026-12-20", 111) == ("beta",)
     state = json.loads((tmp_path / DAILY_FILENAME).read_text(encoding="utf-8"))
     assert state["date"] == "2026-12-20"
-    assert state["claims"] == {"111": "beta"}
+    assert state["claims"] == {"111": ["beta"]}
 
 
-def test_duplicate_claim_for_same_date_is_rejected(tmp_path: Path) -> None:
+def test_legacy_single_claim_state_is_loaded_and_upgraded(tmp_path: Path) -> None:
+    state_path = tmp_path / DAILY_FILENAME
+    state_path.write_text(
+        '{"schema_version": 1, "date": "2026-12-19", "claims": {"111": "testosaurus"}}',
+        encoding="utf-8",
+    )
+
     claims = DailyClaims.load(tmp_path)
-    claims.record("2026-12-19", 111, "alpha")
-    with pytest.raises(DailyClaimError, match="already claimed"):
-        claims.record("2026-12-19", 111, "beta")
+    assert claims.claimed_facts("2026-12-19", 111) == ("testosaurus",)
+
+    claims.record("2026-12-19", 111, "secondosaurus")
+    state = json.loads(state_path.read_text(encoding="utf-8"))
+    assert state == {
+        "schema_version": 2,
+        "date": "2026-12-19",
+        "claims": {"111": ["testosaurus", "secondosaurus"]},
+    }
 
 
 def test_invalid_record_values_are_rejected(tmp_path: Path) -> None:
@@ -64,15 +88,29 @@ def test_corrupt_or_unsupported_state_is_rejected(tmp_path: Path) -> None:
     with pytest.raises(DailyClaimError, match="unsupported format"):
         DailyClaims.load(tmp_path)
 
-    state_path.write_text('{"schema_version": 1, "date": "bad", "claims": {}}', encoding="utf-8")
+    state_path.write_text('{"schema_version": 2, "date": "bad", "claims": {}}', encoding="utf-8")
     with pytest.raises(DailyClaimError, match="invalid date"):
         DailyClaims.load(tmp_path)
+
+    for claims_payload in (
+        '{"111": 5}',
+        '{"111": []}',
+        '{"111": ["valid", 5]}',
+        '{"111": [""]}',
+        '{"": ["valid"]}',
+    ):
+        state_path.write_text(
+            f'{{"schema_version": 2, "date": "2026-12-19", "claims": {claims_payload}}}',
+            encoding="utf-8",
+        )
+        with pytest.raises(DailyClaimError, match="invalid claims map"):
+            DailyClaims.load(tmp_path)
 
     state_path.write_text(
         '{"schema_version": 1, "date": "2026-12-19", "claims": {"111": 5}}',
         encoding="utf-8",
     )
-    with pytest.raises(DailyClaimError, match="invalid claims"):
+    with pytest.raises(DailyClaimError, match="invalid claims map"):
         DailyClaims.load(tmp_path)
 
 
